@@ -1,0 +1,191 @@
+{
+  "scope": "pilot_only",
+  "config": {
+    "lookback_s": 300,
+    "horizon_s": 300,
+    "max_gap_s": 60,
+    "persistence_samples": 2,
+    "bounds": {
+      "temperature": [
+        25.5,
+        30.5
+      ],
+      "ph": [
+        6.5,
+        8.2
+      ]
+    },
+    "interpretation": "Provisional operating-range excursion target, not fish mortality or observed interventions. Temperature in degrees Celsius; pH dimensionless. DO excluded due to source-header inconsistency and unverified measurement quality.",
+    "source": "Udanor et al., Data in Brief 43 (2022) 108400, section 2, https://doi.org/10.1016/j.dib.2022.108400",
+    "design_status": "Pilot design: 5-minute history/horizon, max 60 s gap and 2 consecutive same-direction violations. Freeze or revise using training and validation only; never select using test results."
+  },
+  "feature_columns": [
+    "temperature_last",
+    "temperature_mean",
+    "temperature_std",
+    "temperature_delta_per_min",
+    "ph_last",
+    "ph_mean",
+    "ph_std",
+    "ph_delta_per_min"
+  ],
+  "metadata_not_model_inputs": [
+    "pond",
+    "segment",
+    "split",
+    "timestamp_utc",
+    "history_start_utc",
+    "horizon_end_utc",
+    "coverage_end_utc",
+    "label",
+    "future_event_id",
+    "lead_time_s"
+  ],
+  "split_cutoffs_utc": [
+    "2021-06-25T16:42:38+00:00",
+    "2021-07-07T22:59:44+00:00"
+  ],
+  "per_pond_input": {
+    "iotpond10": {
+      "raw_rows": 620,
+      "explicit_timestamp_rows": 310,
+      "invalid_or_conflicting_rows": 15,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "7cd9f8b98a6edf6f2111046f35b19a1304f840c4eaef0b182b5b8922cd601690"
+    },
+    "iotpond11": {
+      "raw_rows": 3165,
+      "explicit_timestamp_rows": 627,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "70146266d05a99a41bf90f3902b231c81c01af551b216053bc76ffea5299be78"
+    },
+    "iotpond12": {
+      "raw_rows": 3590,
+      "explicit_timestamp_rows": 26,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "9699eeaf9f5054bc4df034985c4880820ec192c5bd5be0d8247b486eb3e1b5d5"
+    },
+    "iotpond2": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "a7cc4a19cdb327ceef2b0a7eac24a765679c736f68bddec75e59478d36c15238"
+    },
+    "iotpond3": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "bc9885dfab36cb6e073acf01221aca0011ed696ad3d87207f8ac058013380719"
+    },
+    "iotpond4": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "02cca860b5a023a0da96b60e2f1cde7a580ce66e4ef7a01265b696388349e992"
+    },
+    "iotpond6": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "28a96fa04149b853b87856f9ebf2f12f52ec7cfa39bf98c783a88ef1f0151577"
+    },
+    "iotpond7": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "1ad30dc2fd78c843ea442bd8e634a801a45b9393659b4edddcf91e7aa32f6c41"
+    },
+    "iotpond8": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "f8f7685b3cb859e54082e486d7ca8de5fdc3646d6966e7e9919b24a1a44a3b1e"
+    },
+    "iotpond9": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "b20d613c1144b69fd3c02e292eebdd415488e89516d7e772817e7e4ede4f385b"
+    },
+    "iotpond1": {
+      "raw_rows": 199,
+      "explicit_timestamp_rows": 199,
+      "invalid_or_conflicting_rows": 0,
+      "duplicate_timestamp_rows": 0,
+      "sha256": "d5c67c2f67b081c50c28f0782469ee87b79d678e10a05ddaa2f0f0c61aa24fcc"
+    }
+  },
+  "cross_duplicate_rows_invalidated": {
+    "iotpond2": 199
+  },
+  "partitions": {
+    "train": {
+      "rows": 186,
+      "negative": 186,
+      "positive": 0,
+      "distinct_predicted_sensor_events": 0,
+      "ponds": [
+        "iotpond6",
+        "iotpond7"
+      ]
+    },
+    "validation": {
+      "rows": 70,
+      "negative": 65,
+      "positive": 5,
+      "distinct_predicted_sensor_events": 2,
+      "ponds": [
+        "iotpond11"
+      ]
+    },
+    "test": {
+      "rows": 0,
+      "negative": 0,
+      "positive": 0,
+      "distinct_predicted_sensor_events": 0,
+      "ponds": []
+    }
+  },
+  "per_pond_split": [
+    {
+      "pond": "iotpond11",
+      "split": "validation",
+      "rows": 70,
+      "positive": 5,
+      "negative": 65,
+      "distinct_predicted_sensor_events": 2
+    },
+    {
+      "pond": "iotpond6",
+      "split": "train",
+      "rows": 29,
+      "positive": 0,
+      "negative": 29,
+      "distinct_predicted_sensor_events": 0
+    },
+    {
+      "pond": "iotpond7",
+      "split": "train",
+      "rows": 157,
+      "positive": 0,
+      "negative": 157,
+      "distinct_predicted_sensor_events": 0
+    }
+  ],
+  "has_both_classes_each_split": false,
+  "segment_summary": {
+    "segments": 277,
+    "confirmed_sensor_episodes_in_segments": 166,
+    "eligible_anchors": 256,
+    "already_outside_anchors": 666
+  }
+}

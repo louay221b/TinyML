@@ -1,0 +1,1341 @@
+{
+  "protocol_sha256": "ee37babd997aea3f1c1319cf29b5fa3b6ef76d57b04c8fb1d5a5b8e23ae3213b",
+  "master_sha256": "eb6580ef8f1103dc5173e3343a38bd25808afc659e987880d99af9fb04206ee8",
+  "label_manifest_sha256": "8f57bf126a853f4d7a6c01575751fefca9b5873ab8767c70d6174b7b40c6de7f",
+  "software": {
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "training": {
+    "temperature_c": {
+      "available_contexts": 1012548,
+      "available_positive": 81,
+      "sampled_contexts": 20081,
+      "sampled_positive": 81,
+      "dt_nodes": 23,
+      "rf_total_nodes": 160,
+      "nn_parameters": 65,
+      "nn_int8_weight_bytes": 56,
+      "nn_int32_bias_bytes": 36,
+      "nn_iterations": 100,
+      "nn_convergence_warning": true
+    },
+    "ph": {
+      "available_contexts": 1002880,
+      "available_positive": 1707,
+      "sampled_contexts": 69987,
+      "sampled_positive": 1707,
+      "dt_nodes": 55,
+      "rf_total_nodes": 444,
+      "nn_parameters": 65,
+      "nn_int8_weight_bytes": 56,
+      "nn_int32_bias_bytes": 36,
+      "nn_iterations": 79,
+      "nn_convergence_warning": false
+    },
+    "do_mg_l": {
+      "available_contexts": 10858,
+      "available_positive": 2674,
+      "sampled_contexts": 10858,
+      "sampled_positive": 2674,
+      "dt_nodes": 63,
+      "rf_total_nodes": 484,
+      "nn_parameters": 65,
+      "nn_int8_weight_bytes": 56,
+      "nn_int32_bias_bytes": 36,
+      "nn_iterations": 100,
+      "nn_convergence_warning": true
+    }
+  },
+  "best_learned_validation": "lr",
+  "best_overall_validation": "lr",
+  "policies": {
+    "reactive": {
+      "kind": "reactive",
+      "threshold": null,
+      "period": null
+    },
+    "guarded_periodic": {
+      "kind": "guarded_periodic",
+      "threshold": null,
+      "period": null
+    },
+    "linear": {
+      "kind": "linear",
+      "threshold": 1.0,
+      "period": null
+    },
+    "lr": {
+      "kind": "lr",
+      "threshold": 0.8,
+      "period": null
+    },
+    "dt": {
+      "kind": "dt",
+      "threshold": 0.95,
+      "period": null
+    },
+    "rf": {
+      "kind": "rf",
+      "threshold": 0.8,
+      "period": null
+    },
+    "nn": {
+      "kind": "nn",
+      "threshold": 0.9,
+      "period": null
+    },
+    "nn_int8": {
+      "kind": "nn_int8",
+      "threshold": 0.9,
+      "period": null
+    },
+    "full": {
+      "kind": "periodic",
+      "threshold": null,
+      "period": 1
+    },
+    "periodic_2": {
+      "kind": "periodic",
+      "threshold": null,
+      "period": 2
+    },
+    "periodic_5": {
+      "kind": "periodic",
+      "threshold": null,
+      "period": 5
+    },
+    "periodic_10": {
+      "kind": "periodic",
+      "threshold": null,
+      "period": 10
+    },
+    "periodic_15": {
+      "kind": "periodic",
+      "threshold": null,
+      "period": 15
+    }
+  },
+  "replays": {
+    "validation": {
+      "reactive": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10807,
+          "reset_packets": 6056,
+          "pre_violations": 1201,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9642,
+            "reset_packets": 6052,
+            "pre_violations": 55,
+            "post_violations": 0,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1165,
+            "reset_packets": 4,
+            "pre_violations": 1146,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "guarded_periodic": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10807,
+          "reset_packets": 6056,
+          "pre_violations": 1201,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9642,
+            "reset_packets": 6052,
+            "pre_violations": 55,
+            "post_violations": 0,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1165,
+            "reset_packets": 4,
+            "pre_violations": 1146,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "linear": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10877,
+          "reset_packets": 6056,
+          "pre_violations": 1185,
+          "post_violations": 0,
+          "predictive_packets": 93
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9649,
+            "reset_packets": 6052,
+            "pre_violations": 54,
+            "post_violations": 0,
+            "predictive_packets": 12
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1228,
+            "reset_packets": 4,
+            "pre_violations": 1131,
+            "post_violations": 0,
+            "predictive_packets": 81
+          }
+        }
+      },
+      "lr": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11797,
+          "reset_packets": 6056,
+          "pre_violations": 1184,
+          "post_violations": 0,
+          "predictive_packets": 1336
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 10542,
+            "reset_packets": 6052,
+            "pre_violations": 46,
+            "post_violations": 0,
+            "predictive_packets": 1238
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1255,
+            "reset_packets": 4,
+            "pre_violations": 1138,
+            "post_violations": 0,
+            "predictive_packets": 98
+          }
+        }
+      },
+      "dt": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11390,
+          "reset_packets": 6056,
+          "pre_violations": 1194,
+          "post_violations": 0,
+          "predictive_packets": 713
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 10125,
+            "reset_packets": 6052,
+            "pre_violations": 47,
+            "post_violations": 0,
+            "predictive_packets": 611
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1265,
+            "reset_packets": 4,
+            "pre_violations": 1147,
+            "post_violations": 0,
+            "predictive_packets": 102
+          }
+        }
+      },
+      "rf": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11056,
+          "reset_packets": 6056,
+          "pre_violations": 1190,
+          "post_violations": 0,
+          "predictive_packets": 317
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9806,
+            "reset_packets": 6052,
+            "pre_violations": 49,
+            "post_violations": 0,
+            "predictive_packets": 228
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1250,
+            "reset_packets": 4,
+            "pre_violations": 1141,
+            "post_violations": 0,
+            "predictive_packets": 89
+          }
+        }
+      },
+      "nn": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11028,
+          "reset_packets": 6056,
+          "pre_violations": 1185,
+          "post_violations": 0,
+          "predictive_packets": 290
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9800,
+            "reset_packets": 6052,
+            "pre_violations": 48,
+            "post_violations": 0,
+            "predictive_packets": 218
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1228,
+            "reset_packets": 4,
+            "pre_violations": 1137,
+            "post_violations": 0,
+            "predictive_packets": 72
+          }
+        }
+      },
+      "nn_int8": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11018,
+          "reset_packets": 6056,
+          "pre_violations": 1187,
+          "post_violations": 0,
+          "predictive_packets": 276
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9789,
+            "reset_packets": 6052,
+            "pre_violations": 51,
+            "post_violations": 0,
+            "predictive_packets": 202
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1229,
+            "reset_packets": 4,
+            "pre_violations": 1136,
+            "post_violations": 0,
+            "predictive_packets": 74
+          }
+        }
+      },
+      "full": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 79562,
+          "reset_packets": 6056,
+          "pre_violations": 1110,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 75843,
+            "reset_packets": 6052,
+            "pre_violations": 45,
+            "post_violations": 0,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 3719,
+            "reset_packets": 4,
+            "pre_violations": 1065,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_2": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 41725,
+          "reset_packets": 6056,
+          "pre_violations": 1260,
+          "post_violations": 551,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 39864,
+            "reset_packets": 6052,
+            "pre_violations": 52,
+            "post_violations": 23,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 1861,
+            "reset_packets": 4,
+            "pre_violations": 1208,
+            "post_violations": 528,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_5": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 19347,
+          "reset_packets": 6056,
+          "pre_violations": 1494,
+          "post_violations": 1164,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 18601,
+            "reset_packets": 6052,
+            "pre_violations": 53,
+            "post_violations": 45,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 746,
+            "reset_packets": 4,
+            "pre_violations": 1441,
+            "post_violations": 1119,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_10": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 12154,
+          "reset_packets": 6056,
+          "pre_violations": 1590,
+          "post_violations": 1408,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 11780,
+            "reset_packets": 6052,
+            "pre_violations": 67,
+            "post_violations": 62,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 374,
+            "reset_packets": 4,
+            "pre_violations": 1523,
+            "post_violations": 1346,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_15": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 9848,
+          "reset_packets": 6056,
+          "pre_violations": 1708,
+          "post_violations": 1590,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 75843,
+            "decisions": 69791,
+            "packets": 9597,
+            "reset_packets": 6052,
+            "pre_violations": 96,
+            "post_violations": 88,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 3719,
+            "decisions": 3715,
+            "packets": 251,
+            "reset_packets": 4,
+            "pre_violations": 1612,
+            "post_violations": 1502,
+            "predictive_packets": 0
+          }
+        }
+      }
+    },
+    "test": {
+      "reactive": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41558,
+          "reset_packets": 30939,
+          "pre_violations": 4913,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 38877,
+            "reset_packets": 30936,
+            "pre_violations": 2258,
+            "post_violations": 0,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2681,
+            "reset_packets": 3,
+            "pre_violations": 2655,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "guarded_periodic": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41558,
+          "reset_packets": 30939,
+          "pre_violations": 4913,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 38877,
+            "reset_packets": 30936,
+            "pre_violations": 2258,
+            "post_violations": 0,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2681,
+            "reset_packets": 3,
+            "pre_violations": 2655,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "linear": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41854,
+          "reset_packets": 30939,
+          "pre_violations": 4721,
+          "post_violations": 0,
+          "predictive_packets": 546
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 39059,
+            "reset_packets": 30936,
+            "pre_violations": 2083,
+            "post_violations": 0,
+            "predictive_packets": 410
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2795,
+            "reset_packets": 3,
+            "pre_violations": 2638,
+            "post_violations": 0,
+            "predictive_packets": 136
+          }
+        }
+      },
+      "lr": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 50605,
+          "reset_packets": 30939,
+          "pre_violations": 4321,
+          "post_violations": 0,
+          "predictive_packets": 10569
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 47810,
+            "reset_packets": 30936,
+            "pre_violations": 1686,
+            "post_violations": 0,
+            "predictive_packets": 10435
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2795,
+            "reset_packets": 3,
+            "pre_violations": 2635,
+            "post_violations": 0,
+            "predictive_packets": 134
+          }
+        }
+      },
+      "dt": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 43713,
+          "reset_packets": 30939,
+          "pre_violations": 4665,
+          "post_violations": 0,
+          "predictive_packets": 2812
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 40876,
+            "reset_packets": 30936,
+            "pre_violations": 2015,
+            "post_violations": 0,
+            "predictive_packets": 2651
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2837,
+            "reset_packets": 3,
+            "pre_violations": 2650,
+            "post_violations": 0,
+            "predictive_packets": 161
+          }
+        }
+      },
+      "rf": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41989,
+          "reset_packets": 30939,
+          "pre_violations": 4869,
+          "post_violations": 0,
+          "predictive_packets": 518
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 39174,
+            "reset_packets": 30936,
+            "pre_violations": 2226,
+            "post_violations": 0,
+            "predictive_packets": 372
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2815,
+            "reset_packets": 3,
+            "pre_violations": 2643,
+            "post_violations": 0,
+            "predictive_packets": 146
+          }
+        }
+      },
+      "nn": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 43837,
+          "reset_packets": 30939,
+          "pre_violations": 4457,
+          "post_violations": 0,
+          "predictive_packets": 3065
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 41051,
+            "reset_packets": 30936,
+            "pre_violations": 1816,
+            "post_violations": 0,
+            "predictive_packets": 2946
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2786,
+            "reset_packets": 3,
+            "pre_violations": 2641,
+            "post_violations": 0,
+            "predictive_packets": 119
+          }
+        }
+      },
+      "nn_int8": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 42529,
+          "reset_packets": 30939,
+          "pre_violations": 4742,
+          "post_violations": 0,
+          "predictive_packets": 1224
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 39744,
+            "reset_packets": 30936,
+            "pre_violations": 2099,
+            "post_violations": 0,
+            "predictive_packets": 1107
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 2785,
+            "reset_packets": 3,
+            "pre_violations": 2643,
+            "post_violations": 0,
+            "predictive_packets": 117
+          }
+        }
+      },
+      "full": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 173885,
+          "reset_packets": 30939,
+          "pre_violations": 4067,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 166219,
+            "reset_packets": 30936,
+            "pre_violations": 1565,
+            "post_violations": 0,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 7666,
+            "reset_packets": 3,
+            "pre_violations": 2502,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_2": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 98924,
+          "reset_packets": 30939,
+          "pre_violations": 4879,
+          "post_violations": 2102,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 95090,
+            "reset_packets": 30936,
+            "pre_violations": 2021,
+            "post_violations": 856,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 3834,
+            "reset_packets": 3,
+            "pre_violations": 2858,
+            "post_violations": 1246,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_5": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 55126,
+          "reset_packets": 30939,
+          "pre_violations": 6106,
+          "post_violations": 4711,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 53592,
+            "reset_packets": 30936,
+            "pre_violations": 2932,
+            "post_violations": 2230,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 1534,
+            "reset_packets": 3,
+            "pre_violations": 3174,
+            "post_violations": 2481,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_10": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41757,
+          "reset_packets": 30939,
+          "pre_violations": 7436,
+          "post_violations": 6602,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 40989,
+            "reset_packets": 30936,
+            "pre_violations": 4068,
+            "post_violations": 3582,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 768,
+            "reset_packets": 3,
+            "pre_violations": 3368,
+            "post_violations": 3020,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_15": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 37657,
+          "reset_packets": 30939,
+          "pre_violations": 8467,
+          "post_violations": 7830,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "aquasmart": {
+            "rows": 166219,
+            "decisions": 135283,
+            "packets": 37145,
+            "reset_packets": 30936,
+            "pre_violations": 4970,
+            "post_violations": 4592,
+            "predictive_packets": 0
+          },
+          "oman": {
+            "rows": 7666,
+            "decisions": 7663,
+            "packets": 512,
+            "reset_packets": 3,
+            "pre_violations": 3497,
+            "post_violations": 3238,
+            "predictive_packets": 0
+          }
+        }
+      }
+    },
+    "external_candidate": {
+      "reactive": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "guarded_periodic": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "linear": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 1
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 1
+          }
+        }
+      },
+      "lr": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2027,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 8
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2027,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 8
+          }
+        }
+      },
+      "dt": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2050,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 45
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2050,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 45
+          }
+        }
+      },
+      "rf": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2028,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 2
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2028,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 2
+          }
+        }
+      },
+      "nn": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 5
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 5
+          }
+        }
+      },
+      "nn_int8": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 2
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 2
+          }
+        }
+      },
+      "full": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 18424,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 18424,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_2": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 9592,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 9592,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_5": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 4280,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 4280,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_10": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2456,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2456,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      },
+      "periodic_15": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "reset_packets": 1448,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0
+        },
+        "sources": {
+          "ku_mwq": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "reset_packets": 1448,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0
+          }
+        }
+      }
+    }
+  },
+  "context_average_precision": {
+    "validation": {
+      "temperature_c": {
+        "contexts": 710990,
+        "positive": 406,
+        "AP": {
+          "linear": 0.20634318336393256,
+          "lr": 0.08527766896370786,
+          "dt": 0.12976053253303393,
+          "rf": 0.08270163553637329,
+          "nn": 0.13002982558757117,
+          "nn_int8": 0.08696621182992885
+        }
+      },
+      "ph": {
+        "contexts": 709955,
+        "positive": 724,
+        "AP": {
+          "linear": 0.524919320303731,
+          "lr": 0.1920649896008223,
+          "dt": 0.3473547219565021,
+          "rf": 0.6752154166874536,
+          "nn": 0.48942944416236356,
+          "nn_int8": 0.5531002634857438
+        }
+      },
+      "do_mg_l": {
+        "contexts": 9589,
+        "positive": 2359,
+        "AP": {
+          "linear": 0.2525750191782793,
+          "lr": 0.30724727224783077,
+          "dt": 0.3541327545372221,
+          "rf": 0.3710077231895658,
+          "nn": 0.40625248604479147,
+          "nn_int8": 0.40564280812845915
+        }
+      }
+    },
+    "test": {
+      "temperature_c": {
+        "contexts": 1839844,
+        "positive": 769,
+        "AP": {
+          "linear": 0.28354771877144525,
+          "lr": 0.10552680902282692,
+          "dt": 0.20271826637716028,
+          "rf": 0.2312048118324822,
+          "nn": 0.2520822654832004,
+          "nn_int8": 0.17163752649303196
+        }
+      },
+      "ph": {
+        "contexts": 1229181,
+        "positive": 16694,
+        "AP": {
+          "linear": 0.28548554340663596,
+          "lr": 0.17953529559683284,
+          "dt": 0.11392233043308926,
+          "rf": 0.23553494466867222,
+          "nn": 0.2955664515695083,
+          "nn_int8": 0.15952815692856817
+        }
+      },
+      "do_mg_l": {
+        "contexts": 18008,
+        "positive": 4284,
+        "AP": {
+          "linear": 0.24807991427398396,
+          "lr": 0.28992333111490287,
+          "dt": 0.38418881441665986,
+          "rf": 0.37987655925145586,
+          "nn": 0.43554182061795566,
+          "nn_int8": 0.4359479778528072
+        }
+      }
+    },
+    "external_candidate": {
+      "temperature_c": {
+        "contexts": 108956,
+        "positive": 215,
+        "AP": {
+          "linear": 0.5829404267674961,
+          "lr": 0.30953776896241475,
+          "dt": 0.5903886291267377,
+          "rf": 0.19494352660077408,
+          "nn": 0.24188063886799813,
+          "nn_int8": 0.14135203930815296
+        }
+      },
+      "ph": {
+        "contexts": 54478,
+        "positive": 0,
+        "AP": {
+          "linear": null,
+          "lr": null,
+          "dt": null,
+          "rf": null,
+          "nn": null,
+          "nn_int8": null
+        }
+      }
+    }
+  },
+  "per_source_validation_packet_caps": {
+    "aquasmart": 10606.2,
+    "oman": 1281.5
+  },
+  "verification": {
+    "fixed_validation_selection_verified": true,
+    "method_partition_checks": 39,
+    "guard_post_violations_zero": true,
+    "series_source_total_counts_verified": true,
+    "external_ku_excluded_from_training_and_selection_by_scope": true,
+    "source_hashes": {
+      "nn_int8_reference.json": "b015d6c125b7490b1817359c4a736fe01a60734d7f80726c7323d832d873ab6e",
+      "validation_selection.json": "e049ffd5a499622b2f3d1d455a36c05845ff9c478625d7377e546c7064f441d8",
+      "models.joblib": "79c53ae65d89a9a652f9931fb04b69608a0bf2e195a61d6073423bfb8c80e9f1",
+      "replay_report.json": "ffb063868a12e819642123159b36bf9ed109a47f070ad72bf122a1d42540db57"
+    }
+  }
+}

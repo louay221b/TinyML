@@ -1,0 +1,61 @@
+{
+  "source": {
+    "offline": {
+      "member": "DO-Forecasting-Tilapia-Dataset/data/raw/offline/raw_readings.csv",
+      "sha256": "cb265da2d65254d661c5c82e6ad44ad362e81105e41eea8d50e7f6931216d863"
+    },
+    "live": {
+      "member": "DO-Forecasting-Tilapia-Dataset/data/raw/live/raw_readings_new.csv",
+      "sha256": "051d87cc7e0ea072a08ccbe8a2fae182011586b527eae1df253bb5490bddd35e"
+    }
+  },
+  "budgets": {
+    "temperature": 0.5,
+    "ph": 0.2,
+    "do": 0.75
+  },
+  "features_per_sensor": [
+    "current",
+    "mean",
+    "std",
+    "change_per_min",
+    "signed_dt_error",
+    "age_min",
+    "readings",
+    "mad",
+    "range"
+  ],
+  "split_summary": {
+    "train": {
+      "rows": 29868,
+      "features_per_sensor": 9,
+      "positive_contexts": {
+        "temperature": 6,
+        "ph": 343,
+        "do": 8839
+      },
+      "sha256": "c4031bef410fa4cce37a3b7e17f983d60dd7cd4d4b365940b4f13e6faf6d1a37"
+    },
+    "validation": {
+      "rows": 29676,
+      "features_per_sensor": 9,
+      "positive_contexts": {
+        "temperature": 5,
+        "ph": 380,
+        "do": 8275
+      },
+      "sha256": "5d07894c538d470c07aced7b499b23a4d4a266f6c8a0187ae644dc3ce77d7f1e"
+    },
+    "test": {
+      "rows": 59550,
+      "features_per_sensor": 9,
+      "positive_contexts": {
+        "temperature": 80,
+        "ph": 408,
+        "do": 16406
+      },
+      "sha256": "2a30fe1d027d2a228f554cbeea0ff5034c11107b972bb6d89f83f1e047a300c2"
+    }
+  },
+  "notes": "Counterfactual overlapping contexts derived from unchanged real minute measurements; not biological incidents."
+}

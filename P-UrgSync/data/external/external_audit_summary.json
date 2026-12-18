@@ -1,0 +1,431 @@
+{
+  "purpose": "Exploratory source suitability audit, not a final dataset or evaluation",
+  "reference_bounds": {
+    "ph": [
+      6.5,
+      8.2
+    ],
+    "temperature": [
+      25.5,
+      30.5
+    ]
+  },
+  "history_s": 300,
+  "horizon_s": 300,
+  "max_gap_s": 60,
+  "persistence": 2,
+  "sources": [
+    {
+      "source": "ku_mwq",
+      "filename": "Sensor data for 30 cm.xlsx",
+      "sha256": "524f6cdecf15cb83e2e82d5db743233034e9e212b4e46c3e1b57cc0b305eb3e8",
+      "raw_rows": 9623,
+      "parsed_timestamps": 9623,
+      "distinct_recorded_timestamps": 9623,
+      "additional_rows_at_same_recorded_timestamp": 0,
+      "first_local_time": "2020-01-15 16:00:35",
+      "last_local_time": "2020-01-22 16:25:32",
+      "native_timestamp_precision": "second",
+      "native_distinct_timestamp_intervals_s": {
+        "0.0": 1.0,
+        "0.01": 41.0,
+        "0.5": 58.0,
+        "0.9": 68.0,
+        "0.95": 75.0,
+        "0.99": 129.0,
+        "1.0": 3650.0
+      },
+      "minute_bins": 9212,
+      "readings_per_minute": {
+        "0.0": 1.0,
+        "0.01": 1.0,
+        "0.5": 1.0,
+        "0.9": 1.0,
+        "0.95": 1.0,
+        "0.99": 2.0,
+        "1.0": 3.0
+      },
+      "minute_intervals_s": {
+        "0.0": 60.0,
+        "0.01": 60.0,
+        "0.5": 60.0,
+        "0.9": 60.0,
+        "0.95": 120.0,
+        "0.99": 120.0,
+        "1.0": 3660.0
+      },
+      "raw_joint_reference_normal_rows": 0,
+      "diagnostics": {
+        "ph": {
+          "invalid_broad_rows": 0,
+          "minutes_with_invalid_reading": 0,
+          "minutes_with_conflicting_reference_states": 2,
+          "within_minute_range": {
+            "0.0": 0.0,
+            "0.01": 0.0,
+            "0.5": 0.0,
+            "0.9": 0.0,
+            "0.95": 0.0,
+            "0.99": 0.0,
+            "1.0": 0.040000000000000924
+          },
+          "raw_value_quantiles": {
+            "0.0": 6.98,
+            "0.01": 7.0,
+            "0.5": 7.74,
+            "0.9": 8.3,
+            "0.95": 8.34,
+            "0.99": 8.42,
+            "1.0": 8.43
+          },
+          "minute_median_quantiles": {
+            "0.0": 6.98,
+            "0.01": 7.0,
+            "0.5": 7.73,
+            "0.9": 8.3,
+            "0.95": 8.34,
+            "0.99": 8.42,
+            "1.0": 8.43
+          }
+        },
+        "temperature": {
+          "invalid_broad_rows": 0,
+          "minutes_with_invalid_reading": 0,
+          "minutes_with_conflicting_reference_states": 0,
+          "within_minute_range": {
+            "0.0": 0.0,
+            "0.01": 0.0,
+            "0.5": 0.0,
+            "0.9": 0.0,
+            "0.95": 0.0,
+            "0.99": 0.019999999999999574,
+            "1.0": 0.10999999999999943
+          },
+          "raw_value_quantiles": {
+            "0.0": 15.6,
+            "0.01": 15.7822,
+            "0.5": 19.95,
+            "0.9": 23.09,
+            "0.95": 23.34,
+            "0.99": 23.71,
+            "1.0": 23.81
+          },
+          "minute_median_quantiles": {
+            "0.0": 15.6,
+            "0.01": 15.78,
+            "0.5": 19.93,
+            "0.9": 23.09,
+            "0.95": 23.34,
+            "0.99": 23.71,
+            "1.0": 23.81
+          }
+        }
+      },
+      "minute_median": {
+        "sensor_specific": {
+          "ph": {
+            "valid_rows": 9212,
+            "eligible_normal_rows": 6647,
+            "observed_confirmed_onsets": 6,
+            "eligible_windows": 2822,
+            "positive_windows": 12,
+            "predictable_distinct_onsets": 3
+          },
+          "temperature": {
+            "valid_rows": 9212,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        },
+        "joint_v2_eligibility": {
+          "ph": {
+            "valid_rows": 9212,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 6,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "temperature": {
+            "valid_rows": 9212,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        }
+      },
+      "minute_consensus": {
+        "sensor_specific": {
+          "ph": {
+            "valid_rows": 9210,
+            "eligible_normal_rows": 6647,
+            "observed_confirmed_onsets": 5,
+            "eligible_windows": 2817,
+            "positive_windows": 8,
+            "predictable_distinct_onsets": 2
+          },
+          "temperature": {
+            "valid_rows": 9212,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        },
+        "joint_v2_eligibility": {
+          "ph": {
+            "valid_rows": 9210,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 5,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "temperature": {
+            "valid_rows": 9210,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        }
+      },
+      "native_seconds": {
+        "sensor_specific": {
+          "ph": {
+            "valid_rows": 9623,
+            "eligible_normal_rows": 6907,
+            "observed_confirmed_onsets": 4,
+            "eligible_windows": 1747,
+            "positive_windows": 12,
+            "predictable_distinct_onsets": 3
+          },
+          "temperature": {
+            "valid_rows": 9623,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        },
+        "joint_v2_eligibility": {
+          "ph": {
+            "valid_rows": 9623,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 4,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "temperature": {
+            "valid_rows": 9623,
+            "eligible_normal_rows": 0,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 0,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "indonesia_2023",
+      "filename": "pond_iot_2023_raw.csv",
+      "sha256": "ac69aff715a31f3f35439247b02d9e7bf95e409652bf88e5f15329c6effb9dba",
+      "raw_rows": 505730,
+      "parsed_timestamps": 505730,
+      "distinct_recorded_timestamps": 48081,
+      "additional_rows_at_same_recorded_timestamp": 457649,
+      "first_local_time": "2023-01-26 10:38:00",
+      "last_local_time": "2023-03-22 17:53:00",
+      "native_timestamp_precision": "minute",
+      "native_distinct_timestamp_intervals_s": {
+        "0.0": 60.0,
+        "0.01": 60.0,
+        "0.5": 60.0,
+        "0.9": 60.0,
+        "0.95": 120.0,
+        "0.99": 360.0,
+        "1.0": 158700.0
+      },
+      "minute_bins": 48081,
+      "readings_per_minute": {
+        "0.0": 1.0,
+        "0.01": 1.0,
+        "0.5": 9.0,
+        "0.9": 22.0,
+        "0.95": 23.0,
+        "0.99": 24.0,
+        "1.0": 32.0
+      },
+      "minute_intervals_s": {
+        "0.0": 60.0,
+        "0.01": 60.0,
+        "0.5": 60.0,
+        "0.9": 60.0,
+        "0.95": 120.0,
+        "0.99": 360.0,
+        "1.0": 158700.0
+      },
+      "raw_joint_reference_normal_rows": 14771,
+      "diagnostics": {
+        "ph": {
+          "invalid_broad_rows": 219,
+          "minutes_with_invalid_reading": 87,
+          "minutes_with_conflicting_reference_states": 24818,
+          "within_minute_range": {
+            "0.0": 0.0,
+            "0.01": 0.0,
+            "0.5": 1.4299999999999997,
+            "0.9": 1.7600000000000007,
+            "0.95": 1.8399999999999999,
+            "0.99": 2.0599999999999996,
+            "1.0": 8.77
+          },
+          "raw_value_quantiles": {
+            "0.0": 5.51,
+            "0.01": 5.56,
+            "0.5": 7.84,
+            "0.9": 9.73,
+            "0.95": 10.17,
+            "0.99": 11.28,
+            "1.0": 15.78
+          },
+          "minute_median_quantiles": {
+            "0.0": 5.51,
+            "0.01": 5.535,
+            "0.5": 7.66,
+            "0.9": 9.98,
+            "0.95": 10.84,
+            "0.99": 12.17,
+            "1.0": 14.81
+          }
+        },
+        "temperature": {
+          "invalid_broad_rows": 0,
+          "minutes_with_invalid_reading": 0,
+          "minutes_with_conflicting_reference_states": 149,
+          "within_minute_range": {
+            "0.0": 0.0,
+            "0.01": 0.0,
+            "0.5": 0.0,
+            "0.9": 0.060000000000002274,
+            "0.95": 0.07000000000000028,
+            "0.99": 0.07000000000000028,
+            "1.0": 2.9299999999999997
+          },
+          "raw_value_quantiles": {
+            "0.0": 21.63,
+            "0.01": 22.0,
+            "0.5": 24.19,
+            "0.9": 25.44,
+            "0.95": 25.88,
+            "0.99": 26.69,
+            "1.0": 27.19
+          },
+          "minute_median_quantiles": {
+            "0.0": 21.63,
+            "0.01": 22.13,
+            "0.5": 24.38,
+            "0.9": 25.63,
+            "0.95": 26.13,
+            "0.99": 26.75,
+            "1.0": 27.19
+          }
+        }
+      },
+      "minute_median": {
+        "sensor_specific": {
+          "ph": {
+            "valid_rows": 47994,
+            "eligible_normal_rows": 17907,
+            "observed_confirmed_onsets": 2005,
+            "eligible_windows": 14634,
+            "positive_windows": 3813,
+            "predictable_distinct_onsets": 1779
+          },
+          "temperature": {
+            "valid_rows": 48081,
+            "eligible_normal_rows": 5911,
+            "observed_confirmed_onsets": 11,
+            "eligible_windows": 3608,
+            "positive_windows": 32,
+            "predictable_distinct_onsets": 9
+          }
+        },
+        "joint_v2_eligibility": {
+          "ph": {
+            "valid_rows": 47994,
+            "eligible_normal_rows": 1514,
+            "observed_confirmed_onsets": 2005,
+            "eligible_windows": 1098,
+            "positive_windows": 266,
+            "predictable_distinct_onsets": 121
+          },
+          "temperature": {
+            "valid_rows": 47994,
+            "eligible_normal_rows": 1514,
+            "observed_confirmed_onsets": 11,
+            "eligible_windows": 1098,
+            "positive_windows": 14,
+            "predictable_distinct_onsets": 4
+          }
+        }
+      },
+      "minute_consensus": {
+        "sensor_specific": {
+          "ph": {
+            "valid_rows": 23176,
+            "eligible_normal_rows": 3853,
+            "observed_confirmed_onsets": 64,
+            "eligible_windows": 51,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "temperature": {
+            "valid_rows": 47932,
+            "eligible_normal_rows": 5842,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 3479,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        },
+        "joint_v2_eligibility": {
+          "ph": {
+            "valid_rows": 23105,
+            "eligible_normal_rows": 367,
+            "observed_confirmed_onsets": 64,
+            "eligible_windows": 24,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "temperature": {
+            "valid_rows": 23105,
+            "eligible_normal_rows": 367,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 24,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Reference bounds are from AquaSmart V2; not universal species-specific operating limits.",
+    "Native local clocks are not aligned across sites; minute bins timestamped at their right boundary.",
+    "Additional rows per minute are not necessarily duplicate sensor readings. No sub-minute order or times reconstructed.",
+    "Median uses all readings; any broad-invalid reading invalidates its minute for that sensor.",
+    "Consensus rejects minutes where readings disagree on reference-range status; no calibration inferred.",
+    "Sensor-specific and joint-eligibility counts are separate; don't add positive counts as if disjoint."
+  ]
+}

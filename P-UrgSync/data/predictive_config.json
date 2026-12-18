@@ -1,0 +1,13 @@
+{
+  "lookback_s": 300,
+  "horizon_s": 300,
+  "max_gap_s": 60,
+  "persistence_samples": 2,
+  "bounds": {
+    "temperature": [25.5, 30.5],
+    "ph": [6.5, 8.2]
+  },
+  "interpretation": "Provisional operating-range excursion target, not fish mortality or observed interventions. Temperature in degrees Celsius; pH dimensionless. DO excluded due to source-header inconsistency and unverified measurement quality.",
+  "source": "Udanor et al., Data in Brief 43 (2022) 108400, section 2, https://doi.org/10.1016/j.dib.2022.108400",
+  "design_status": "Pilot design: 5-minute history/horizon, max 60 s gap and 2 consecutive same-direction violations. Freeze or revise using training and validation only; never select using test results."
+}

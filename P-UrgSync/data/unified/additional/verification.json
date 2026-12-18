@@ -1,0 +1,8 @@
+{
+  "unique_master_keys": true,
+  "native_reported_values_match_raw": true,
+  "native_rows": 40378,
+  "canonical_minute_eligible_new_rows": 0,
+  "prior_learning_views_identical": true,
+  "unit_tests_passed": 3
+}

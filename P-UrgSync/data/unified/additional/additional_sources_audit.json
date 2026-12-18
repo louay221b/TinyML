@@ -1,0 +1,618 @@
+{
+  "source_dois": {
+    "bangladesh_multivariate": "10.17632/66gw2vjr7n.2",
+    "telkom_dashboard": "10.34820/FK2/CF0VNY"
+  },
+  "source_members": [
+    {
+      "source": "bangladesh_multivariate",
+      "member": "IoT-Enabled Multivariate Water Quality Dataset for/01_All_Ponds_Integrated_Raw_Data.csv",
+      "sha256": "8b1fdc1c86def145c422aa41756e041a71f23626cb9f91a9311e3aa0aab82703",
+      "archive_sha256": "5ca5519b12da8a8d180ae3cf0c04620b3907f2f19924240c1fe89f3884d20e3c",
+      "input_rows": 34940,
+      "ignored_derived_members": [
+        {
+          "member": "IoT-Enabled Multivariate Water Quality Dataset for/02_All_Ponds_Processed_Imputed.csv",
+          "sha256": "ec3dd035cf3d315d0d705ec812c48fa6c12bbc035791c887687064efba4fddf4"
+        },
+        {
+          "member": "IoT-Enabled Multivariate Water Quality Dataset for/03_All_Ponds_WQI_Calculated.csv",
+          "sha256": "81103742c10aab94a7e185d8be183d1cc4899434c99c560c55ade65da6b3de14"
+        }
+      ],
+      "output_rows": 34939,
+      "dropped_unparseable_time": 1
+    },
+    {
+      "source": "telkom_dashboard",
+      "member": "Smart Aqualcuture Dashboard - June Data.csv",
+      "sha256": "5b4d824cea666ffe646ef590a9693e7f4a69320c35a5da864b8721a96f9475bc",
+      "md5": "b620111bacdb4c7ff06933afdfd7b3ce",
+      "input_rows": 5439,
+      "output_rows": 5439,
+      "dropped_unparseable_time": 0
+    }
+  ],
+  "screen": "diagnostic only: 1 <= reported temperature <= 50, 1 <= pH <= 14, 0 < reported DO <= 20; do not infer units or discard raw readings",
+  "series": [
+    {
+      "source": "bangladesh_multivariate",
+      "series_id": "bd_multivariate_pond1",
+      "rows": 11898,
+      "recorded_start": "2025-05-31 20:38:19",
+      "recorded_end": "2025-12-03 13:36:02",
+      "interval_s": {
+        "median": 1200.0,
+        "p10": 1.0,
+        "p90": 1200.0,
+        "most_common": [
+          {
+            "seconds": 1200.0,
+            "count": 7045
+          },
+          {
+            "seconds": 1199.0,
+            "count": 2030
+          },
+          {
+            "seconds": 1.0,
+            "count": 1999
+          },
+          {
+            "seconds": 2400.0,
+            "count": 251
+          },
+          {
+            "seconds": 3600.0,
+            "count": 101
+          },
+          {
+            "seconds": 2399.0,
+            "count": 95
+          },
+          {
+            "seconds": 1201.0,
+            "count": 82
+          },
+          {
+            "seconds": 1198.0,
+            "count": 60
+          }
+        ],
+        "gaps_le_60s": 2028,
+        "gaps_le_5s": 2009
+      },
+      "finite_counts": {
+        "temperature_reported": 9884,
+        "ph_reported": 9886,
+        "oxygen_reported": 9885,
+        "ammonia_reported": 10226,
+        "tds_reported": 9882,
+        "conductivity_reported": 0,
+        "telkom_temperature_at_reported": 0,
+        "telkom_temperature_ds_reported": 0,
+        "telkom_ph_at_reported": 0
+      },
+      "do_zero": 5760,
+      "do_gt_20": 0,
+      "temperature_outside_0_50": 0,
+      "temperature_zero": 0,
+      "ph_lt_1": 0,
+      "complete_raw_triplets": 8639,
+      "screened_complete_raw_triplets": 3671,
+      "all_three_missing": 747,
+      "do_gt_20_and_temp_fails_screen": 0,
+      "one_minute": {
+        "temperature_reported": {
+          "observed_minutes": 9877,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 6
+        },
+        "ph_reported": {
+          "observed_minutes": 9878,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 6
+        },
+        "oxygen_reported": {
+          "observed_minutes": 4118,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 6
+        },
+        "joint_same_raw_row": {
+          "observed_minutes": 3664,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 6
+        },
+        "joint_any_record_in_minute": {
+          "observed_minutes": 4117,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 6
+        }
+      },
+      "native_cadences": [
+        {
+          "nominal_cadence_s": 900,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          },
+          "ph_reported": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          }
+        },
+        {
+          "nominal_cadence_s": 1200,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 128,
+            "anchors_5_before_5_after": 7430,
+            "longest_run": 359
+          },
+          "ph_reported": {
+            "runs_at_least_11": 128,
+            "anchors_5_before_5_after": 7430,
+            "longest_run": 359
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 86,
+            "anchors_5_before_5_after": 2553,
+            "longest_run": 359
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 118,
+            "anchors_5_before_5_after": 1454,
+            "longest_run": 77
+          }
+        }
+      ]
+    },
+    {
+      "source": "bangladesh_multivariate",
+      "series_id": "bd_multivariate_pond2",
+      "rows": 11299,
+      "recorded_start": "2025-06-04 00:08:40",
+      "recorded_end": "2025-11-30 23:49:08",
+      "interval_s": {
+        "median": 1200.0,
+        "p10": 1.0,
+        "p90": 1200.0,
+        "most_common": [
+          {
+            "seconds": 1200.0,
+            "count": 6756
+          },
+          {
+            "seconds": 1199.0,
+            "count": 1875
+          },
+          {
+            "seconds": 1.0,
+            "count": 1813
+          },
+          {
+            "seconds": 2400.0,
+            "count": 394
+          },
+          {
+            "seconds": 2399.0,
+            "count": 141
+          },
+          {
+            "seconds": 1201.0,
+            "count": 80
+          },
+          {
+            "seconds": 3600.0,
+            "count": 49
+          },
+          {
+            "seconds": 1198.0,
+            "count": 39
+          }
+        ],
+        "gaps_le_60s": 1833,
+        "gaps_le_5s": 1832
+      },
+      "finite_counts": {
+        "temperature_reported": 9466,
+        "ph_reported": 9466,
+        "oxygen_reported": 9466,
+        "ammonia_reported": 9619,
+        "tds_reported": 9466,
+        "conductivity_reported": 0,
+        "telkom_temperature_at_reported": 0,
+        "telkom_temperature_ds_reported": 0,
+        "telkom_ph_at_reported": 0
+      },
+      "do_zero": 853,
+      "do_gt_20": 0,
+      "temperature_outside_0_50": 0,
+      "temperature_zero": 0,
+      "ph_lt_1": 0,
+      "complete_raw_triplets": 8382,
+      "screened_complete_raw_triplets": 7645,
+      "all_three_missing": 728,
+      "do_gt_20_and_temp_fails_screen": 0,
+      "one_minute": {
+        "temperature_reported": {
+          "observed_minutes": 9466,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 1
+        },
+        "ph_reported": {
+          "observed_minutes": 9466,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 1
+        },
+        "oxygen_reported": {
+          "observed_minutes": 8613,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 1
+        },
+        "joint_same_raw_row": {
+          "observed_minutes": 7645,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 1
+        },
+        "joint_any_record_in_minute": {
+          "observed_minutes": 8598,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 1
+        }
+      },
+      "native_cadences": [
+        {
+          "nominal_cadence_s": 900,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          },
+          "ph_reported": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 0,
+            "anchors_5_before_5_after": 0,
+            "longest_run": 1
+          }
+        },
+        {
+          "nominal_cadence_s": 1200,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 118,
+            "anchors_5_before_5_after": 6716,
+            "longest_run": 358
+          },
+          "ph_reported": {
+            "runs_at_least_11": 117,
+            "anchors_5_before_5_after": 6725,
+            "longest_run": 358
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 127,
+            "anchors_5_before_5_after": 5747,
+            "longest_run": 358
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 215,
+            "anchors_5_before_5_after": 3149,
+            "longest_run": 141
+          }
+        }
+      ]
+    },
+    {
+      "source": "bangladesh_multivariate",
+      "series_id": "bd_multivariate_pond3",
+      "rows": 11742,
+      "recorded_start": "2025-06-04 00:12:56",
+      "recorded_end": "2025-11-30 23:53:29",
+      "interval_s": {
+        "median": 1200.0,
+        "p10": 1.0,
+        "p90": 1200.0,
+        "most_common": [
+          {
+            "seconds": 1200.0,
+            "count": 6440
+          },
+          {
+            "seconds": 900.0,
+            "count": 1702
+          },
+          {
+            "seconds": 1.0,
+            "count": 1295
+          },
+          {
+            "seconds": 1199.0,
+            "count": 988
+          },
+          {
+            "seconds": 899.0,
+            "count": 499
+          },
+          {
+            "seconds": 2400.0,
+            "count": 216
+          },
+          {
+            "seconds": 1201.0,
+            "count": 161
+          },
+          {
+            "seconds": 3600.0,
+            "count": 114
+          }
+        ],
+        "gaps_le_60s": 1330,
+        "gaps_le_5s": 1309
+      },
+      "finite_counts": {
+        "temperature_reported": 10387,
+        "ph_reported": 7645,
+        "oxygen_reported": 7623,
+        "ammonia_reported": 2423,
+        "tds_reported": 10387,
+        "conductivity_reported": 0,
+        "telkom_temperature_at_reported": 0,
+        "telkom_temperature_ds_reported": 0,
+        "telkom_ph_at_reported": 0
+      },
+      "do_zero": 2098,
+      "do_gt_20": 0,
+      "temperature_outside_0_50": 0,
+      "temperature_zero": 0,
+      "ph_lt_1": 0,
+      "complete_raw_triplets": 6646,
+      "screened_complete_raw_triplets": 4817,
+      "all_three_missing": 359,
+      "do_gt_20_and_temp_fails_screen": 0,
+      "one_minute": {
+        "temperature_reported": {
+          "observed_minutes": 10376,
+          "runs_at_least_11": 1,
+          "anchors_5_before_5_after": 1,
+          "longest_run": 11
+        },
+        "ph_reported": {
+          "observed_minutes": 7634,
+          "runs_at_least_11": 1,
+          "anchors_5_before_5_after": 1,
+          "longest_run": 11
+        },
+        "oxygen_reported": {
+          "observed_minutes": 5514,
+          "runs_at_least_11": 1,
+          "anchors_5_before_5_after": 1,
+          "longest_run": 11
+        },
+        "joint_same_raw_row": {
+          "observed_minutes": 4807,
+          "runs_at_least_11": 1,
+          "anchors_5_before_5_after": 1,
+          "longest_run": 11
+        },
+        "joint_any_record_in_minute": {
+          "observed_minutes": 5464,
+          "runs_at_least_11": 1,
+          "anchors_5_before_5_after": 1,
+          "longest_run": 11
+        }
+      },
+      "native_cadences": [
+        {
+          "nominal_cadence_s": 900,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 19,
+            "anchors_5_before_5_after": 1867,
+            "longest_run": 466
+          },
+          "ph_reported": {
+            "runs_at_least_11": 18,
+            "anchors_5_before_5_after": 1878,
+            "longest_run": 466
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 18,
+            "anchors_5_before_5_after": 1878,
+            "longest_run": 466
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 53,
+            "anchors_5_before_5_after": 921,
+            "longest_run": 61
+          }
+        },
+        {
+          "nominal_cadence_s": 1200,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 96,
+            "anchors_5_before_5_after": 5958,
+            "longest_run": 265
+          },
+          "ph_reported": {
+            "runs_at_least_11": 54,
+            "anchors_5_before_5_after": 4005,
+            "longest_run": 265
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 48,
+            "anchors_5_before_5_after": 2131,
+            "longest_run": 265
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 85,
+            "anchors_5_before_5_after": 1161,
+            "longest_run": 44
+          }
+        }
+      ]
+    },
+    {
+      "source": "telkom_dashboard",
+      "series_id": "telkom_df_stream",
+      "rows": 5439,
+      "recorded_start": "2022-05-30 12:22:57",
+      "recorded_end": "2022-06-08 15:51:24",
+      "interval_s": {
+        "median": 126.0,
+        "p10": 125.0,
+        "p90": 127.0,
+        "most_common": [
+          {
+            "seconds": 126.0,
+            "count": 2650
+          },
+          {
+            "seconds": 125.0,
+            "count": 1932
+          },
+          {
+            "seconds": 127.0,
+            "count": 787
+          },
+          {
+            "seconds": 128.0,
+            "count": 15
+          },
+          {
+            "seconds": 129.0,
+            "count": 9
+          },
+          {
+            "seconds": 130.0,
+            "count": 3
+          },
+          {
+            "seconds": 131.0,
+            "count": 3
+          },
+          {
+            "seconds": 16.0,
+            "count": 2
+          }
+        ],
+        "gaps_le_60s": 15,
+        "gaps_le_5s": 0
+      },
+      "finite_counts": {
+        "temperature_reported": 5439,
+        "ph_reported": 5439,
+        "oxygen_reported": 5433,
+        "ammonia_reported": 0,
+        "tds_reported": 0,
+        "conductivity_reported": 5439,
+        "telkom_temperature_at_reported": 5439,
+        "telkom_temperature_ds_reported": 5439,
+        "telkom_ph_at_reported": 5439
+      },
+      "do_zero": 42,
+      "do_gt_20": 239,
+      "temperature_outside_0_50": 450,
+      "temperature_zero": 328,
+      "ph_lt_1": 34,
+      "complete_raw_triplets": 5433,
+      "screened_complete_raw_triplets": 4627,
+      "all_three_missing": 0,
+      "do_gt_20_and_temp_fails_screen": 211,
+      "one_minute": {
+        "temperature_reported": {
+          "observed_minutes": 4655,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 3
+        },
+        "ph_reported": {
+          "observed_minutes": 5396,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 4
+        },
+        "oxygen_reported": {
+          "observed_minutes": 5146,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 3
+        },
+        "joint_same_raw_row": {
+          "observed_minutes": 4621,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 3
+        },
+        "joint_any_record_in_minute": {
+          "observed_minutes": 4621,
+          "runs_at_least_11": 0,
+          "anchors_5_before_5_after": 0,
+          "longest_run": 3
+        }
+      },
+      "native_cadences": [
+        {
+          "nominal_cadence_s": 126,
+          "tolerance_s": 5,
+          "temperature_reported": {
+            "runs_at_least_11": 88,
+            "anchors_5_before_5_after": 1884,
+            "longest_run": 249
+          },
+          "ph_reported": {
+            "runs_at_least_11": 39,
+            "anchors_5_before_5_after": 4918,
+            "longest_run": 348
+          },
+          "oxygen_reported": {
+            "runs_at_least_11": 73,
+            "anchors_5_before_5_after": 3544,
+            "longest_run": 348
+          },
+          "joint_same_raw_row": {
+            "runs_at_least_11": 82,
+            "anchors_5_before_5_after": 1762,
+            "longest_run": 177
+          }
+        }
+      ]
+    }
+  ],
+  "decision": "both source-native quality-only; no new V4 labels",
+  "reason": "dominant nominal cadence 900/1200 s (Bangladesh) or 126 s (Telkom); units and calibration not confirmed; one or zero minute windows",
+  "telkom_mapping": "DF temperature/pH/DO retained together by suffix for audit only; AT/DS separate reported fields, co-location and meaning not verified"
+}

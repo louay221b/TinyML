@@ -1,0 +1,16 @@
+{
+  "version": "v4.0",
+  "seed": 42,
+  "training": "all positive contexts plus random training-only negatives without replacement, maximum min(100000, max(20000, 40*positives)); balanced sample weights; six causal inputs; no training synthetic data",
+  "models": {"lr": "balanced logistic regression C=1", "dt": "depth<=5 min_samples_leaf=5", "rf": "8 trees depth<=5 min_samples_leaf=5", "nn": "6-8-1 relu MLP adam max_iter=100", "nn_int8": "training-only symmetric reference quantization of nn, float requantization/sigmoid"},
+  "budgets": {"temperature_c": 0.5, "ph": 0.2, "do_mg_l": 0.75},
+  "lookback_min": 5,
+  "label_horizon_min": 5,
+  "heartbeat_min": 15,
+  "thresholds": [0.05,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,0.95,0.99,1.01],
+  "linear_thresholds": [0.2,0.4,0.6,0.8,1.0,1.01],
+  "periodic_baselines_min": [2,5,10,15],
+  "selection": "validation only; in EACH source, packets <= 1.10 * reactive guard packets; minimize total pre-update any-channel violations, then packets, then higher threshold; disable fallback; model family selected by same objective including reactive/guarded periodic/linear for honest non-ML comparison",
+  "replay": "fixed channel configuration per series: AquaSmart temp+pH; Oman temp+pH+DO; KU 30cm temp+pH and 60cm temp only; complete measured rows; reset on gaps/split/series; never impute; OR guard and predictor; instantaneous lossless whole-vector delivery",
+  "locked_test": "chronological V4 test, KU-MWQ separately held out; no tuning; no physical energy or latency claimed"
+}

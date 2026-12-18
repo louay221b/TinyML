@@ -1,0 +1,11 @@
+{
+  "version": "V5.1 exploratory per-sensor expert selection",
+  "status": "extension after examining V5.0; earlier test and KU observed. All settings and expert/threshold choices still selected using validation only; no claim of untouched test.",
+  "experts": ["linear","nn_int8","hybrid_qat"],
+  "seed": "best V5.0 validation family in experts (use its existing validation thresholds)",
+  "selection": "two coordinate sweeps temperature,pH,DO; independently enumerate expert and its fixed V5.0 threshold grid; require each series final traffic cap; minimize validation pre-update violations then packets then simpler expert then higher thresholds",
+  "budget": 10,
+  "sensitivity": [0,5,10,20],
+  "sensitivity_rule": "freeze 10% expert assignments and thresholds; change only gate percentage; all test/external results exploratory",
+  "ablation": "same frozen experts and thresholds with gate disabled; identical trace configurations"
+}

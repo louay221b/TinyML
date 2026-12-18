@@ -1,0 +1,409 @@
+{
+  "protocol": "P-UrgSync chronological window-rank v2; fixed 60/20/20",
+  "input_sha256": "73effa457dcdc8f9c645709c6a06d297aa92d4a2c0eb5365a61583b95235dcb8",
+  "preparation_report_sha256": "14f8e377fcac10ddaa6846365de3bbcd6f9c7503966ae4d998237c72b4faed02",
+  "audit_report_sha256": "650eb1540ad2498b975b143a7852a907dc3155c63ad302ebfc492b8cfd1b7a14",
+  "output_sha256": "fcf308dbac3c930ee058aaed9d6239a103eb88ef73f8335cf9773b3445179aa5",
+  "input_rows": 43303,
+  "output_rows": 43256,
+  "purged_rows": 47,
+  "split_cutoffs_utc": [
+    "2021-07-19T15:19:40+00:00",
+    "2021-07-31T18:24:10+00:00"
+  ],
+  "purged_by_candidate_split": {
+    "train": 5,
+    "validation": 29,
+    "test": 13
+  },
+  "previous_partitions": {
+    "train": {
+      "rows": 37193,
+      "negative": 35717,
+      "positive": 1476,
+      "positive_fraction": 0.03968488694109107,
+      "distinct_predicted_sensor_events": 377,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 1468,
+        "ph": 8
+      },
+      "ponds": [
+        "iotpond1",
+        "iotpond11",
+        "iotpond2",
+        "iotpond3",
+        "iotpond4",
+        "iotpond6",
+        "iotpond7",
+        "iotpond8",
+        "iotpond9"
+      ]
+    },
+    "validation": {
+      "rows": 6056,
+      "negative": 5547,
+      "positive": 509,
+      "positive_fraction": 0.08404887714663144,
+      "distinct_predicted_sensor_events": 109,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 509
+      },
+      "ponds": [
+        "iotpond4",
+        "iotpond7"
+      ]
+    },
+    "test": {
+      "rows": 54,
+      "negative": 32,
+      "positive": 22,
+      "positive_fraction": 0.4074074074074074,
+      "distinct_predicted_sensor_events": 10,
+      "positive_windows_by_first_event_sensor": {
+        "ph": 22
+      },
+      "ponds": [
+        "iotpond6",
+        "iotpond7"
+      ]
+    }
+  },
+  "partitions": {
+    "train": {
+      "rows": 25976,
+      "negative": 25241,
+      "positive": 735,
+      "positive_fraction": 0.02829534955343394,
+      "distinct_predicted_sensor_events": 211,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 727,
+        "ph": 8
+      },
+      "ponds": [
+        "iotpond1",
+        "iotpond11",
+        "iotpond2",
+        "iotpond3",
+        "iotpond4",
+        "iotpond6",
+        "iotpond7",
+        "iotpond9"
+      ]
+    },
+    "validation": {
+      "rows": 8632,
+      "negative": 8022,
+      "positive": 610,
+      "positive_fraction": 0.07066728452270621,
+      "distinct_predicted_sensor_events": 136,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 610
+      },
+      "ponds": [
+        "iotpond1",
+        "iotpond7",
+        "iotpond8"
+      ]
+    },
+    "test": {
+      "rows": 8648,
+      "negative": 7986,
+      "positive": 662,
+      "positive_fraction": 0.07654949121184089,
+      "distinct_predicted_sensor_events": 149,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 640,
+        "ph": 22
+      },
+      "ponds": [
+        "iotpond4",
+        "iotpond6",
+        "iotpond7",
+        "iotpond8"
+      ]
+    }
+  },
+  "source_time_intervals": {
+    "train": {
+      "nominal_history_min_utc": "2021-06-18T12:10:57+00:00",
+      "coverage_max_utc": "2021-07-19T15:10:45+00:00"
+    },
+    "validation": {
+      "nominal_history_min_utc": "2021-07-19T15:19:52+00:00",
+      "coverage_max_utc": "2021-07-31T18:23:47+00:00"
+    },
+    "test": {
+      "nominal_history_min_utc": "2021-07-31T18:24:55+00:00",
+      "coverage_max_utc": "2021-12-15T12:47:29+00:00"
+    }
+  },
+  "per_pond_split": [
+    {
+      "split": "train",
+      "pond": "iotpond1",
+      "rows": 1726,
+      "negative": 1668,
+      "positive": 58,
+      "positive_fraction": 0.03360370799536501,
+      "distinct_predicted_sensor_events": 13,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 58
+      },
+      "ponds": [
+        "iotpond1"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond11",
+      "rows": 70,
+      "negative": 65,
+      "positive": 5,
+      "positive_fraction": 0.07142857142857142,
+      "distinct_predicted_sensor_events": 2,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 5
+      },
+      "ponds": [
+        "iotpond11"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond2",
+      "rows": 1225,
+      "negative": 1185,
+      "positive": 40,
+      "positive_fraction": 0.0326530612244898,
+      "distinct_predicted_sensor_events": 10,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 40
+      },
+      "ponds": [
+        "iotpond2"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond3",
+      "rows": 1624,
+      "negative": 1591,
+      "positive": 33,
+      "positive_fraction": 0.020320197044334975,
+      "distinct_predicted_sensor_events": 10,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 33
+      },
+      "ponds": [
+        "iotpond3"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond4",
+      "rows": 658,
+      "negative": 638,
+      "positive": 20,
+      "positive_fraction": 0.030395136778115502,
+      "distinct_predicted_sensor_events": 4,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 20
+      },
+      "ponds": [
+        "iotpond4"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond6",
+      "rows": 2462,
+      "negative": 2431,
+      "positive": 31,
+      "positive_fraction": 0.012591389114541024,
+      "distinct_predicted_sensor_events": 11,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 29,
+        "ph": 2
+      },
+      "ponds": [
+        "iotpond6"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond7",
+      "rows": 17947,
+      "negative": 17455,
+      "positive": 492,
+      "positive_fraction": 0.027414052487880983,
+      "distinct_predicted_sensor_events": 143,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 486,
+        "ph": 6
+      },
+      "ponds": [
+        "iotpond7"
+      ]
+    },
+    {
+      "split": "train",
+      "pond": "iotpond9",
+      "rows": 264,
+      "negative": 208,
+      "positive": 56,
+      "positive_fraction": 0.21212121212121213,
+      "distinct_predicted_sensor_events": 18,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 56
+      },
+      "ponds": [
+        "iotpond9"
+      ]
+    },
+    {
+      "split": "validation",
+      "pond": "iotpond1",
+      "rows": 76,
+      "negative": 58,
+      "positive": 18,
+      "positive_fraction": 0.23684210526315788,
+      "distinct_predicted_sensor_events": 3,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 18
+      },
+      "ponds": [
+        "iotpond1"
+      ]
+    },
+    {
+      "split": "validation",
+      "pond": "iotpond7",
+      "rows": 7482,
+      "negative": 6955,
+      "positive": 527,
+      "positive_fraction": 0.07043571237636996,
+      "distinct_predicted_sensor_events": 116,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 527
+      },
+      "ponds": [
+        "iotpond7"
+      ]
+    },
+    {
+      "split": "validation",
+      "pond": "iotpond8",
+      "rows": 1074,
+      "negative": 1009,
+      "positive": 65,
+      "positive_fraction": 0.06052141527001862,
+      "distinct_predicted_sensor_events": 17,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 65
+      },
+      "ponds": [
+        "iotpond8"
+      ]
+    },
+    {
+      "split": "test",
+      "pond": "iotpond4",
+      "rows": 257,
+      "negative": 192,
+      "positive": 65,
+      "positive_fraction": 0.2529182879377432,
+      "distinct_predicted_sensor_events": 24,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 65
+      },
+      "ponds": [
+        "iotpond4"
+      ]
+    },
+    {
+      "split": "test",
+      "pond": "iotpond6",
+      "rows": 6,
+      "negative": 0,
+      "positive": 6,
+      "positive_fraction": 1.0,
+      "distinct_predicted_sensor_events": 6,
+      "positive_windows_by_first_event_sensor": {
+        "ph": 6
+      },
+      "ponds": [
+        "iotpond6"
+      ]
+    },
+    {
+      "split": "test",
+      "pond": "iotpond7",
+      "rows": 7969,
+      "negative": 7444,
+      "positive": 525,
+      "positive_fraction": 0.0658802861086711,
+      "distinct_predicted_sensor_events": 101,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 509,
+        "ph": 16
+      },
+      "ponds": [
+        "iotpond7"
+      ]
+    },
+    {
+      "split": "test",
+      "pond": "iotpond8",
+      "rows": 416,
+      "negative": 350,
+      "positive": 66,
+      "positive_fraction": 0.15865384615384615,
+      "distinct_predicted_sensor_events": 18,
+      "positive_windows_by_first_event_sensor": {
+        "temperature": 66
+      },
+      "ponds": [
+        "iotpond8"
+      ]
+    }
+  ],
+  "feature_columns": [
+    "temperature_last",
+    "temperature_mean",
+    "temperature_std",
+    "temperature_delta_per_min",
+    "ph_last",
+    "ph_mean",
+    "ph_std",
+    "ph_delta_per_min"
+  ],
+  "config": {
+    "lookback_s": 300,
+    "horizon_s": 300,
+    "max_gap_s": 60,
+    "persistence_samples": 2,
+    "bounds": {
+      "temperature": [
+        25.5,
+        30.5
+      ],
+      "ph": [
+        6.5,
+        8.2
+      ]
+    },
+    "interpretation": "Provisional operating-range excursion target, not fish mortality or observed interventions. Temperature in degrees Celsius; pH dimensionless. DO excluded due to source-header inconsistency and unverified measurement quality.",
+    "source": "Udanor et al., Data in Brief 43 (2022) 108400, section 2, https://doi.org/10.1016/j.dib.2022.108400",
+    "design_status": "Pilot design: 5-minute history/horizon, max 60 s gap and 2 consecutive same-direction violations. Freeze or revise using training and validation only; never select using test results."
+  },
+  "cross_partition_interval_overlap": false,
+  "cross_partition_event_overlap": false,
+  "limitations": [
+    "Cutoffs depend only on times of eligible windows, not labels.",
+    "Original raw-time split already excluded windows crossing its boundaries; they are not recovered.",
+    "Labels are observed first operating-range excursions, not fish-health outcomes.",
+    "Source dependence remains possible; report performance per pond and add grouped held-out pond checks.",
+    "Only currently in-range anchors are included; a separate raw-stream replay is needed for synchronization.",
+    "No model fitting, resampling, threshold tuning or test-based optimization was performed."
+  ]
+}

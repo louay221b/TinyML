@@ -1,0 +1,756 @@
+{
+  "schema_version": "1.1",
+  "sources": {
+    "oman": "10.3390/s26134242",
+    "colombia": "10.17632/dgdr2kfbyt.1",
+    "ku_mwq": "10.17632/34rczh25kc.4",
+    "indonesia": "10.17632/yd36bx6f8f.2",
+    "aquasmart": "10.1016/j.dib.2022.108400",
+    "bangladesh_multivariate": "10.17632/66gw2vjr7n.2",
+    "telkom_dashboard": "10.34820/FK2/CF0VNY"
+  },
+  "aquasmart_missing_ponds": [],
+  "files": {
+    "unified_real_water_quality.csv": {
+      "rows": 587051,
+      "sha256": "a5ccf246110d9ee2775174796761a4efbd9b2da056efa8a54a90245b29478145"
+    },
+    "additional_native_audit_observations.csv": {
+      "rows": 40378,
+      "sha256": "5e866df2bfaea29c2744c9f2a1ec325ada225bfd7951765fe130bf65a5e34f29"
+    },
+    "tinyml_1min_temperature_ph.csv": {
+      "rows": 424284,
+      "sha256": "5b0337418aec350166ece85699c7bd93ee2b560a0765d149926f89dfe6c5d12a"
+    },
+    "tinyml_1min_temperature_ph_do.csv": {
+      "rows": 15141,
+      "sha256": "61ac39da10a756b1ae51506777aa4cae5728ab7c662c9ea06c06edc78c9fc9f2"
+    },
+    "unified_3sensor_all_cadences.csv": {
+      "rows": 19486,
+      "sha256": "3ac4ba314a77980ef12ce0ebe5be585e312b4268c844b25b87c70cac825a02e7"
+    },
+    "external_hourly_colombia.csv": {
+      "rows": 4345,
+      "sha256": "a06da2b7d7411d6342fefcbd4ed132b36e3087ceee3b69bcc1b1586f6643ba29"
+    }
+  },
+  "source_members": [
+    {
+      "source": "oman",
+      "series": "oman_offline",
+      "input_rows": 35304,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 541,
+      "output_rows": 3772,
+      "member": "DO-Forecasting-Tilapia-Dataset/data/raw/offline/raw_readings.csv",
+      "sha256": "cb265da2d65254d661c5c82e6ad44ad362e81105e41eea8d50e7f6931216d863",
+      "archive_rows": 41663,
+      "excluded_late_offline_rows": 6359
+    },
+    {
+      "source": "oman",
+      "series": "oman_live",
+      "input_rows": 102670,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 11391,
+      "member": "DO-Forecasting-Tilapia-Dataset/data/raw/live/raw_readings_new.csv",
+      "sha256": "051d87cc7e0ea072a08ccbe8a2fae182011586b527eae1df253bb5490bddd35e",
+      "archive_rows": 102670,
+      "excluded_late_offline_rows": 0
+    },
+    {
+      "source": "colombia",
+      "series": "monteria_hourly",
+      "input_rows": 4345,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 4345,
+      "member": "Water Quality Monitoring Dataset for Tilapia (Oreochromis niloticus) Aquaculture in Monter\u00eda, Colombia (2024)/Monteria_Aquaculture_Data.xlsx",
+      "sha256": "c7504451fe0d2d19a7796d3901cdec16b3789c1952820ba0e4685b3a21db61b3",
+      "daily_averages": "excluded: duplicate aggregation"
+    },
+    {
+      "source": "ku_mwq",
+      "series": "ku_30cm",
+      "input_rows": 9623,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 9212,
+      "member": "KU-MWQ A Dataset for Monitoring Water Quality Using Digital Sensors/Sensor data for 30 cm.xlsx",
+      "sha256": "524f6cdecf15cb83e2e82d5db743233034e9e212b4e46c3e1b57cc0b305eb3e8",
+      "depth_cm": 30
+    },
+    {
+      "source": "ku_mwq",
+      "series": "ku_60cm",
+      "input_rows": 9623,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 9212,
+      "member": "KU-MWQ A Dataset for Monitoring Water Quality Using Digital Sensors/Sensor data for 60 cm.xlsx",
+      "sha256": "b4495c7860d614ff9487bb656514e70c53357bb05a94c980f9845ad8a620ce8e",
+      "depth_cm": 60
+    },
+    {
+      "source": "indonesia",
+      "series": "indonesia_raw_minutes",
+      "input_rows": 505730,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 48081,
+      "member": "A Simple Dataset of Aquaponic Fish Pond Water Quality Measurement using Internet of Things devices/pond_iot_2023_raw.csv",
+      "sha256": "ac69aff715a31f3f35439247b02d9e7bf95e409652bf88e5f15329c6effb9dba",
+      "filtered_file": "excluded: subset of raw file",
+      "TDS_unit": "mg/L (ppm) as described by source; no conductivity conversion"
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond1",
+      "input_rows": 83126,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 42447,
+      "file": "IoTpond1.csv",
+      "sha256": "102187a176eb642718632221cbb4cf880dd10fa4b6ca23c2e75bb560cfd4a8a6",
+      "audited_sha256": "102187a176eb642718632221cbb4cf880dd10fa4b6ca23c2e75bb560cfd4a8a6",
+      "hash_match": "exact",
+      "source_rows": 83126,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond10",
+      "input_rows": 620,
+      "dropped_unparseable_time": 310,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 155,
+      "file": "IoTPond10.csv",
+      "sha256": "66c1fb6c5c95654b5862e05e4126cc440b8dc772ec8658d6e466ab36068afd15",
+      "audited_sha256": "66c1fb6c5c95654b5862e05e4126cc440b8dc772ec8658d6e466ab36068afd15",
+      "hash_match": "exact",
+      "source_rows": 620,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond11",
+      "input_rows": 3165,
+      "dropped_unparseable_time": 2538,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 298,
+      "file": "IoTPond11.csv",
+      "sha256": "7ecc7d213e9aaa4bf95e6aec504b592d8d7901f01e50d2e44476967700f10c41",
+      "audited_sha256": "7ecc7d213e9aaa4bf95e6aec504b592d8d7901f01e50d2e44476967700f10c41",
+      "hash_match": "exact",
+      "source_rows": 3165,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond12",
+      "input_rows": 3590,
+      "dropped_unparseable_time": 3564,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 13,
+      "file": "IoTPond12.csv",
+      "sha256": "f7bf7bcf03e7bb5d4c81cfc2890be5b0b358b894664b9fab762229df7e3ba163",
+      "audited_sha256": "f7bf7bcf03e7bb5d4c81cfc2890be5b0b358b894664b9fab762229df7e3ba163",
+      "hash_match": "exact",
+      "source_rows": 3590,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond2",
+      "input_rows": 91034,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 40096,
+      "file": "IoTPond2.csv",
+      "sha256": "be6b8d9113d2c32d82a6fe8fa51538bcd1085a1034681e8b7f2d67275436eb63",
+      "audited_sha256": "be6b8d9113d2c32d82a6fe8fa51538bcd1085a1034681e8b7f2d67275436eb63",
+      "hash_match": "exact",
+      "source_rows": 172249,
+      "cross_pond_duplicate_rows_excluded": 81215
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond3",
+      "input_rows": 169185,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 72586,
+      "file": "IoTPond3.csv",
+      "sha256": "a1980e80250bfd610274acb3e281ebf93ba2b1e5449c61982bf97d262f8c01be",
+      "audited_sha256": "a1980e80250bfd610274acb3e281ebf93ba2b1e5449c61982bf97d262f8c01be",
+      "hash_match": "exact",
+      "source_rows": 169185,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond4",
+      "input_rows": 89844,
+      "dropped_unparseable_time": 47,
+      "collapsed_same_precise_timestamp_rows": 44,
+      "output_rows": 45784,
+      "file": "IoTPond4.csv",
+      "sha256": "ff3822f2e28b191e126d9b92fc6ea6a7be36b1fc5924ac97af1a83f7ec598634",
+      "audited_sha256": "ff3822f2e28b191e126d9b92fc6ea6a7be36b1fc5924ac97af1a83f7ec598634",
+      "hash_match": "exact",
+      "source_rows": 89844,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond6",
+      "input_rows": 91050,
+      "dropped_unparseable_time": 35,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 45884,
+      "file": "IoTPond6.csv",
+      "sha256": "5da60c205dc569f147ec9f20b285c869884171741316a3b9af052850b68193ed",
+      "audited_sha256": "5da60c205dc569f147ec9f20b285c869884171741316a3b9af052850b68193ed",
+      "hash_match": "exact",
+      "source_rows": 91050,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond7",
+      "input_rows": 279612,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 114645,
+      "file": "IoTPond7.csv",
+      "sha256": "2843c355ea53f5ecfb022279fd4689552d9576bbcff7553dbb8652757bb9f1e3",
+      "audited_sha256": "2843c355ea53f5ecfb022279fd4689552d9576bbcff7553dbb8652757bb9f1e3",
+      "hash_match": "exact",
+      "source_rows": 279612,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond8",
+      "input_rows": 70744,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 31325,
+      "file": "IoTPond8.csv",
+      "sha256": "1260a962f979876a1d451a55208bcd9e7fef077e3d13ccfee98863f6afb128a7",
+      "audited_sha256": "1260a962f979876a1d451a55208bcd9e7fef077e3d13ccfee98863f6afb128a7",
+      "hash_match": "exact",
+      "source_rows": 70744,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "aquasmart",
+      "series": "iotpond9",
+      "input_rows": 151785,
+      "dropped_unparseable_time": 0,
+      "collapsed_same_precise_timestamp_rows": 0,
+      "output_rows": 67427,
+      "file": "IoTPond9.csv",
+      "sha256": "9e3aea85c8f2b68504548e3ef273a8cb032a2817118d82da4a6b5758e615bf54",
+      "audited_sha256": "9e3aea85c8f2b68504548e3ef273a8cb032a2817118d82da4a6b5758e615bf54",
+      "hash_match": "exact",
+      "source_rows": 151785,
+      "cross_pond_duplicate_rows_excluded": 0
+    },
+    {
+      "source": "bangladesh_multivariate",
+      "member": "IoT-Enabled Multivariate Water Quality Dataset for/01_All_Ponds_Integrated_Raw_Data.csv",
+      "sha256": "8b1fdc1c86def145c422aa41756e041a71f23626cb9f91a9311e3aa0aab82703",
+      "archive_sha256": "5ca5519b12da8a8d180ae3cf0c04620b3907f2f19924240c1fe89f3884d20e3c",
+      "input_rows": 34940,
+      "ignored_derived_members": [
+        {
+          "member": "IoT-Enabled Multivariate Water Quality Dataset for/02_All_Ponds_Processed_Imputed.csv",
+          "sha256": "ec3dd035cf3d315d0d705ec812c48fa6c12bbc035791c887687064efba4fddf4"
+        },
+        {
+          "member": "IoT-Enabled Multivariate Water Quality Dataset for/03_All_Ponds_WQI_Calculated.csv",
+          "sha256": "81103742c10aab94a7e185d8be183d1cc4899434c99c560c55ade65da6b3de14"
+        }
+      ],
+      "output_rows": 34939,
+      "dropped_unparseable_time": 1
+    },
+    {
+      "source": "telkom_dashboard",
+      "member": "Smart Aqualcuture Dashboard - June Data.csv",
+      "sha256": "5b4d824cea666ffe646ef590a9693e7f4a69320c35a5da864b8721a96f9475bc",
+      "md5": "b620111bacdb4c7ff06933afdfd7b3ce",
+      "input_rows": 5439,
+      "output_rows": 5439,
+      "dropped_unparseable_time": 0
+    }
+  ],
+  "counts": [
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond1",
+      "rows": 42447,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 42446,
+        "ph": 42407,
+        "do_mg_l": 0,
+        "turbidity_ntu": 42447,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 42404,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 18079,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 18251,
+        "test": 16537,
+        "validation": 7657,
+        "boundary_excluded": 2
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond10",
+      "rows": 155,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 148,
+        "ph": 146,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 145,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 37,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 87,
+        "test": 68
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond11",
+      "rows": 298,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 298,
+        "ph": 298,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 298,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 45,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 298
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond12",
+      "rows": 13,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 13,
+        "ph": 13,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 13,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 13
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond2",
+      "rows": 40096,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 40096,
+        "ph": 13572,
+        "do_mg_l": 0,
+        "turbidity_ntu": 40096,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 13572,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 6924,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "test": 34470,
+        "train": 5626
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond3",
+      "rows": 72586,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 72576,
+        "ph": 72581,
+        "do_mg_l": 0,
+        "turbidity_ntu": 72586,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 72570,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 43285,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 30658,
+        "test": 26694,
+        "validation": 15233,
+        "boundary_excluded": 1
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond4",
+      "rows": 45784,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 45783,
+        "ph": 45776,
+        "do_mg_l": 0,
+        "turbidity_ntu": 45784,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 45775,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 18434,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 18248,
+        "test": 17200,
+        "validation": 10336
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond6",
+      "rows": 45884,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 45884,
+        "ph": 45071,
+        "do_mg_l": 0,
+        "turbidity_ntu": 45884,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 45070,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 18476,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "train": 22572,
+        "test": 16089,
+        "validation": 7222,
+        "boundary_excluded": 1
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond7",
+      "rows": 114645,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 114639,
+        "ph": 94694,
+        "do_mg_l": 0,
+        "turbidity_ntu": 114585,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 94687,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 63227,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "test": 67004,
+        "train": 31505,
+        "validation": 16134,
+        "boundary_excluded": 2
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond8",
+      "rows": 31325,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 31321,
+        "ph": 18604,
+        "do_mg_l": 0,
+        "turbidity_ntu": 18580,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 18600,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 10867,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "test": 16934,
+        "validation": 9212,
+        "train": 5178,
+        "boundary_excluded": 1
+      }
+    },
+    {
+      "source": "aquasmart",
+      "series_id": "iotpond9",
+      "rows": 67427,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 67426,
+        "ph": 66798,
+        "do_mg_l": 0,
+        "turbidity_ntu": 33589,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 66796,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 37046,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "test": 31922,
+        "train": 25436,
+        "validation": 10068,
+        "boundary_excluded": 1
+      }
+    },
+    {
+      "source": "colombia",
+      "series_id": "monteria_hourly",
+      "rows": 4345,
+      "cadence_s": 3600,
+      "valid": {
+        "temperature_c": 4345,
+        "ph": 4345,
+        "do_mg_l": 4345,
+        "turbidity_ntu": 4345,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "external_candidate": 4345
+      }
+    },
+    {
+      "source": "indonesia",
+      "series_id": "indonesia_raw_minutes",
+      "rows": 48081,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 48081,
+        "ph": 47994,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 48081
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "quality_only": 48081
+      }
+    },
+    {
+      "source": "ku_mwq",
+      "series_id": "ku_30cm",
+      "rows": 9212,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 9212,
+        "ph": 9212,
+        "do_mg_l": 0,
+        "turbidity_ntu": 9212,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 9212,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 4233,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "external_candidate": 9212
+      }
+    },
+    {
+      "source": "ku_mwq",
+      "series_id": "ku_60cm",
+      "rows": 9212,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 9212,
+        "ph": 0,
+        "do_mg_l": 0,
+        "turbidity_ntu": 9212,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "external_candidate": 9212
+      }
+    },
+    {
+      "source": "oman",
+      "series_id": "oman_live",
+      "rows": 11391,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 11386,
+        "ph": 11386,
+        "do_mg_l": 11385,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 11386,
+      "tp_do_1min": 11385,
+      "tp_5min_ready": 11316,
+      "tp_do_5min_ready": 11315,
+      "partitions": {
+        "test": 7669,
+        "validation": 3722
+      }
+    },
+    {
+      "source": "oman",
+      "series_id": "oman_offline",
+      "rows": 3772,
+      "cadence_s": 60,
+      "valid": {
+        "temperature_c": 3758,
+        "ph": 3756,
+        "do_mg_l": 3756,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 3756,
+      "tp_do_1min": 3756,
+      "tp_5min_ready": 3669,
+      "tp_do_5min_ready": 3669,
+      "partitions": {
+        "train": 3772
+      }
+    },
+    {
+      "source": "bangladesh_multivariate",
+      "series_id": "bd_multivariate_pond1",
+      "rows": 11898,
+      "cadence_s": null,
+      "valid": {
+        "temperature_c": 0,
+        "ph": 0,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "quality_only": 11898
+      }
+    },
+    {
+      "source": "bangladesh_multivariate",
+      "series_id": "bd_multivariate_pond2",
+      "rows": 11299,
+      "cadence_s": null,
+      "valid": {
+        "temperature_c": 0,
+        "ph": 0,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "quality_only": 11299
+      }
+    },
+    {
+      "source": "bangladesh_multivariate",
+      "series_id": "bd_multivariate_pond3",
+      "rows": 11742,
+      "cadence_s": null,
+      "valid": {
+        "temperature_c": 0,
+        "ph": 0,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "quality_only": 11742
+      }
+    },
+    {
+      "source": "telkom_dashboard",
+      "series_id": "telkom_df_stream",
+      "rows": 5439,
+      "cadence_s": null,
+      "valid": {
+        "temperature_c": 0,
+        "ph": 0,
+        "do_mg_l": 0,
+        "turbidity_ntu": 0,
+        "tds_mg_l": 0
+      },
+      "tp_1min": 0,
+      "tp_do_1min": 0,
+      "tp_5min_ready": 0,
+      "tp_do_5min_ready": 0,
+      "partitions": {
+        "quality_only": 5439
+      }
+    }
+  ],
+  "notes": [
+    "Derived from source measurements; not independent biological labels, no interpolation or missing-sensor imputation.",
+    "AquaSmart oxygen, ammonia and nitrate retained only in *_reported fields with reported units; no DO conversion, pond8 also excluded from trusted DO. Turbidity without explicit NTU is reported only.",
+    "Indonesia retained as quality-only due recorded minute resolution and pH disagreements; repeated recorded minute is not necessarily duplicate.",
+    "Colombia native hourly data never resampled; separate cadence. KU depths are different series of same pond.",
+    "Minute medians require every retained observation for that sensor valid and source minimum count (Oman 5 distinct timestamps; other sources 1); nulls indicate absent or invalid.",
+    "Readiness means contiguous 11 observations (five history + anchor + five future) in same partition/source; no actual ML label computed.",
+    "Do not use source/site identifiers as learned numeric measurements; same-site splits not external-generalization proof.",
+    "New sources retained at native recorded timestamps as quality-only, all raw signals preserved in reported fields.",
+    "No verified units inferred; nominal median cadence is documented in audit only, canonical cadence_s blank for irregular records.",
+    "Old master cells and four learning/external derivative files unchanged; V4 label eligibility unchanged."
+  ],
+  "base_master_sha256": "eb6580ef8f1103dc5173e3343a38bd25808afc659e987880d99af9fb04206ee8",
+  "verification": {
+    "old_master_cells_identical": true,
+    "existing_derivative_hashes_identical": true,
+    "new_native_rows": 40378,
+    "new_eligible_minute_rows": 0
+  }
+}

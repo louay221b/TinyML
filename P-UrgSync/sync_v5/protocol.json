@@ -1,0 +1,14 @@
+{
+  "version": "V5.0 exploratory",
+  "seed": 42,
+  "status": "V4 test and KU have already been viewed; no new independent confirmatory test. Freeze this V5 protocol before replay; fit train only, select validation only.",
+  "budget_fraction_percent": 10,
+  "budget_reference": "causal per-series shadow reactive guard+heartbeat; counts all reset packets; counters persist across gaps within each partition",
+  "admission": "optional packet allowed only if optional_count+1 <= floor(0.10*shadow_count) AND actual_count+1 <= shadow_count+floor(0.10*shadow_count); mandatory reset/guard/heartbeat NEVER blocked; mandatory packets may exceed prefix cap, report exceedances",
+  "residual": "signed normalized five-minute benefit minus causal linear projected benefit, learned with 7-8-1 MLPRegressor, 7th input is linear projected benefit; train-only informative residual contexts retained, sample zeros max(min(100000,max(20000,40*informative)),available); if both groups, equal total loss weights; bounded output -1..1",
+  "qat": "PTQ train-only scales frozen, 10 epochs train-only fake quantization with STE and Adam lr .001, batch 512; same integer reference forward as PTQ; no hardware",
+  "thresholds": {"linear":[0.2,0.4,0.6,0.8,1.0,1.01],"classifier":[0.2,0.4,0.6,0.8,0.9,0.95,0.99,1.01],"residual":[0.02,0.1,0.2,0.4,0.6,0.8,1.01]},
+  "selection": "two deterministic coordinate sweeps temperature,pH,DO from all disabled; validation only, per-series final total <= shadow+floor(10% shadow); objective pooled pre-update violations then packets then higher thresholds. If no improvement, disabled policy. Select model family only by validation objective.",
+  "ablation": ["linear vs residual float vs residual PTQ vs residual QAT", "same selected residual QAT thresholds with gate off", "classifier models under identical gate"],
+  "evaluation": "same complete sensor configurations and frozen chronology from V4; old held-out splits are exploratory, no new DO site; zero post-guard errors by model construction"
+}

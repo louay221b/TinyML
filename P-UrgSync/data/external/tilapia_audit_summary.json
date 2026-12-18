@@ -1,0 +1,653 @@
+{
+  "purpose": "Exploratory suitability audit; no model fitting or independent confirmatory test",
+  "sources": {
+    "oman": "https://doi.org/10.3390/s26134242",
+    "colombia": "https://doi.org/10.17632/dgdr2kfbyt.1"
+  },
+  "history_s": 300,
+  "horizon_s": 300,
+  "max_gap_s": 60,
+  "min_distinct_readings_per_minute": 5,
+  "target_bounds": {
+    "temperature_v2": {
+      "sensor": "temperature",
+      "lower": 25.5,
+      "upper": 30.5
+    },
+    "ph_v2": {
+      "sensor": "ph",
+      "lower": 6.5,
+      "upper": 8.2
+    },
+    "ph_upper9_sensitivity": {
+      "sensor": "ph",
+      "lower": 6.5,
+      "upper": 9.0
+    },
+    "do_below5_warning": {
+      "sensor": "do",
+      "lower": 5.0,
+      "upper": null
+    },
+    "do_below3_hypoxia": {
+      "sensor": "do",
+      "lower": 3.0,
+      "upper": null
+    }
+  },
+  "oman": {
+    "offline_file": {
+      "member": "DO-Forecasting-Tilapia-Dataset/data/raw/offline/raw_readings.csv",
+      "sha256": "cb265da2d65254d661c5c82e6ad44ad362e81105e41eea8d50e7f6931216d863"
+    },
+    "live_file": {
+      "member": "DO-Forecasting-Tilapia-Dataset/data/raw/live/raw_readings_new.csv",
+      "sha256": "051d87cc7e0ea072a08ccbe8a2fae182011586b527eae1df253bb5490bddd35e"
+    },
+    "offline_full_file_stats": {
+      "rows": 41663,
+      "first_time": "2026-03-26 19:56:13.394171",
+      "last_time": "2026-04-27 22:15:35.227306",
+      "additional_same_timestamp_rows": 541,
+      "time_order_inversions": 23,
+      "conflicting_timestamp_groups": {
+        "temperature": 0,
+        "ph": 2,
+        "do": 2
+      },
+      "zero_do_rows": 7,
+      "interval_seconds": {
+        "0.0": 0.000378,
+        "0.01": 0.001999,
+        "0.5": 6.747838,
+        "0.9": 7.720104,
+        "0.95": 8.17,
+        "0.99": 10.07371520000004,
+        "1.0": 1561254.706926
+      },
+      "distinct_timestamp_gaps_over_60s": 17,
+      "sensor_quantiles": {
+        "temperature": {
+          "0.0": 22.474,
+          "0.01": 23.086,
+          "0.5": 26.553,
+          "0.9": 28.592,
+          "0.95": 29.612,
+          "0.99": 33.079,
+          "1.0": 33.147
+        },
+        "ph": {
+          "0.0": 7.163,
+          "0.01": 7.279,
+          "0.5": 7.804,
+          "0.9": 8.268,
+          "0.95": 8.572,
+          "0.99": 10.311,
+          "1.0": 10.378
+        },
+        "do": {
+          "0.0": 0.0,
+          "0.01": 3.10962,
+          "0.5": 7.971,
+          "0.9": 9.338,
+          "0.95": 9.735,
+          "0.99": 10.627,
+          "1.0": 16.676
+        }
+      },
+      "broad_invalid_rows": {
+        "temperature": 0,
+        "ph": 0,
+        "do": 7
+      }
+    },
+    "offline_rows_excluded_from_april_1": 6359,
+    "offline_exclusive_end_local": "2026-04-01T00:00:00",
+    "offline_live_fingerprint_overlap": {
+      "0": {
+        "nearby_timestamp_offline_rows": 1890,
+        "exact_three_sensor_matches": 0,
+        "matches_by_offline_date": {}
+      },
+      "-4": {
+        "nearby_timestamp_offline_rows": 2445,
+        "exact_three_sensor_matches": 2427,
+        "matches_by_offline_date": {
+          "2026-04-01": 163,
+          "2026-04-09": 2264
+        }
+      },
+      "4": {
+        "nearby_timestamp_offline_rows": 2106,
+        "exact_three_sensor_matches": 0,
+        "matches_by_offline_date": {}
+      }
+    },
+    "offline_before_april_1": {
+      "stats": {
+        "rows": 35304,
+        "first_time": "2026-03-26 19:56:13.394171",
+        "last_time": "2026-03-31 10:35:28.363201",
+        "additional_same_timestamp_rows": 541,
+        "time_order_inversions": 23,
+        "conflicting_timestamp_groups": {
+          "temperature": 0,
+          "ph": 2,
+          "do": 2
+        },
+        "zero_do_rows": 0,
+        "interval_seconds": {
+          "0.0": 0.000378,
+          "0.01": 0.0016745400000000002,
+          "0.5": 6.7568525,
+          "0.9": 7.856238800000001,
+          "0.95": 8.231667599999998,
+          "0.99": 10.131694969999998,
+          "1.0": 91134.072124
+        },
+        "distinct_timestamp_gaps_over_60s": 13,
+        "sensor_quantiles": {
+          "temperature": {
+            "0.0": 23.018,
+            "0.01": 23.086,
+            "0.5": 26.145,
+            "0.9": 27.505,
+            "0.95": 28.388,
+            "0.99": 29.0,
+            "1.0": 29.476
+          },
+          "ph": {
+            "0.0": 7.163,
+            "0.01": 7.503,
+            "0.5": 7.87,
+            "0.9": 8.231,
+            "0.95": 8.494,
+            "0.99": 8.850970000000002,
+            "1.0": 9.091
+          },
+          "do": {
+            "0.0": 3.965,
+            "0.01": 5.84403,
+            "0.5": 8.043,
+            "0.9": 9.290700000000001,
+            "0.95": 9.631849999999998,
+            "0.99": 10.226,
+            "1.0": 11.817
+          }
+        },
+        "broad_invalid_rows": {
+          "temperature": 0,
+          "ph": 0,
+          "do": 0
+        }
+      },
+      "distinct_minutes": 3772,
+      "minutes_with_at_least_5_distinct_times": 3758,
+      "readings_per_minute": {
+        "0.0": 1.0,
+        "0.01": 7.0,
+        "0.5": 9.0,
+        "0.9": 9.0,
+        "0.95": 14.0,
+        "0.99": 18.0,
+        "1.0": 26.0
+      },
+      "targets": {
+        "temperature_v2": {
+          "native": {
+            "valid_rows": 34763,
+            "eligible_normal_rows": 19645,
+            "observed_confirmed_onsets": 23,
+            "eligible_windows": 19200,
+            "positive_windows": 137,
+            "predictable_distinct_onsets": 23
+          },
+          "minute_median": {
+            "valid_rows": 3758,
+            "eligible_normal_rows": 2032,
+            "observed_confirmed_onsets": 2,
+            "eligible_windows": 2006,
+            "positive_windows": 8,
+            "predictable_distinct_onsets": 2
+          },
+          "minute_consensus": {
+            "valid_rows": 3727,
+            "eligible_normal_rows": 2017,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 1972,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 31
+        },
+        "ph_v2": {
+          "native": {
+            "valid_rows": 34761,
+            "eligible_normal_rows": 29996,
+            "observed_confirmed_onsets": 221,
+            "eligible_windows": 29255,
+            "positive_windows": 2170,
+            "predictable_distinct_onsets": 211
+          },
+          "minute_median": {
+            "valid_rows": 3756,
+            "eligible_normal_rows": 3224,
+            "observed_confirmed_onsets": 14,
+            "eligible_windows": 3149,
+            "positive_windows": 45,
+            "predictable_distinct_onsets": 14
+          },
+          "minute_consensus": {
+            "valid_rows": 3517,
+            "eligible_normal_rows": 3087,
+            "observed_confirmed_onsets": 2,
+            "eligible_windows": 2828,
+            "positive_windows": 6,
+            "predictable_distinct_onsets": 2
+          },
+          "minute_disagreement_count": 239
+        },
+        "ph_upper9_sensitivity": {
+          "native": {
+            "valid_rows": 34761,
+            "eligible_normal_rows": 34733,
+            "observed_confirmed_onsets": 5,
+            "eligible_windows": 33879,
+            "positive_windows": 102,
+            "predictable_distinct_onsets": 5
+          },
+          "minute_median": {
+            "valid_rows": 3756,
+            "eligible_normal_rows": 3753,
+            "observed_confirmed_onsets": 1,
+            "eligible_windows": 3666,
+            "positive_windows": 4,
+            "predictable_distinct_onsets": 1
+          },
+          "minute_consensus": {
+            "valid_rows": 3747,
+            "eligible_normal_rows": 3747,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 3637,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 9
+        },
+        "do_below5_warning": {
+          "native": {
+            "valid_rows": 34761,
+            "eligible_normal_rows": 34627,
+            "observed_confirmed_onsets": 15,
+            "eligible_windows": 33819,
+            "positive_windows": 143,
+            "predictable_distinct_onsets": 10
+          },
+          "minute_median": {
+            "valid_rows": 3756,
+            "eligible_normal_rows": 3739,
+            "observed_confirmed_onsets": 3,
+            "eligible_windows": 3658,
+            "positive_windows": 8,
+            "predictable_distinct_onsets": 3
+          },
+          "minute_consensus": {
+            "valid_rows": 3737,
+            "eligible_normal_rows": 3732,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 3635,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 19
+        },
+        "do_below3_hypoxia": {
+          "native": {
+            "valid_rows": 34761,
+            "eligible_normal_rows": 34761,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 33907,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_median": {
+            "valid_rows": 3756,
+            "eligible_normal_rows": 3756,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 3669,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_consensus": {
+            "valid_rows": 3756,
+            "eligible_normal_rows": 3756,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 3669,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 0
+        }
+      }
+    },
+    "live": {
+      "stats": {
+        "rows": 102670,
+        "first_time": "2026-04-01 13:57:04.226656",
+        "last_time": "2026-04-10 07:49:34.631639",
+        "additional_same_timestamp_rows": 0,
+        "time_order_inversions": 0,
+        "conflicting_timestamp_groups": {
+          "temperature": 0,
+          "ph": 0,
+          "do": 0
+        },
+        "zero_do_rows": 2,
+        "interval_seconds": {
+          "0.0": 5.5e-05,
+          "0.01": 5.73716716,
+          "0.5": 6.557289,
+          "0.9": 6.658699,
+          "0.95": 6.6660056,
+          "0.99": 7.98726804,
+          "1.0": 72031.769199
+        },
+        "distinct_timestamp_gaps_over_60s": 9,
+        "sensor_quantiles": {
+          "temperature": {
+            "0.0": 24.99,
+            "0.01": 25.125,
+            "0.5": 27.981,
+            "0.9": 29.476,
+            "0.95": 29.884,
+            "0.99": 30.632,
+            "1.0": 32.127
+          },
+          "ph": {
+            "0.0": 7.186,
+            "0.01": 7.43,
+            "0.5": 8.217,
+            "0.9": 8.592,
+            "0.95": 8.742,
+            "0.99": 9.309,
+            "1.0": 9.931
+          },
+          "do": {
+            "0.0": 0.0,
+            "0.01": 5.692,
+            "0.5": 7.744,
+            "0.9": 9.148,
+            "0.95": 9.569,
+            "0.99": 10.441619999999995,
+            "1.0": 14.138
+          }
+        },
+        "broad_invalid_rows": {
+          "temperature": 0,
+          "ph": 0,
+          "do": 2
+        }
+      },
+      "distinct_minutes": 11391,
+      "minutes_with_at_least_5_distinct_times": 11386,
+      "readings_per_minute": {
+        "0.0": 1.0,
+        "0.01": 7.0,
+        "0.5": 9.0,
+        "0.9": 9.0,
+        "0.95": 10.0,
+        "0.99": 10.0,
+        "1.0": 13.0
+      },
+      "targets": {
+        "temperature_v2": {
+          "native": {
+            "valid_rows": 102670,
+            "eligible_normal_rows": 98377,
+            "observed_confirmed_onsets": 35,
+            "eligible_windows": 97651,
+            "positive_windows": 198,
+            "predictable_distinct_onsets": 34
+          },
+          "minute_median": {
+            "valid_rows": 11386,
+            "eligible_normal_rows": 10908,
+            "observed_confirmed_onsets": 4,
+            "eligible_windows": 10851,
+            "positive_windows": 11,
+            "predictable_distinct_onsets": 3
+          },
+          "minute_consensus": {
+            "valid_rows": 11347,
+            "eligible_normal_rows": 10894,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 10796,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 39
+        },
+        "ph_v2": {
+          "native": {
+            "valid_rows": 102670,
+            "eligible_normal_rows": 49106,
+            "observed_confirmed_onsets": 634,
+            "eligible_windows": 48788,
+            "positive_windows": 2324,
+            "predictable_distinct_onsets": 634
+          },
+          "minute_median": {
+            "valid_rows": 11386,
+            "eligible_normal_rows": 5417,
+            "observed_confirmed_onsets": 29,
+            "eligible_windows": 5382,
+            "positive_windows": 63,
+            "predictable_distinct_onsets": 29
+          },
+          "minute_consensus": {
+            "valid_rows": 10785,
+            "eligible_normal_rows": 5191,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 5033,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 601
+        },
+        "ph_upper9_sensitivity": {
+          "native": {
+            "valid_rows": 102670,
+            "eligible_normal_rows": 99601,
+            "observed_confirmed_onsets": 24,
+            "eligible_windows": 98943,
+            "positive_windows": 221,
+            "predictable_distinct_onsets": 24
+          },
+          "minute_median": {
+            "valid_rows": 11386,
+            "eligible_normal_rows": 11045,
+            "observed_confirmed_onsets": 5,
+            "eligible_windows": 10985,
+            "positive_windows": 19,
+            "predictable_distinct_onsets": 5
+          },
+          "minute_consensus": {
+            "valid_rows": 11355,
+            "eligible_normal_rows": 11030,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 10922,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 31
+        },
+        "do_below5_warning": {
+          "native": {
+            "valid_rows": 102668,
+            "eligible_normal_rows": 102576,
+            "observed_confirmed_onsets": 7,
+            "eligible_windows": 101851,
+            "positive_windows": 156,
+            "predictable_distinct_onsets": 4
+          },
+          "minute_median": {
+            "valid_rows": 11385,
+            "eligible_normal_rows": 11376,
+            "observed_confirmed_onsets": 1,
+            "eligible_windows": 11318,
+            "positive_windows": 4,
+            "predictable_distinct_onsets": 1
+          },
+          "minute_consensus": {
+            "valid_rows": 11373,
+            "eligible_normal_rows": 11367,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 11251,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 12
+        },
+        "do_below3_hypoxia": {
+          "native": {
+            "valid_rows": 102668,
+            "eligible_normal_rows": 102668,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 101913,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_median": {
+            "valid_rows": 11385,
+            "eligible_normal_rows": 11385,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 11325,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_consensus": {
+            "valid_rows": 11385,
+            "eligible_normal_rows": 11385,
+            "observed_confirmed_onsets": 0,
+            "eligible_windows": 11325,
+            "positive_windows": 0,
+            "predictable_distinct_onsets": 0
+          },
+          "minute_disagreement_count": 0
+        }
+      }
+    },
+    "event_log": {
+      "member": "DO-Forecasting-Tilapia-Dataset/data/events/event_logs_new.csv",
+      "sha256": "b01c106ca69b184c6cecdd03ed0ba77f7cd9a4ccc45e2cc53e6d5b193e7d8a3f",
+      "rows": 40,
+      "used_as_model_features_or_ground_truth": false
+    }
+  },
+  "colombia": {
+    "file": {
+      "member": "Water Quality Monitoring Dataset for Tilapia (Oreochromis niloticus) Aquaculture in Monter\u00eda, Colombia (2024)/Monteria_Aquaculture_Data.xlsx",
+      "sha256": "c7504451fe0d2d19a7796d3901cdec16b3789c1952820ba0e4685b3a21db61b3"
+    },
+    "stats": {
+      "rows": 4345,
+      "first_time": "2024-01-01 00:00:00",
+      "last_time": "2024-06-30 00:00:00",
+      "additional_same_timestamp_rows": 0,
+      "time_order_inversions": 0,
+      "conflicting_timestamp_groups": {
+        "temperature": 0,
+        "ph": 0,
+        "do": 0
+      },
+      "zero_do_rows": 0,
+      "interval_seconds": {
+        "0.0": 3600.0,
+        "0.01": 3600.0,
+        "0.5": 3600.0,
+        "0.9": 3600.0,
+        "0.95": 3600.0,
+        "0.99": 3600.0,
+        "1.0": 3600.0
+      },
+      "distinct_timestamp_gaps_over_60s": 4344,
+      "sensor_quantiles": {
+        "temperature": {
+          "0.0": 25.35523959595856,
+          "0.01": 25.914068474552263,
+          "0.5": 27.30755544046908,
+          "0.9": 28.069868996622226,
+          "0.95": 28.300124506880053,
+          "0.99": 28.677238608700026,
+          "1.0": 29.6557426238618
+        },
+        "ph": {
+          "0.0": 7.006295947160148,
+          "0.01": 7.340425727783814,
+          "0.5": 7.82747495392823,
+          "0.9": 8.096441731840368,
+          "0.95": 8.1633330868012,
+          "0.99": 8.296101710314403,
+          "1.0": 8.539331330670766
+        },
+        "do": {
+          "0.0": 4.598006670924379,
+          "0.01": 5.474728891015815,
+          "0.5": 6.890033794604455,
+          "0.9": 7.673214902475083,
+          "0.95": 7.898143533091648,
+          "0.99": 8.36847882545648,
+          "1.0": 9.01743311254229
+        }
+      },
+      "broad_invalid_rows": {
+        "temperature": 0,
+        "ph": 0,
+        "do": 0
+      }
+    },
+    "daily_aggregate_rows_not_used": 182,
+    "turbidity_quantiles": {
+      "0.0": 1.746863902157756,
+      "0.01": 2.2799593531595623,
+      "0.5": 3.324601460621023,
+      "0.9": 3.882977022449892,
+      "0.95": 4.035722623878819,
+      "0.99": 4.334580511894139,
+      "1.0": 5.236006227941076
+    },
+    "targets": {
+      "temperature_v2": {
+        "outside_reference_rows": 3,
+        "confirmed_two_hourly_observation_onsets": 0
+      },
+      "ph_v2": {
+        "outside_reference_rows": 141,
+        "confirmed_two_hourly_observation_onsets": 5
+      },
+      "ph_upper9_sensitivity": {
+        "outside_reference_rows": 0,
+        "confirmed_two_hourly_observation_onsets": 0
+      },
+      "do_below5_warning": {
+        "outside_reference_rows": 7,
+        "confirmed_two_hourly_observation_onsets": 0
+      },
+      "do_below3_hypoxia": {
+        "outside_reference_rows": 0,
+        "confirmed_two_hourly_observation_onsets": 0
+      }
+    },
+    "eligible_for_five_minute_forecasting": false
+  },
+  "limitations": [
+    "Source-reported IoT measurements, not independently verified fish-health labels.",
+    "Do not merge offline and live: timestamp-shift fingerprint overlap and undocumented offline tail.",
+    "Minute medians are available at the right edge; invalid/conflicting observations invalidate the affected sensor minute.",
+    "Two consecutive native readings and two consecutive minute medians are different persistence definitions.",
+    "Five readings per minute is a provisional coverage criterion, not a calibrated sensor-quality guarantee.",
+    "Oman authors report pH sunlight artefacts and zero DO anomalies; remaining samples are not independently quality-certified.",
+    "DO <5 is an exploratory warning proxy; DO <3 is the Oman article hypoxia reference. V2 temperature/pH thresholds are reference excursions only.",
+    "Hourly Colombia series cannot label 5-minute events; daily aggregates are not new independent observations."
+  ]
+}

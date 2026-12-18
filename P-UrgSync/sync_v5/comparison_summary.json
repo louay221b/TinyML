@@ -1,0 +1,1266 @@
+{
+  "protocol_sha256": "a1c7a030f0e2c56a4efb60a275552267a7e62f8e2e86501a9a68edb297f4be57",
+  "status": "V4 test and KU have already been viewed; no new independent confirmatory test. Freeze this V5 protocol before replay; fit train only, select validation only.",
+  "master_sha256": "eb6580ef8f1103dc5173e3343a38bd25808afc659e987880d99af9fb04206ee8",
+  "training": {
+    "temperature_c": {
+      "contexts": 1012548,
+      "informative_residuals": 320,
+      "sampled": 20320,
+      "sampled_nonzero": 320,
+      "nn_iterations": 100,
+      "convergence_warning": true,
+      "float_train_weighted_mse": 0.009744123714807434,
+      "ptq_train_weighted_mse": 0.05863503474753319,
+      "qat_train_weighted_mse": 0.011167520723803679,
+      "qat_epoch_losses": [
+        0.0174143220728717,
+        0.013302433170919383,
+        0.012448318318122773,
+        0.01183241591939821,
+        0.01177516625412242,
+        0.010936540263402654,
+        0.01122849270894064,
+        0.010921652311258684,
+        0.010926265632987554,
+        0.011167520723803679
+      ],
+      "parameters": 73,
+      "int8_weight_bytes": 64,
+      "int32_bias_bytes": 36
+    },
+    "ph": {
+      "contexts": 1002880,
+      "informative_residuals": 3659,
+      "sampled": 103659,
+      "sampled_nonzero": 3659,
+      "nn_iterations": 83,
+      "convergence_warning": false,
+      "float_train_weighted_mse": 0.04044411598426297,
+      "ptq_train_weighted_mse": 0.04885037546596998,
+      "qat_train_weighted_mse": 0.04058438648825409,
+      "qat_epoch_losses": [
+        0.04128637591847531,
+        0.040843978279313235,
+        0.0415362698839359,
+        0.04113895072121487,
+        0.04167586720665267,
+        0.040869945922003964,
+        0.04023481101193719,
+        0.040671892700455965,
+        0.04172802109107044,
+        0.04058438648825409
+      ],
+      "parameters": 73,
+      "int8_weight_bytes": 64,
+      "int32_bias_bytes": 36
+    },
+    "do_mg_l": {
+      "contexts": 10858,
+      "informative_residuals": 6821,
+      "sampled": 10858,
+      "sampled_nonzero": 6821,
+      "nn_iterations": 100,
+      "convergence_warning": true,
+      "float_train_weighted_mse": 0.04411040073037097,
+      "ptq_train_weighted_mse": 0.04451586199655041,
+      "qat_train_weighted_mse": 0.044026704456576214,
+      "qat_epoch_losses": [
+        0.044290855072529424,
+        0.04417304720999916,
+        0.044226013474524026,
+        0.04417614326133394,
+        0.044149532925152224,
+        0.04416431963723604,
+        0.044125441878156806,
+        0.044038259570848615,
+        0.04404730332147829,
+        0.044026704456576214
+      ],
+      "parameters": 73,
+      "int8_weight_bytes": 64,
+      "int32_bias_bytes": 36
+    }
+  },
+  "best_validation_family": "nn_int8",
+  "thresholds": {
+    "reactive": {
+      "temperature_c": 1.01,
+      "ph": 1.01,
+      "do_mg_l": 1.01
+    },
+    "linear": {
+      "temperature_c": 0.6,
+      "ph": 0.4,
+      "do_mg_l": 1.0
+    },
+    "lr": {
+      "temperature_c": 0.4,
+      "ph": 0.95,
+      "do_mg_l": 0.6
+    },
+    "dt": {
+      "temperature_c": 0.95,
+      "ph": 0.95,
+      "do_mg_l": 0.8
+    },
+    "rf": {
+      "temperature_c": 0.2,
+      "ph": 0.6,
+      "do_mg_l": 0.6
+    },
+    "nn": {
+      "temperature_c": 0.8,
+      "ph": 1.01,
+      "do_mg_l": 0.8
+    },
+    "nn_int8": {
+      "temperature_c": 0.8,
+      "ph": 1.01,
+      "do_mg_l": 0.8
+    },
+    "hybrid_float": {
+      "temperature_c": 0.2,
+      "ph": 0.2,
+      "do_mg_l": 0.1
+    },
+    "hybrid_ptq": {
+      "temperature_c": 0.1,
+      "ph": 0.2,
+      "do_mg_l": 1.01
+    },
+    "hybrid_qat": {
+      "temperature_c": 0.2,
+      "ph": 0.2,
+      "do_mg_l": 0.02
+    }
+  },
+  "quantization": {
+    "validation": {
+      "temperature_c": {
+        "contexts": 710990,
+        "positive": 406,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.0005620332212829998,
+            "AP": 0.20634318336393256,
+            "mean_abs_gap_to_float": 0.032798297787013986
+          },
+          "hybrid_float": {
+            "signed_mae": 0.03253429406671632,
+            "AP": 0.03828829182729293,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.03477598423800421,
+            "AP": 0.040264483367429084,
+            "mean_abs_gap_to_float": 0.00979428995864068
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.033828244080875834,
+            "AP": 0.03598958107340789,
+            "mean_abs_gap_to_float": 0.021324176476686177
+          }
+        }
+      },
+      "ph": {
+        "contexts": 709955,
+        "positive": 724,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.0006377869019867457,
+            "AP": 0.524919320303731,
+            "mean_abs_gap_to_float": 0.023389588801906603
+          },
+          "hybrid_float": {
+            "signed_mae": 0.022979939505645676,
+            "AP": 0.4206671471147201,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.023702466464188086,
+            "AP": 0.4044341478652591,
+            "mean_abs_gap_to_float": 0.005178231882658274
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.022125425244575486,
+            "AP": 0.4181635047841257,
+            "mean_abs_gap_to_float": 0.010530914038752642
+          }
+        }
+      },
+      "do_mg_l": {
+        "contexts": 9589,
+        "positive": 2359,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.29208468036291585,
+            "AP": 0.2525750191782793,
+            "mean_abs_gap_to_float": 0.2441351260813459
+          },
+          "hybrid_float": {
+            "signed_mae": 0.16753323709688797,
+            "AP": 0.3294943694603129,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.16798556090107764,
+            "AP": 0.32643967355067083,
+            "mean_abs_gap_to_float": 0.010693974147124946
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.16528065405882642,
+            "AP": 0.334694952650141,
+            "mean_abs_gap_to_float": 0.01942974479994472
+          }
+        }
+      }
+    },
+    "test": {
+      "temperature_c": {
+        "contexts": 1839844,
+        "positive": 769,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.0004378632101417294,
+            "AP": 0.28354771877144525,
+            "mean_abs_gap_to_float": 0.036313729059249344
+          },
+          "hybrid_float": {
+            "signed_mae": 0.0360784339916537,
+            "AP": 0.09689531464418674,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.03852369870489723,
+            "AP": 0.022742230821282,
+            "mean_abs_gap_to_float": 0.010008768617098245
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.037103483889294187,
+            "AP": 0.12170800086939017,
+            "mean_abs_gap_to_float": 0.021513428887528694
+          }
+        }
+      },
+      "ph": {
+        "contexts": 1229181,
+        "positive": 16694,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.012170054694955423,
+            "AP": 0.28548554340663596,
+            "mean_abs_gap_to_float": 0.43069606357885226
+          },
+          "hybrid_float": {
+            "signed_mae": 0.4234317328082798,
+            "AP": 0.050755006173728724,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.42396978872245045,
+            "AP": 0.04694364137407957,
+            "mean_abs_gap_to_float": 0.005227256773370874
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.40945994305447947,
+            "AP": 0.04962852606588591,
+            "mean_abs_gap_to_float": 0.02129208215033356
+          }
+        }
+      },
+      "do_mg_l": {
+        "contexts": 18008,
+        "positive": 4284,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.3013105286539316,
+            "AP": 0.24807991427398396,
+            "mean_abs_gap_to_float": 0.2437294978159365
+          },
+          "hybrid_float": {
+            "signed_mae": 0.16298157750398104,
+            "AP": 0.3495083719550579,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.16310730291101266,
+            "AP": 0.34814792591468624,
+            "mean_abs_gap_to_float": 0.00964953287833337
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.16297570424976923,
+            "AP": 0.36000244082623595,
+            "mean_abs_gap_to_float": 0.01694915082623735
+          }
+        }
+      }
+    },
+    "external_candidate": {
+      "temperature_c": {
+        "contexts": 108956,
+        "positive": 215,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.000686515657696685,
+            "AP": 0.5829404267674961,
+            "mean_abs_gap_to_float": 0.10058756674825202
+          },
+          "hybrid_float": {
+            "signed_mae": 0.10040077094849505,
+            "AP": 0.10476221899673074,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.10212931146122485,
+            "AP": 0.10694342070934147,
+            "mean_abs_gap_to_float": 0.01034838375563494
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.1324735320819385,
+            "AP": 0.03428447395201837,
+            "mean_abs_gap_to_float": 0.044151458448584716
+          }
+        }
+      },
+      "ph": {
+        "contexts": 54478,
+        "positive": 0,
+        "metrics": {
+          "linear": {
+            "signed_mae": 0.0,
+            "AP": null,
+            "mean_abs_gap_to_float": 0.02612141789666155
+          },
+          "hybrid_float": {
+            "signed_mae": 0.02612141789666155,
+            "AP": null,
+            "mean_abs_gap_to_float": 0.0
+          },
+          "hybrid_ptq": {
+            "signed_mae": 0.026353463713812763,
+            "AP": null,
+            "mean_abs_gap_to_float": 0.004881143424772263
+          },
+          "hybrid_qat": {
+            "signed_mae": 0.032891443852881785,
+            "AP": null,
+            "mean_abs_gap_to_float": 0.014586526291966967
+          }
+        }
+      }
+    }
+  },
+  "replays": {
+    "validation": {
+      "reactive": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10807,
+          "pre_violations": 1201,
+          "post_violations": 0,
+          "predictive_packets": 0,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "linear": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10929,
+          "pre_violations": 1175,
+          "post_violations": 0,
+          "predictive_packets": 172,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "lr": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11250,
+          "pre_violations": 1173,
+          "post_violations": 0,
+          "predictive_packets": 625,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 1121,
+          "prefix_overrun_minutes": 30,
+          "max_prefix_overrun": 3,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "dt": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11237,
+          "pre_violations": 1179,
+          "post_violations": 0,
+          "predictive_packets": 551,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 214,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "rf": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11253,
+          "pre_violations": 1170,
+          "post_violations": 0,
+          "predictive_packets": 614,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 993,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "nn": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10927,
+          "pre_violations": 1165,
+          "post_violations": 0,
+          "predictive_packets": 192,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 78,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "nn_int8": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10922,
+          "pre_violations": 1161,
+          "post_violations": 0,
+          "predictive_packets": 189,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 80,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_float": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10930,
+          "pre_violations": 1169,
+          "post_violations": 0,
+          "predictive_packets": 194,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 195,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_ptq": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11146,
+          "pre_violations": 1181,
+          "post_violations": 0,
+          "predictive_packets": 550,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 704,
+          "prefix_overrun_minutes": 4,
+          "max_prefix_overrun": 2,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_qat": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 10945,
+          "pre_violations": 1182,
+          "post_violations": 0,
+          "predictive_packets": 195,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 1050,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_qat_no_gate": {
+        "all": {
+          "rows": 79562,
+          "decisions": 73506,
+          "packets": 11976,
+          "pre_violations": 1101,
+          "post_violations": 0,
+          "predictive_packets": 1322,
+          "shadow_packets": 10807,
+          "optional_limit": 1077,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 3716,
+          "max_prefix_overrun": 1015,
+          "optional_cap_breach_minutes": 3722,
+          "total_final_cap": 11884
+        },
+        "within_final_cap_each_series": false
+      }
+    },
+    "test": {
+      "reactive": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41558,
+          "pre_violations": 4913,
+          "post_violations": 0,
+          "predictive_packets": 0,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "linear": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 42714,
+          "pre_violations": 4616,
+          "post_violations": 0,
+          "predictive_packets": 1709,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 568,
+          "prefix_overrun_minutes": 11,
+          "max_prefix_overrun": 2,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "lr": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 43938,
+          "pre_violations": 4675,
+          "post_violations": 0,
+          "predictive_packets": 3061,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 6944,
+          "prefix_overrun_minutes": 92,
+          "max_prefix_overrun": 2,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "dt": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 43480,
+          "pre_violations": 4697,
+          "post_violations": 0,
+          "predictive_packets": 2501,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 553,
+          "prefix_overrun_minutes": 24,
+          "max_prefix_overrun": 1,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "rf": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 43549,
+          "pre_violations": 4675,
+          "post_violations": 0,
+          "predictive_packets": 2680,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 2726,
+          "prefix_overrun_minutes": 79,
+          "max_prefix_overrun": 1,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "nn": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41895,
+          "pre_violations": 4832,
+          "post_violations": 0,
+          "predictive_packets": 496,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 119,
+          "prefix_overrun_minutes": 4,
+          "max_prefix_overrun": 2,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "nn_int8": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41879,
+          "pre_violations": 4832,
+          "post_violations": 0,
+          "predictive_packets": 474,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 123,
+          "prefix_overrun_minutes": 4,
+          "max_prefix_overrun": 2,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_float": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41849,
+          "pre_violations": 4833,
+          "post_violations": 0,
+          "predictive_packets": 465,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 101,
+          "prefix_overrun_minutes": 2,
+          "max_prefix_overrun": 1,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_ptq": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 42522,
+          "pre_violations": 4866,
+          "post_violations": 0,
+          "predictive_packets": 1526,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 1269,
+          "prefix_overrun_minutes": 11,
+          "max_prefix_overrun": 1,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_qat": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 41866,
+          "pre_violations": 4860,
+          "post_violations": 0,
+          "predictive_packets": 433,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 1999,
+          "prefix_overrun_minutes": 127,
+          "max_prefix_overrun": 1,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_qat_no_gate": {
+        "all": {
+          "rows": 173885,
+          "decisions": 142946,
+          "packets": 43601,
+          "pre_violations": 4655,
+          "post_violations": 0,
+          "predictive_packets": 2387,
+          "shadow_packets": 41558,
+          "optional_limit": 4151,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 7686,
+          "max_prefix_overrun": 1704,
+          "optional_cap_breach_minutes": 7714,
+          "total_final_cap": 45709
+        },
+        "within_final_cap_each_series": false
+      }
+    },
+    "external_candidate": {
+      "reactive": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "linear": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 6,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "lr": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2032,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 18,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "dt": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2050,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 45,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "rf": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2111,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 97,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 478,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "nn": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 7,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "nn_int8": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2026,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 0,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_float": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2027,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 4,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_ptq": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2062,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 65,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_qat": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2027,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 3,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      },
+      "hybrid_qat_no_gate": {
+        "all": {
+          "rows": 18424,
+          "decisions": 16976,
+          "packets": 2027,
+          "pre_violations": 0,
+          "post_violations": 0,
+          "predictive_packets": 3,
+          "shadow_packets": 2026,
+          "optional_limit": 202,
+          "suppressed_requests": 0,
+          "prefix_overrun_minutes": 0,
+          "max_prefix_overrun": 0,
+          "optional_cap_breach_minutes": 0,
+          "total_final_cap": 2228
+        },
+        "within_final_cap_each_series": true
+      }
+    }
+  },
+  "mixed": {
+    "protocol_sha256": "6df7931b4b21de04febc2335403c988ecd2a18bbbe690547dca8a64e280323a9",
+    "status": "extension after examining V5.0; earlier test and KU observed. All settings and expert/threshold choices still selected using validation only; no claim of untouched test.",
+    "experts": {
+      "temperature_c": "linear",
+      "ph": "linear",
+      "do_mg_l": "nn_int8"
+    },
+    "thresholds": {
+      "temperature_c": 0.6,
+      "ph": 1.01,
+      "do_mg_l": 0.8
+    },
+    "replays": {
+      "validation": {
+        "0": {
+          "all": {
+            "rows": 79562,
+            "decisions": 73506,
+            "packets": 10807,
+            "pre_violations": 1201,
+            "post_violations": 0,
+            "predictive_packets": 0,
+            "shadow_packets": 10807,
+            "optional_limit": 0,
+            "suppressed_requests": 225,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 10807
+          },
+          "within_final_cap_each_series": true
+        },
+        "5": {
+          "all": {
+            "rows": 79562,
+            "decisions": 73506,
+            "packets": 10855,
+            "pre_violations": 1180,
+            "post_violations": 0,
+            "predictive_packets": 77,
+            "shadow_packets": 10807,
+            "optional_limit": 537,
+            "suppressed_requests": 128,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 11344
+          },
+          "within_final_cap_each_series": true
+        },
+        "10": {
+          "all": {
+            "rows": 79562,
+            "decisions": 73506,
+            "packets": 10893,
+            "pre_violations": 1161,
+            "post_violations": 0,
+            "predictive_packets": 134,
+            "shadow_packets": 10807,
+            "optional_limit": 1077,
+            "suppressed_requests": 62,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 11884
+          },
+          "within_final_cap_each_series": true
+        },
+        "20": {
+          "all": {
+            "rows": 79562,
+            "decisions": 73506,
+            "packets": 10929,
+            "pre_violations": 1143,
+            "post_violations": 0,
+            "predictive_packets": 187,
+            "shadow_packets": 10807,
+            "optional_limit": 2158,
+            "suppressed_requests": 3,
+            "prefix_overrun_minutes": 18,
+            "max_prefix_overrun": 1,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 12965
+          },
+          "within_final_cap_each_series": true
+        },
+        "unlimited": {
+          "all": {
+            "rows": 79562,
+            "decisions": 73506,
+            "packets": 10932,
+            "pre_violations": 1144,
+            "post_violations": 0,
+            "predictive_packets": 189,
+            "shadow_packets": 10807,
+            "optional_limit": 1077,
+            "suppressed_requests": 0,
+            "prefix_overrun_minutes": 853,
+            "max_prefix_overrun": 6,
+            "optional_cap_breach_minutes": 3700,
+            "total_final_cap": 11884
+          },
+          "within_final_cap_each_series": false
+        }
+      },
+      "test": {
+        "0": {
+          "all": {
+            "rows": 173885,
+            "decisions": 142946,
+            "packets": 41558,
+            "pre_violations": 4913,
+            "post_violations": 0,
+            "predictive_packets": 0,
+            "shadow_packets": 41558,
+            "optional_limit": 0,
+            "suppressed_requests": 442,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 41558
+          },
+          "within_final_cap_each_series": true
+        },
+        "5": {
+          "all": {
+            "rows": 173885,
+            "decisions": 142946,
+            "packets": 41687,
+            "pre_violations": 4883,
+            "post_violations": 0,
+            "predictive_packets": 167,
+            "shadow_packets": 41558,
+            "optional_limit": 2073,
+            "suppressed_requests": 259,
+            "prefix_overrun_minutes": 194,
+            "max_prefix_overrun": 1,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 43631
+          },
+          "within_final_cap_each_series": true
+        },
+        "10": {
+          "all": {
+            "rows": 173885,
+            "decisions": 142946,
+            "packets": 41772,
+            "pre_violations": 4834,
+            "post_violations": 0,
+            "predictive_packets": 301,
+            "shadow_packets": 41558,
+            "optional_limit": 4151,
+            "suppressed_requests": 111,
+            "prefix_overrun_minutes": 4,
+            "max_prefix_overrun": 2,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 45709
+          },
+          "within_final_cap_each_series": true
+        },
+        "20": {
+          "all": {
+            "rows": 173885,
+            "decisions": 142946,
+            "packets": 41824,
+            "pre_violations": 4801,
+            "post_violations": 0,
+            "predictive_packets": 385,
+            "shadow_packets": 41558,
+            "optional_limit": 8308,
+            "suppressed_requests": 10,
+            "prefix_overrun_minutes": 1,
+            "max_prefix_overrun": 1,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 49866
+          },
+          "within_final_cap_each_series": true
+        },
+        "unlimited": {
+          "all": {
+            "rows": 173885,
+            "decisions": 142946,
+            "packets": 41827,
+            "pre_violations": 4797,
+            "post_violations": 0,
+            "predictive_packets": 392,
+            "shadow_packets": 41558,
+            "optional_limit": 4151,
+            "suppressed_requests": 0,
+            "prefix_overrun_minutes": 3236,
+            "max_prefix_overrun": 19,
+            "optional_cap_breach_minutes": 7672,
+            "total_final_cap": 45709
+          },
+          "within_final_cap_each_series": false
+        }
+      },
+      "external_candidate": {
+        "0": {
+          "all": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 0,
+            "shadow_packets": 2026,
+            "optional_limit": 0,
+            "suppressed_requests": 7,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 2026
+          },
+          "within_final_cap_each_series": true
+        },
+        "5": {
+          "all": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 6,
+            "shadow_packets": 2026,
+            "optional_limit": 100,
+            "suppressed_requests": 0,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 2126
+          },
+          "within_final_cap_each_series": true
+        },
+        "10": {
+          "all": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 6,
+            "shadow_packets": 2026,
+            "optional_limit": 202,
+            "suppressed_requests": 0,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 2228
+          },
+          "within_final_cap_each_series": true
+        },
+        "20": {
+          "all": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 6,
+            "shadow_packets": 2026,
+            "optional_limit": 404,
+            "suppressed_requests": 0,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 2430
+          },
+          "within_final_cap_each_series": true
+        },
+        "unlimited": {
+          "all": {
+            "rows": 18424,
+            "decisions": 16976,
+            "packets": 2026,
+            "pre_violations": 0,
+            "post_violations": 0,
+            "predictive_packets": 6,
+            "shadow_packets": 2026,
+            "optional_limit": 202,
+            "suppressed_requests": 0,
+            "prefix_overrun_minutes": 0,
+            "max_prefix_overrun": 0,
+            "optional_cap_breach_minutes": 0,
+            "total_final_cap": 2228
+          },
+          "within_final_cap_each_series": true
+        }
+      }
+    }
+  },
+  "verification": {
+    "method_partition_checks": 48,
+    "gated_cases": 42,
+    "optional_prefix_invariant_verified": true,
+    "mandatory_guard_not_blocked": true,
+    "zero_budget_matches_reactive": true,
+    "selection_matches_validation_replay": true,
+    "v5_artifact_sha256": {
+      "validation_selection.json": "3767f23a90426b7661d1faee11618849b32c7f23093afedbfa84c8a59022d942",
+      "hybrid_models.joblib": "89e8a9ccf87db5eee40ad607b3b45d346a6faf815107d9417fadd646686ccbc1",
+      "replay_report.json": "b11d7a33a1bf1eaf4b8368bfb51d019ee3189bf9fe34a9c434a23880714400e8",
+      "hybrid_int8_reference.json": "5b9398df58096bbe46a9bea1a2a5c2cf4d6545d05ee26984307637946653a9c6"
+    },
+    "mixed_artifact_sha256": {
+      "mixed_selection.json": "82c97d229b15649a2db190b93de7efe7555548b7f5111d2434b6cb37fb329280",
+      "mixed_report.json": "c15aa2dfffe1a98003ab81840f12e9fd344b5901193a3b359ef93963db0bcd81"
+    }
+  }
+}

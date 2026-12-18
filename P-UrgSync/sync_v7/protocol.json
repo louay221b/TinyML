@@ -1,0 +1,17 @@
+{
+  "version": "V7 selective TinyML exploratory",
+  "status": "V4/V5/V6 chronological test and KU traces already observed. No new independent validation, no retraining or synthetic measurement augmentation. Freeze candidate families and validation selection before replay.",
+  "sensor_model": "Frozen V4 INT8 classifier for DO only; temperature and pH handled by proximity/guard. Same input features, same quantized scales and float32 score comparison as V5.",
+  "order": "Reset / mandatory error guard / heartbeat first. Next require five-minute history and age 1..14. Check shadow transmission credit before any optional computation. If max current normalized hold error across configured channels >= proximity threshold, send without inference. Otherwise if DO exists increment one DO inference opportunity. Compute max(abs(current DO-last transmitted DO), abs(current DO-DO five minutes ago))/DO error bound. If risk reaches threshold and inference credit permits, invoke DO NN once; send if score reaches threshold. No inference on non-DO sources.",
+  "inference_credit": "Per series, cumulative I(t)<=floor(q*C(t)/100), where C counts post-budget, post-proximity DO opportunities along actual trajectory. Counters persist gaps within same series/partition. Increment C before credit test. Risk skip accumulates credit. q=100 and risk=0 calls model on every opportunity. q=0 disables NN. This is a prefix invocation fraction guarantee relative to policy-specific opportunities, not energy or time guarantee.",
+  "candidate_transmission_gates_percent": [1,2,5,10],
+  "target_validation_overhead_percent": [0.5,1,2,5],
+  "traffic_tolerance_percentage_points": 0.25,
+  "proximity_thresholds": [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,0.95,1.01],
+  "nn_thresholds": [0.2,0.4,0.6,0.8,0.9,0.95,0.99],
+  "risk_thresholds": [0,0.1,0.2,0.4,0.6,0.8,1,1.5,2],
+  "families": {"proximity_only":0,"always_do":100,"risk_only":100,"selective_10":10,"selective_25":25,"selective_50":50},
+  "selection": "For each family and target require pooled actual validation packets <= reactive+floor(target*reactive/100) and each final series cap for its chosen gate. Minimize pooled joint pre-update exceedance minutes, then packets, then NN calls, then gate, then candidate enumeration order. Repeat for matched-band [target-.25,target] without traffic padding. Selective_25 at 1% under-cap is prospectively designated primary exploratory setting (not a final paper model).",
+  "ablation": "For the primary selected parameters on every split: same proximity and gate with NN disabled, same proximity/NN/gate with risk=0 and quota=100, and quota=100 with selected risk. Compare realized traffic and invocations; opportunity denominators can change due to sends. Also compare independently validation-calibrated families. No tuning on old test.",
+  "metrics": "Packet count and joint pre-update exceedances; per-source/series/sensor; actual-path logical NN invocations/opportunities, each skip cause, gate prefix counters, final caps; actual direct INT8 invocation parity for primary configuration. No CPU, flash, energy or packet loss measurements. Match only if realized split traffic difference <= floor(0.25% of reference packets)."
+}

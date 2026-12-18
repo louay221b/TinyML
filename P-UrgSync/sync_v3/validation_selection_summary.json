@@ -1,0 +1,966 @@
+{
+  "cap": 0.3445818768486153,
+  "criterion": "min validation pre-any-violation count within cap, then packets, then largest threshold; fixed baselines exempt",
+  "validation_context_ap": {
+    "linear": {
+      "temperature": {
+        "rows": 29676,
+        "positive": 5,
+        "average_precision": 0.29003369726378225
+      },
+      "ph": {
+        "rows": 29676,
+        "positive": 380,
+        "average_precision": 0.8293480612548954
+      },
+      "do": {
+        "rows": 29676,
+        "positive": 8275,
+        "average_precision": 0.28678144624541707
+      }
+    },
+    "lr": {
+      "temperature": {
+        "rows": 29676,
+        "positive": 5,
+        "average_precision": 0.20009502085208294
+      },
+      "ph": {
+        "rows": 29676,
+        "positive": 380,
+        "average_precision": 0.6970000254776096
+      },
+      "do": {
+        "rows": 29676,
+        "positive": 8275,
+        "average_precision": 0.32567249711602186
+      }
+    },
+    "dt": {
+      "temperature": {
+        "rows": 29676,
+        "positive": 5,
+        "average_precision": 0.008134789055128724
+      },
+      "ph": {
+        "rows": 29676,
+        "positive": 380,
+        "average_precision": 0.7188680722208226
+      },
+      "do": {
+        "rows": 29676,
+        "positive": 8275,
+        "average_precision": 0.41006790907898105
+      }
+    },
+    "nn": {
+      "temperature": {
+        "rows": 29676,
+        "positive": 5,
+        "average_precision": 0.00013711509687865112
+      },
+      "ph": {
+        "rows": 29676,
+        "positive": 380,
+        "average_precision": 0.7413206180060089
+      },
+      "do": {
+        "rows": 29676,
+        "positive": 8275,
+        "average_precision": 0.47947052372774024
+      }
+    },
+    "nn_int8": {
+      "temperature": {
+        "rows": 29676,
+        "positive": 5,
+        "average_precision": 0.00018796884525632072
+      },
+      "ph": {
+        "rows": 29676,
+        "positive": 380,
+        "average_precision": 0.6524162830342147
+      },
+      "do": {
+        "rows": 29676,
+        "positive": 8275,
+        "average_precision": 0.47664641851294204
+      }
+    }
+  },
+  "candidates": {
+    "full": [
+      {
+        "policy": {
+          "guard": false,
+          "period": 1,
+          "predictor": null
+        },
+        "within_cap": false,
+        "packets": 3719,
+        "packet_rate": 1.0,
+        "pre_any_violation_count": 1065,
+        "predictive_packets": 0
+      }
+    ],
+    "reactive_guard": [
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ],
+    "periodic_2": [
+      {
+        "policy": {
+          "guard": false,
+          "period": 2,
+          "predictor": null
+        },
+        "within_cap": false,
+        "packets": 1861,
+        "packet_rate": 0.5004033342296316,
+        "pre_any_violation_count": 1208,
+        "predictive_packets": 0
+      }
+    ],
+    "periodic_5": [
+      {
+        "policy": {
+          "guard": false,
+          "period": 5,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 746,
+        "packet_rate": 0.2005915568701264,
+        "pre_any_violation_count": 1441,
+        "predictive_packets": 0
+      }
+    ],
+    "periodic_10": [
+      {
+        "policy": {
+          "guard": false,
+          "period": 10,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 374,
+        "packet_rate": 0.10056466792148427,
+        "pre_any_violation_count": 1523,
+        "predictive_packets": 0
+      }
+    ],
+    "periodic_15": [
+      {
+        "policy": {
+          "guard": false,
+          "period": 15,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 251,
+        "packet_rate": 0.06749126109169132,
+        "pre_any_violation_count": 1612,
+        "predictive_packets": 0
+      }
+    ],
+    "guarded_periodic": [
+      {
+        "policy": {
+          "guard": true,
+          "period": 2,
+          "predictor": null
+        },
+        "within_cap": false,
+        "packets": 2178,
+        "packet_rate": 0.5856413014251143,
+        "pre_any_violation_count": 1102,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": 5,
+          "predictor": null
+        },
+        "within_cap": false,
+        "packets": 1381,
+        "packet_rate": 0.3713363807475128,
+        "pre_any_violation_count": 1153,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": 10,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 1190,
+        "packet_rate": 0.3199784888410863,
+        "pre_any_violation_count": 1147,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": 15,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": null
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ],
+    "linear": [
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "linear",
+          "threshold": 0.2
+        },
+        "within_cap": false,
+        "packets": 2022,
+        "packet_rate": 0.5436945415434257,
+        "pre_any_violation_count": 1176,
+        "predictive_packets": 842
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "linear",
+          "threshold": 0.4
+        },
+        "within_cap": false,
+        "packets": 1713,
+        "packet_rate": 0.46060769023931164,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 563
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "linear",
+          "threshold": 0.6
+        },
+        "within_cap": false,
+        "packets": 1445,
+        "packet_rate": 0.388545307878462,
+        "pre_any_violation_count": 1125,
+        "predictive_packets": 314
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "linear",
+          "threshold": 0.8
+        },
+        "within_cap": false,
+        "packets": 1326,
+        "packet_rate": 0.3565474589943533,
+        "pre_any_violation_count": 1129,
+        "predictive_packets": 187
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "linear",
+          "threshold": 1.0
+        },
+        "within_cap": true,
+        "packets": 1228,
+        "packet_rate": 0.3301962893250874,
+        "pre_any_violation_count": 1131,
+        "predictive_packets": 81
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "linear",
+          "threshold": 1.01
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ],
+    "lr": [
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.1
+        },
+        "within_cap": false,
+        "packets": 3709,
+        "packet_rate": 0.9973111051357892,
+        "pre_any_violation_count": 1064,
+        "predictive_packets": 2641
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.2
+        },
+        "within_cap": false,
+        "packets": 3709,
+        "packet_rate": 0.9973111051357892,
+        "pre_any_violation_count": 1064,
+        "predictive_packets": 2641
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.3
+        },
+        "within_cap": false,
+        "packets": 1580,
+        "packet_rate": 0.4248453885453079,
+        "pre_any_violation_count": 1119,
+        "predictive_packets": 457
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.4
+        },
+        "within_cap": true,
+        "packets": 1208,
+        "packet_rate": 0.32481849959666576,
+        "pre_any_violation_count": 1144,
+        "predictive_packets": 45
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.5
+        },
+        "within_cap": true,
+        "packets": 1200,
+        "packet_rate": 0.32266738370529713,
+        "pre_any_violation_count": 1142,
+        "predictive_packets": 39
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.6
+        },
+        "within_cap": true,
+        "packets": 1191,
+        "packet_rate": 0.3202473783275074,
+        "pre_any_violation_count": 1142,
+        "predictive_packets": 30
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.7
+        },
+        "within_cap": true,
+        "packets": 1185,
+        "packet_rate": 0.3186340414089809,
+        "pre_any_violation_count": 1143,
+        "predictive_packets": 23
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.8
+        },
+        "within_cap": true,
+        "packets": 1173,
+        "packet_rate": 0.31540736757192794,
+        "pre_any_violation_count": 1145,
+        "predictive_packets": 9
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.9
+        },
+        "within_cap": true,
+        "packets": 1170,
+        "packet_rate": 0.3146006991126647,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 5
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 0.95
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "lr",
+          "threshold": 1.01
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ],
+    "dt": [
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.1
+        },
+        "within_cap": false,
+        "packets": 3104,
+        "packet_rate": 0.8346329658510352,
+        "pre_any_violation_count": 1064,
+        "predictive_packets": 2036
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.2
+        },
+        "within_cap": false,
+        "packets": 2629,
+        "packet_rate": 0.7069104598010217,
+        "pre_any_violation_count": 1062,
+        "predictive_packets": 1563
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.3
+        },
+        "within_cap": false,
+        "packets": 2260,
+        "packet_rate": 0.6076902393116429,
+        "pre_any_violation_count": 1092,
+        "predictive_packets": 1164
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.4
+        },
+        "within_cap": false,
+        "packets": 1554,
+        "packet_rate": 0.4178542618983598,
+        "pre_any_violation_count": 1109,
+        "predictive_packets": 440
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.5
+        },
+        "within_cap": false,
+        "packets": 1517,
+        "packet_rate": 0.4079053509007798,
+        "pre_any_violation_count": 1115,
+        "predictive_packets": 396
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.6
+        },
+        "within_cap": false,
+        "packets": 1409,
+        "packet_rate": 0.37886528636730304,
+        "pre_any_violation_count": 1133,
+        "predictive_packets": 267
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.7
+        },
+        "within_cap": true,
+        "packets": 1173,
+        "packet_rate": 0.31540736757192794,
+        "pre_any_violation_count": 1145,
+        "predictive_packets": 9
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.8
+        },
+        "within_cap": true,
+        "packets": 1173,
+        "packet_rate": 0.31540736757192794,
+        "pre_any_violation_count": 1145,
+        "predictive_packets": 9
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.9
+        },
+        "within_cap": true,
+        "packets": 1166,
+        "packet_rate": 0.3135251411669804,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 1
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 0.95
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "dt",
+          "threshold": 1.01
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ],
+    "nn": [
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.1
+        },
+        "within_cap": false,
+        "packets": 3038,
+        "packet_rate": 0.8168862597472439,
+        "pre_any_violation_count": 1039,
+        "predictive_packets": 1995
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.2
+        },
+        "within_cap": false,
+        "packets": 2367,
+        "packet_rate": 0.6364614143586986,
+        "pre_any_violation_count": 1022,
+        "predictive_packets": 1341
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.3
+        },
+        "within_cap": false,
+        "packets": 1928,
+        "packet_rate": 0.518418929819844,
+        "pre_any_violation_count": 1049,
+        "predictive_packets": 875
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.4
+        },
+        "within_cap": false,
+        "packets": 1625,
+        "packet_rate": 0.4369454154342565,
+        "pre_any_violation_count": 1060,
+        "predictive_packets": 557
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.5
+        },
+        "within_cap": false,
+        "packets": 1412,
+        "packet_rate": 0.3796719548265663,
+        "pre_any_violation_count": 1081,
+        "predictive_packets": 320
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.6
+        },
+        "within_cap": true,
+        "packets": 1267,
+        "packet_rate": 0.34068297929550956,
+        "pre_any_violation_count": 1095,
+        "predictive_packets": 152
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.7
+        },
+        "within_cap": true,
+        "packets": 1205,
+        "packet_rate": 0.3240118311374025,
+        "pre_any_violation_count": 1129,
+        "predictive_packets": 58
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.8
+        },
+        "within_cap": true,
+        "packets": 1171,
+        "packet_rate": 0.31486958859908576,
+        "pre_any_violation_count": 1136,
+        "predictive_packets": 16
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.9
+        },
+        "within_cap": true,
+        "packets": 1166,
+        "packet_rate": 0.3135251411669804,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 1
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 0.95
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn",
+          "threshold": 1.01
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ],
+    "nn_int8": [
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.1
+        },
+        "within_cap": false,
+        "packets": 3045,
+        "packet_rate": 0.8187684861521914,
+        "pre_any_violation_count": 1042,
+        "predictive_packets": 1999
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.2
+        },
+        "within_cap": false,
+        "packets": 2355,
+        "packet_rate": 0.6332347405216456,
+        "pre_any_violation_count": 1019,
+        "predictive_packets": 1332
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.3
+        },
+        "within_cap": false,
+        "packets": 1898,
+        "packet_rate": 0.5103522452272116,
+        "pre_any_violation_count": 1039,
+        "predictive_packets": 854
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.4
+        },
+        "within_cap": false,
+        "packets": 1621,
+        "packet_rate": 0.4358698574885722,
+        "pre_any_violation_count": 1064,
+        "predictive_packets": 548
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.5
+        },
+        "within_cap": false,
+        "packets": 1423,
+        "packet_rate": 0.38262973917719817,
+        "pre_any_violation_count": 1088,
+        "predictive_packets": 324
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.6
+        },
+        "within_cap": true,
+        "packets": 1261,
+        "packet_rate": 0.33906964237698306,
+        "pre_any_violation_count": 1097,
+        "predictive_packets": 143
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.7
+        },
+        "within_cap": true,
+        "packets": 1196,
+        "packet_rate": 0.3215918257596128,
+        "pre_any_violation_count": 1128,
+        "predictive_packets": 50
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.8
+        },
+        "within_cap": true,
+        "packets": 1167,
+        "packet_rate": 0.31379403065340145,
+        "pre_any_violation_count": 1145,
+        "predictive_packets": 3
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.9
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 0.95
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      },
+      {
+        "policy": {
+          "guard": true,
+          "period": null,
+          "predictor": "nn_int8",
+          "threshold": 1.01
+        },
+        "within_cap": true,
+        "packets": 1165,
+        "packet_rate": 0.3132562516805593,
+        "pre_any_violation_count": 1146,
+        "predictive_packets": 0
+      }
+    ]
+  },
+  "selected": {
+    "full": {
+      "guard": false,
+      "period": 1,
+      "predictor": null
+    },
+    "reactive_guard": {
+      "guard": true,
+      "period": null,
+      "predictor": null
+    },
+    "periodic_2": {
+      "guard": false,
+      "period": 2,
+      "predictor": null
+    },
+    "periodic_5": {
+      "guard": false,
+      "period": 5,
+      "predictor": null
+    },
+    "periodic_10": {
+      "guard": false,
+      "period": 10,
+      "predictor": null
+    },
+    "periodic_15": {
+      "guard": false,
+      "period": 15,
+      "predictor": null
+    },
+    "guarded_periodic": {
+      "guard": true,
+      "period": 15,
+      "predictor": null
+    },
+    "linear": {
+      "guard": true,
+      "period": null,
+      "predictor": "linear",
+      "threshold": 1.0
+    },
+    "lr": {
+      "guard": true,
+      "period": null,
+      "predictor": "lr",
+      "threshold": 0.6
+    },
+    "dt": {
+      "guard": true,
+      "period": null,
+      "predictor": "dt",
+      "threshold": 0.8
+    },
+    "nn": {
+      "guard": true,
+      "period": null,
+      "predictor": "nn",
+      "threshold": 0.6
+    },
+    "nn_int8": {
+      "guard": true,
+      "period": null,
+      "predictor": "nn_int8",
+      "threshold": 0.6
+    }
+  }
+}

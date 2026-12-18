@@ -1,0 +1,18 @@
+{
+  "version": "V6 exploratory matched-traffic analysis",
+  "status": "Previously inspected V4/V5 chronological test and KU external traces; not confirmatory. Models and source configurations frozen from V4/V5. No new training, synthetic measurements or test-dependent selection.",
+  "candidate_gates_percent": [1, 2, 5, 10],
+  "target_overhead_percent": [0.5, 1, 2, 5],
+  "match_band_percentage_points": 0.25,
+  "threshold_search": "Exhaustive Cartesian product of V5 per-sensor grids; V5.1 expert assignment fixed, thresholds recalibrated with corresponding grids. Include disabled baseline per family.",
+  "families": ["periodic_guard", "proximity_guard", "linear", "lr", "dt", "rf", "nn", "nn_int8", "hybrid_float", "hybrid_ptq", "hybrid_qat", "mixed"],
+  "periodic_ages_minutes": [1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+  "proximity_thresholds": [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,0.95,1.01],
+  "selection": {
+    "under_cap": "For every method/target, require every validation series to satisfy its own chosen V5 gate final total cap and pooled actual packets <= reactive + floor(target*reactive/100). Minimize pooled pre-update exceedance count, then packets, then smaller gate, then deterministic parameter order.",
+    "matched_band": "Same objective and constraints but require validation actual packets also >= reactive + ceil((target-0.25)*reactive/100). Missing candidates explicitly unavailable; never force packets or tune on test."
+  },
+  "comparison": "Report realized traffic and violations jointly in all frozen replays. Pairwise test counts are considered traffic-comparable only if absolute packet difference <= floor(0.25% of same split reactive packets); show unmatched pairs without ratio claims. Same candidate controls and gate, mandatory updates always bypass the gate.",
+  "metrics": "Pooled pre-update joint exceedance minutes; by source, series and sensor; packet counts including resets; optional prefix violations and total prefix/final cap exceedances; no biological safety, packet-loss, energy or hardware claim.",
+  "verification": "Native C search evaluator must agree exactly with V5 Python reference for randomized synthetic action scenarios and selected validation candidates. Python full detail replay after freeze. Synthetic tests verify code only, not model evidence."
+}
