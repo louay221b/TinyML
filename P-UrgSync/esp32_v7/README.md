@@ -10,3 +10,7 @@ Open firmware/P_UrgSync_Benchmark/P_UrgSync_Benchmark.ino in Arduino IDE, select
 
 Host compilation: g++ -std=c++11 -O2 -ffp-contract=off -Wall -Wextra -pedantic host.cpp -o host
 Then ./host 4 < oman_test_input.txt. Full archive has reproduction instructions. Prior TinyML, sync_v4-v7 and main branch untouched. Independent DO validation still pending.
+
+## Native ESP-IDF alternative
+
+For the ESP32-D0WD-V3 with ESP-IDF 5.5.6 installed, see [the native firmware project](idf/README.md). It reuses the same frozen core/model and replay protocol without Arduino. Host protocol smoke tests passed; the target build and board measurements have not yet been performed.
