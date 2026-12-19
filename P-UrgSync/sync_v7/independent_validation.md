@@ -55,3 +55,35 @@ firmware, sampling, payload, transport and radio configuration.
   T/pH/DO): https://zenodo.org/records/19210095
   Metadata does not establish timestamp/cadence. Candidate only, not
   usable for replay until raw file audited; no assumption of continuity.
+
+## Additional source screening (20 December 2026)
+
+The original V7 operating point, eligibility criteria, and model remain
+locked. No independent trace has been downloaded or evaluated.
+
+- **Priority:** request authorized overseas research access to AI-Hub 640
+  (eel farm). Request only the chronological water temperature, pH and DO
+  subset, raw quality flags, units, time zone, and farm/tank/sensor IDs.
+  The publication describes approximately 200,000 measurements at one-minute
+  intervals; neither raw coverage nor license compliance has been verified.
+- **Open candidate:** Cure4Aqua WP6 (Hellenic Centre for Marine Research),
+  https://doi.org/10.5281/zenodo.17278396, file
+  `Cure4Aqua WP6 - environmental parameters.xlsx`. Metadata lists two
+  flow-through and two RAS tanks, with temperature, pH and DO. Download
+  and audit actual timestamps, cadence, units and simultaneous completeness
+  before eligibility. The earlier record
+  https://doi.org/10.5281/zenodo.10939769 describes the same project;
+  do not count the releases as independent farms without checking overlap.
+- **Not confirmed eligible:** Zenodo 19210095 describes a static labeled
+  fishpond classification dataset and does not establish chronological
+  one-minute measurements in the public metadata.
+- **Cross-domain only:** NEON water quality DP1.20288.001 provides minute
+  measurements of pH and DO in wadeable streams; the separate PRT surface
+  water temperature product DP1.20053.001 provides five- and thirty-minute
+  averages. Do not treat streams as aquaculture farms or upsample the
+  PRT product to simulate one-minute temperature. Any future cross-domain
+  experiment requires compatible measured inputs and separate reporting.
+
+Next action: obtain the open Cure4Aqua workbook and audit it without
+training, adjusting thresholds, selecting by performance or fabricating
+minute-level rows. In parallel, seek authorization for the Korean data.
