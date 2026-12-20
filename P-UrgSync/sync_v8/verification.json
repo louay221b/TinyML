@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "selection_checks": 32,
+  "partitions": {
+    "validation": {
+      "rows_independently_verified": 3719,
+      "packets": 1173,
+      "pre_violations": 1131,
+      "nn_calls": 32,
+      "opportunities": 128,
+      "optional_packets": 23,
+      "shadow_packets": 1165,
+      "total_overrun_rows": 405,
+      "max_overrun": 1,
+      "seed_sha256": "2e76222c1dcb1b7478b2c28105c8112c6c376d2fb2419e1d8848856738131948"
+    },
+    "test": {
+      "rows_independently_verified": 7666,
+      "packets": 2723,
+      "pre_violations": 2645,
+      "nn_calls": 57,
+      "opportunities": 228,
+      "optional_packets": 53,
+      "shadow_packets": 2681,
+      "total_overrun_rows": 413,
+      "max_overrun": 2,
+      "seed_sha256": "6904231c491bbee0d6c22a7e8967a65dc81afceba6127b1f32f7443763767d68"
+    },
+    "external": {
+      "rows_independently_verified": 81234,
+      "packets": 11866,
+      "pre_violations": 92,
+      "nn_calls": 28,
+      "opportunities": 62106,
+      "optional_packets": 44,
+      "shadow_packets": 11848,
+      "total_overrun_rows": 0,
+      "max_overrun": 0,
+      "seed_sha256": "7dc9df5ca80c7c7e5e9737f355e639538143b79a8efffccb95f4762bb88c9db0"
+    }
+  }
+}
