@@ -1,0 +1,396 @@
+{
+  "version": "V8",
+  "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+  "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+  "measurement_sha256": "94aa6e936ef5263a217a5b48bae5308afc5e94640df96ffd9a5d2b9b5a1464b4",
+  "modes": {
+    "0": "selective_25",
+    "1": "no_nn_same_parameters",
+    "2": "risk_only_same_parameters",
+    "3": "always_same_parameters",
+    "4": "reactive",
+    "5": "always_calibrated"
+  },
+  "policies": {
+    "0": {
+      "mode": 5,
+      "gate": 2,
+      "quota": 25,
+      "prox": 0.9,
+      "risk": 1,
+      "threshold": 0.4,
+      "period": 0
+    },
+    "1": {
+      "mode": 5,
+      "gate": 2,
+      "quota": 0,
+      "prox": 0.9,
+      "risk": 1,
+      "threshold": 0.4,
+      "period": 0
+    },
+    "2": {
+      "mode": 5,
+      "gate": 2,
+      "quota": 100,
+      "prox": 0.9,
+      "risk": 1,
+      "threshold": 0.4,
+      "period": 0
+    },
+    "3": {
+      "mode": 5,
+      "gate": 2,
+      "quota": 100,
+      "prox": 0.9,
+      "risk": 0,
+      "threshold": 0.4,
+      "period": 0
+    },
+    "4": {
+      "mode": 0,
+      "gate": 0,
+      "quota": 0,
+      "prox": 1.01,
+      "risk": 0,
+      "threshold": 1.01,
+      "period": 0
+    },
+    "5": {
+      "mode": 5,
+      "gate": 5,
+      "quota": 100,
+      "prox": 1.01,
+      "risk": 0,
+      "threshold": 0.9,
+      "period": 0
+    }
+  },
+  "splits": {
+    "validation": {
+      "rows": 3719,
+      "input_sha256": "f5a0366fabf86818be2320fedbc60bca310531c7e90871667ce3391d57b2674a",
+      "modes": {
+        "0": {
+          "sha256": "0bb13304c81ad1aa03f2dee8f3330952687b344951ab7b9c6d04e905648daaff",
+          "metrics": {
+            "rows": 3719,
+            "packets": 1173,
+            "pre_violations": 1131,
+            "nn_calls": 32,
+            "opportunities": 128,
+            "shadow_packets": 1165,
+            "optional_packets": 23,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 405,
+            "max_overrun": 1,
+            "history_max": 6
+          }
+        },
+        "1": {
+          "sha256": "da6a058a411b7ff03ae835fda1cbf1e014e3e42d3d96b0c143d7527af43a21c8",
+          "metrics": {
+            "rows": 3719,
+            "packets": 1181,
+            "pre_violations": 1139,
+            "nn_calls": 0,
+            "opportunities": 276,
+            "shadow_packets": 1165,
+            "optional_packets": 23,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 153,
+            "max_overrun": 1,
+            "history_max": 6
+          }
+        },
+        "2": {
+          "sha256": "f5ce462a3e2e3c0979bbbb62477e36a60dde0de5956fbaa5a8d7e62b5248b11b",
+          "metrics": {
+            "rows": 3719,
+            "packets": 1175,
+            "pre_violations": 1133,
+            "nn_calls": 31,
+            "opportunities": 82,
+            "shadow_packets": 1165,
+            "optional_packets": 23,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 2,
+            "max_overrun": 1,
+            "history_max": 6
+          }
+        },
+        "3": {
+          "sha256": "d074425dc7edf92fe52864a6b9699b7211673b61b479d29a6f1a853e6cdbf76e",
+          "metrics": {
+            "rows": 3719,
+            "packets": 1186,
+            "pre_violations": 1144,
+            "nn_calls": 32,
+            "opportunities": 32,
+            "shadow_packets": 1165,
+            "optional_packets": 23,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 253,
+            "max_overrun": 1,
+            "history_max": 6
+          }
+        },
+        "4": {
+          "sha256": "3cb98fbd9576561dad218ea7af61565b69b4196b40c80b6b7474053842e6ead5",
+          "metrics": {
+            "rows": 3719,
+            "packets": 1165,
+            "pre_violations": 1146,
+            "nn_calls": 0,
+            "opportunities": 0,
+            "shadow_packets": 1165,
+            "optional_packets": 0,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "5": {
+          "sha256": "5a41ef2c59ac192078e51f999c154853eb022a2f0ca861774c1771e02b4aa397",
+          "metrics": {
+            "rows": 3719,
+            "packets": 1176,
+            "pre_violations": 1141,
+            "nn_calls": 2514,
+            "opportunities": 2514,
+            "shadow_packets": 1165,
+            "optional_packets": 16,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        }
+      }
+    },
+    "test": {
+      "rows": 7666,
+      "input_sha256": "515e54a29dc3bccd63bb27d6c49c92bf0dcb9fab26adada092750f880f6eb700",
+      "modes": {
+        "0": {
+          "sha256": "5dacf640461a96a3d4b020b050bcb60c3786d8d476dd1bcc47478eb4e20543a6",
+          "metrics": {
+            "rows": 7666,
+            "packets": 2723,
+            "pre_violations": 2645,
+            "nn_calls": 57,
+            "opportunities": 228,
+            "shadow_packets": 2681,
+            "optional_packets": 53,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 413,
+            "max_overrun": 2,
+            "history_max": 6
+          }
+        },
+        "1": {
+          "sha256": "beaf086b0bd51ccb239cfa346c4e4f0edce9e8de344cc18c9838c895256dd0bd",
+          "metrics": {
+            "rows": 7666,
+            "packets": 2727,
+            "pre_violations": 2651,
+            "nn_calls": 0,
+            "opportunities": 432,
+            "shadow_packets": 2681,
+            "optional_packets": 53,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 187,
+            "max_overrun": 1,
+            "history_max": 6
+          }
+        },
+        "2": {
+          "sha256": "bcdd1a5d458673aaedf871ada955830bbd634f6a3b8eb23855f6a1d35e06f4d2",
+          "metrics": {
+            "rows": 7666,
+            "packets": 2732,
+            "pre_violations": 2655,
+            "nn_calls": 68,
+            "opportunities": 153,
+            "shadow_packets": 2681,
+            "optional_packets": 53,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 554,
+            "max_overrun": 2,
+            "history_max": 6
+          }
+        },
+        "3": {
+          "sha256": "ebb8dffc7034e912ef75c5db69b4bc225b61ec5e8b8957487c0e8d690eb05ef1",
+          "metrics": {
+            "rows": 7666,
+            "packets": 2734,
+            "pre_violations": 2658,
+            "nn_calls": 73,
+            "opportunities": 73,
+            "shadow_packets": 2681,
+            "optional_packets": 51,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 1879,
+            "max_overrun": 2,
+            "history_max": 6
+          }
+        },
+        "4": {
+          "sha256": "4d8323180e1c037ddb564a39d3ef54774b2983395b51ef2c36aa142573d07d33",
+          "metrics": {
+            "rows": 7666,
+            "packets": 2681,
+            "pre_violations": 2655,
+            "nn_calls": 0,
+            "opportunities": 0,
+            "shadow_packets": 2681,
+            "optional_packets": 0,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "5": {
+          "sha256": "1f15732111bb592788ac7bc53edcc60dc2c9da074e8c399ef4149b63de2da059",
+          "metrics": {
+            "rows": 7666,
+            "packets": 2701,
+            "pre_violations": 2644,
+            "nn_calls": 4926,
+            "opportunities": 4926,
+            "shadow_packets": 2681,
+            "optional_packets": 31,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        }
+      }
+    },
+    "external": {
+      "rows": 81234,
+      "input_sha256": "3ff00aabd474a54d838ecb189276b84bad77a8585456ed1e81804d54795b5ac3",
+      "modes": {
+        "0": {
+          "sha256": "4041010e79d0971979860b33085845fd1bfd0cbf8779cb6bbb2667bdc9b67988",
+          "metrics": {
+            "rows": 81234,
+            "packets": 11866,
+            "pre_violations": 92,
+            "nn_calls": 28,
+            "opportunities": 62106,
+            "shadow_packets": 11848,
+            "optional_packets": 44,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "1": {
+          "sha256": "705b573e31cea5765c1380fb882d27eeba96fd63faa3fb27490a71ce2d3f209b",
+          "metrics": {
+            "rows": 81234,
+            "packets": 11864,
+            "pre_violations": 91,
+            "nn_calls": 0,
+            "opportunities": 62104,
+            "shadow_packets": 11848,
+            "optional_packets": 41,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "2": {
+          "sha256": "4041010e79d0971979860b33085845fd1bfd0cbf8779cb6bbb2667bdc9b67988",
+          "metrics": {
+            "rows": 81234,
+            "packets": 11866,
+            "pre_violations": 92,
+            "nn_calls": 28,
+            "opportunities": 62106,
+            "shadow_packets": 11848,
+            "optional_packets": 44,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "3": {
+          "sha256": "41817c2db4dc1a0cbf01511ca0f23ef2b462c4c3864f53f65162a424dc7c4a79",
+          "metrics": {
+            "rows": 81234,
+            "packets": 11963,
+            "pre_violations": 98,
+            "nn_calls": 47940,
+            "opportunities": 47940,
+            "shadow_packets": 11848,
+            "optional_packets": 233,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "4": {
+          "sha256": "460d73dd5f9f44f7ff4b6c5d6a19eafae6ad3f886c6eeb773251bba7f8c2a25f",
+          "metrics": {
+            "rows": 81234,
+            "packets": 11848,
+            "pre_violations": 107,
+            "nn_calls": 0,
+            "opportunities": 0,
+            "shadow_packets": 11848,
+            "optional_packets": 0,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        },
+        "5": {
+          "sha256": "5d78880799fea1bb1615ed60dad719d6fe04db41526853ce0c0ab18c2291e7b2",
+          "metrics": {
+            "rows": 81234,
+            "packets": 11848,
+            "pre_violations": 107,
+            "nn_calls": 62499,
+            "opportunities": 62499,
+            "shadow_packets": 11848,
+            "optional_packets": 0,
+            "optional_cap_breaches": 0,
+            "inference_cap_breaches": 0,
+            "total_overrun_rows": 0,
+            "max_overrun": 0,
+            "history_max": 6
+          }
+        }
+      }
+    }
+  }
+}
