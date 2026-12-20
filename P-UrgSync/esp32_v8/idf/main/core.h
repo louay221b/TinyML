@@ -5,7 +5,7 @@
 #include <cstdint>
 namespace v8 {
 constexpr double BUDGET[3]={.5,.2,.75};
-constexpr double EPS=1e-10;
+constexpr double kBudgetEpsilon=1e-10;
 constexpr unsigned CAPACITY=32;
 struct Policy {unsigned gate,quota; double proximity; float risk,threshold; bool reactive;};
 constexpr Policy POLICIES[]={
@@ -49,7 +49,7 @@ struct Engine {
     Sample hist[CAPACITY]{}; unsigned head=0,n=0;
     void begin(unsigned mode) {*this=Engine{};policy=POLICIES[mode];}
     static bool bad(const double x[3], const double held[3]) {
-        for(unsigned j=0;j<3;j++) if(std::abs(x[j]-held[j])>BUDGET[j]+EPS) return true;
+        for(unsigned j=0;j<3;j++) if(std::abs(x[j]-held[j])>BUDGET[j]+kBudgetEpsilon) return true;
         return false;
     }
     static void put(double held[3],const double x[3]) {for(unsigned j=0;j<3;j++) held[j]=x[j];}
