@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "files_verified": 12,
+  "v4_reference_sha256": "231885314c9211f9755eaa2256a8d67a07c8a0d6bc56e3de9032f8a411712501",
+  "oman_v4_parity_sensor_anchors": 44952,
+  "oman_v4_parity_contexts": 454421,
+  "gain_direct_checked_sensor_anchors": 3310,
+  "gain_direct_checked_contexts": 21457
+}
