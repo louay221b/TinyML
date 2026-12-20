@@ -1,0 +1,20 @@
+{
+  "version": "v8_labels_1.0",
+  "input_measurement_sha256": "94aa6e936ef5263a217a5b48bae5308afc5e94640df96ffd9a5d2b9b5a1464b4",
+  "partitions": {"train":3756,"validation":3719,"test":7666,"external":81234},
+  "sources": {"train":"oman","validation":"oman","test":"oman","external":"gain_poland"},
+  "lookback_s": 300,
+  "forecast_s": 300,
+  "heartbeat_s": 900,
+  "budgets": {"temperature_c":0.5,"ph":0.2,"do_mg_l":0.75},
+  "epsilon": 1e-10,
+  "history": "Observed values in [t-300,t], at least two, segment start at or before t-300; sample mean and population std as V4; slope from first actual sample in window to t using actual elapsed minutes.",
+  "future": "Only observations in (t,t+300], at least one, segment end at or after t+300; no interpolation, no evaluation beyond horizon; observation counts, not continuous-time error durations.",
+  "age": "Each actual prior measurement timestamp with 0 < age_s < 900 in same segment. No equal-row age assumption; exclude a context if its single-channel guard would have fired at any intervening observation including t. Other channels or heartbeat may make some contexts unreachable in joint replay.",
+  "target": "benefit = count(abs(future-old)>budget+epsilon) - count(abs(future-current)>budget+epsilon); label=1 iff benefit>0; normalized benefit=benefit/future_count for audit. Counterfactual no intervening delivery over horizon. Not biological outcome, policy or network performance.",
+  "model_features": ["current","mean","std","change_per_min","signed_dt_error","age_min"],
+  "new_features": "No cadence/source ID model feature: training interval is constant; use actual times for age and slope by construction. Only listed features allowed.",
+  "segmentation": "Frozen measurement corpus segment_id; no window/context crosses a source, series, split or reset. No gap relaxation.",
+  "allocation": "Oman train only for fit/scalers/quantization; validation only for selection; historical Oman test exploratory; GAIN external reserved for later evaluation, not used for choices. Aggregates inspected for label coverage only.",
+  "scope": "Label preparation and feasibility, no training, no new replay, no hardware claims. V7 remains frozen."
+}
