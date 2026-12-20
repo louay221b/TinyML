@@ -20,8 +20,8 @@ template<class Platform> struct Protocol {
         } else if(!std::strcmp(line,"END") && active) {
             active=false;const auto& c=engine.counts;
             std::snprintf(out,sizeof(out),"END %u %u %u %u %u %u %u %u %u %u %u %u %u %u\n",
-                c.rows,c.packets,c.violations,c.calls,c.opportunities,c.shadow,c.optional,c.optional_breaches,c.inference_breaches,
-                c.overrun_rows,c.max_overrun,c.history_max,p.free_heap(),p.min_free_heap());
+                unsigned(c.rows),unsigned(c.packets),unsigned(c.violations),unsigned(c.calls),unsigned(c.opportunities),unsigned(c.shadow),unsigned(c.optional),unsigned(c.optional_breaches),unsigned(c.inference_breaches),
+                unsigned(c.overrun_rows),unsigned(c.max_overrun),unsigned(c.history_max),p.free_heap(),p.min_free_heap());
         } else if(!std::strcmp(line,"BENCH") && !active){
             // Synthetic fixed-input kernel benchmark, not a dataset row or a replay decision.
             constexpr unsigned N=128; double f[6]={7.9,8.,.3,-.12,-.4,4.};
@@ -34,8 +34,8 @@ template<class Platform> struct Protocol {
             Decision d;auto t0=p.now_us();bool ok=engine.step(reset,dt,x,d);auto elapsed=p.now_us()-t0;
             if(!ok){active=false;emit("ERR invalid state or history capacity\n");return;}
             std::snprintf(out,sizeof(out),"ROW %u %d %d %.9g %d %d %u %u %lld\n",
-                seq,d.action,d.called,double(d.score),d.opportunity,d.violation,engine.counts.shadow,
-                engine.counts.optional,(long long)elapsed);
+                seq,d.action,d.called,double(d.score),d.opportunity,d.violation,unsigned(engine.counts.shadow),
+                unsigned(engine.counts.optional),(long long)elapsed);
         } else {active=false;emit("ERR invalid command or sequence\n");return;}
         emit(out);
     }
