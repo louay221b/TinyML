@@ -87,3 +87,17 @@ locked. No independent trace has been downloaded or evaluated.
 Next action: obtain the open Cure4Aqua workbook and audit it without
 training, adjusting thresholds, selecting by performance or fabricating
 minute-level rows. In parallel, seek authorization for the Korean data.
+
+
+## Audit completed (20 December 2026, later)
+
+See [dataset_screening_2026-12-20.md](dataset_screening_2026-12-20.md) for
+four additional raw-file audits (Cure4Aqua, GAIN Poland, Indonesia 2153
+samples, Fish Welfare Initiative India) with data checksums and coverage
+counts, plus further source screening. The Indonesia raw CSV **does**
+contain timestamp and sample_id; actual cadence is 5 minutes. Poland's
+nominal one-minute instrumentation yielded a median actual 124-second
+cadence in the archive. No new source was confirmed eligible as a
+continuous one-minute three-channel trace. No new model evaluation was
+performed. Keep V7 frozen; investigate native-cadence evaluation
+separately and request authorized raw one-minute data.
