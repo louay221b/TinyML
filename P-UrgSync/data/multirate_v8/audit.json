@@ -1,0 +1,401 @@
+{
+  "scope": "three-sensor multirate supplement, not V7 minute dataset or prediction-labelled dataset",
+  "base": {
+    "zip_sha256": "c0ad30ba0a24be570f8cdb80810de5024bbed003a2bba56a64e2598e52e8b68f",
+    "member_sha256": "3ac4ba314a77980ef12ce0ebe5be585e312b4268c844b25b87c70cac825a02e7",
+    "rows": 19486
+  },
+  "gain": {
+    "zip_sha256": "6caebec50dc05806ce534e50b36f2b35acc061836dc21a64a34a469f0b433e3f",
+    "source_files": {
+      "inflow_PH_sensor.csv": {
+        "rows": 125578,
+        "median_native_gap_s": 124.0,
+        "sha256": "8fbb8a29c700ed5398c5f58c242cb2053665fc2dc3d75d52543731e3662f1550"
+      },
+      "inflow_o2_sensor.csv": {
+        "rows": 129676,
+        "median_native_gap_s": 124.0,
+        "sha256": "75e8460b788854a59dafcd9cc0e50316a897c3685a19f9c9830e29602da961e6"
+      },
+      "inflow_temperature_sensor.csv": {
+        "rows": 129676,
+        "median_native_gap_s": 124.0,
+        "sha256": "3d59a9f9880c8146d0eaed31734007fe8bf5f0ddaef013f07f90d16b8eae13e8"
+      }
+    },
+    "exact_triplets": 81234,
+    "outflow_excluded": "pH file header only"
+  },
+  "fwi": [
+    {
+      "file": "ara2_3b2f3973.csv",
+      "git_blob_sha": "da25c26a6e14c0f40baed78651d7bc44917e3d95",
+      "sha256": "d22ef53090f710fac8b44701d95dbac056207c30c60b5e420f3446752451a2c2",
+      "input_rows": 4930,
+      "pre_duplicate_physical_pass": 4924,
+      "pre_duplicate_strict_pass": 4174,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4930,
+      "physical_screen_fail": 6,
+      "source_qc_flagged_retained": 750,
+      "strict_candidate": 4174
+    },
+    {
+      "file": "ara2_858b914c.csv",
+      "git_blob_sha": "b7eaf9a97c2e34b5bf6cf788e33b6b63ce77f4f4",
+      "sha256": "1e0cfb075cf85607061b873a0948533ac1d9955a9777f29800a3dbcfaba1d45e",
+      "input_rows": 2338,
+      "pre_duplicate_physical_pass": 2338,
+      "pre_duplicate_strict_pass": 2191,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 2338,
+      "physical_screen_fail": 0,
+      "source_qc_flagged_retained": 147,
+      "strict_candidate": 2191
+    },
+    {
+      "file": "ara2_148f1633.csv",
+      "git_blob_sha": "2e71848b4dc78c982413e86e32cf874c5dcb9654",
+      "sha256": "cd555a71f0f8fa29b48ab75cd80843146360e6dd7fc99524ac67fb937bf2bf99",
+      "input_rows": 2298,
+      "pre_duplicate_physical_pass": 2297,
+      "pre_duplicate_strict_pass": 1915,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 2298,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 382,
+      "strict_candidate": 1915
+    },
+    {
+      "file": "ara2_29660d32.csv",
+      "git_blob_sha": "03bc40fdf3ca91cd7a4057d8bf632f49a11e7373",
+      "sha256": "8d6269575efa48f356215654c9eec6ee73c5f50acbbb79cf9b9277f75f2afca4",
+      "input_rows": 5592,
+      "pre_duplicate_physical_pass": 5589,
+      "pre_duplicate_strict_pass": 5114,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 5592,
+      "physical_screen_fail": 3,
+      "source_qc_flagged_retained": 475,
+      "strict_candidate": 5114
+    },
+    {
+      "file": "ara2_3eab831e.csv",
+      "git_blob_sha": "8218e6894e3a869efdf196365e1fb55599b5cb2a",
+      "sha256": "4b4877713f8b90fce73d16f8dcd29c7feb7ef05c4181707a3a851e1910659a7c",
+      "input_rows": 5584,
+      "pre_duplicate_physical_pass": 5563,
+      "pre_duplicate_strict_pass": 4716,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 5584,
+      "physical_screen_fail": 21,
+      "source_qc_flagged_retained": 847,
+      "strict_candidate": 4716
+    },
+    {
+      "file": "ara2_c9cdacda.csv",
+      "git_blob_sha": "38230b4530505b768043bf164999e4863969413d",
+      "sha256": "e9284db18fe004fb36b679b76a7f561b6e501c9e185a833bb587da8ef3240d3a",
+      "input_rows": 5477,
+      "pre_duplicate_physical_pass": 5477,
+      "pre_duplicate_strict_pass": 5034,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 5477,
+      "physical_screen_fail": 0,
+      "source_qc_flagged_retained": 443,
+      "strict_candidate": 5034
+    },
+    {
+      "file": "ara2_573a2826.csv",
+      "git_blob_sha": "90208306fe08dcbcc859291fc67fc89559fca264",
+      "sha256": "ff5e6f179005cae545bd0d76281f7a1d025a1b4ef4286f6ff6bc10b9f6486dda",
+      "input_rows": 4480,
+      "pre_duplicate_physical_pass": 4480,
+      "pre_duplicate_strict_pass": 3672,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4480,
+      "physical_screen_fail": 0,
+      "source_qc_flagged_retained": 808,
+      "strict_candidate": 3672
+    },
+    {
+      "file": "ara2_4f79fc8d.csv",
+      "git_blob_sha": "d0b9dd8c5c5380cf38fae9dae2b7a13e22e3686a",
+      "sha256": "2042ce218795c7c87a1c78916789ace760217f458d6df05ccf60ec7514d774cd",
+      "input_rows": 4436,
+      "pre_duplicate_physical_pass": 4435,
+      "pre_duplicate_strict_pass": 4064,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4436,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 371,
+      "strict_candidate": 4064
+    },
+    {
+      "file": "ara2_0f143c64.csv",
+      "git_blob_sha": "a82fbd3a321afe1fac7c846841da5822df201889",
+      "sha256": "7b9f7e1665b61da56cd0642867f7eecbd9bf699cb59247baecf3a115b13fbdb7",
+      "input_rows": 4470,
+      "pre_duplicate_physical_pass": 4469,
+      "pre_duplicate_strict_pass": 3944,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4470,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 525,
+      "strict_candidate": 3944
+    },
+    {
+      "file": "ara2_0677080b.csv",
+      "git_blob_sha": "50a1de266889fb2acdcf11511fac02186f3baf32",
+      "sha256": "e69a7dc69382dfa667145d6c1b7df83d4321466f5952edc858e167e8f3815d12",
+      "input_rows": 3042,
+      "pre_duplicate_physical_pass": 3041,
+      "pre_duplicate_strict_pass": 2794,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 3042,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 247,
+      "strict_candidate": 2794
+    },
+    {
+      "file": "ara2_ca187575.csv",
+      "git_blob_sha": "781884e2a7bb7873efd3e8a37a45b8030255179e",
+      "sha256": "099a3296f51239033999ea129ca4644d959a6a98f751f6ca01aefcfabcb68f4e",
+      "input_rows": 4206,
+      "pre_duplicate_physical_pass": 3711,
+      "pre_duplicate_strict_pass": 3318,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4206,
+      "physical_screen_fail": 495,
+      "source_qc_flagged_retained": 393,
+      "strict_candidate": 3318
+    },
+    {
+      "file": "ara2_3ed4df8e.csv",
+      "git_blob_sha": "254c1f0f3442ec32a8bc1d3401464335938fa747",
+      "sha256": "35f18e11cb25a2e6158cdf6fd376d2b03e0387d4b57e536ec2fcdbde16520c13",
+      "input_rows": 4665,
+      "pre_duplicate_physical_pass": 4569,
+      "pre_duplicate_strict_pass": 4068,
+      "conflicting_timestamps": 220,
+      "conflicting_rows": 444,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4221,
+      "physical_screen_fail": 94,
+      "source_qc_flagged_retained": 424,
+      "strict_candidate": 3703
+    },
+    {
+      "file": "ara2_b3d128ac.csv",
+      "git_blob_sha": "8d83580711b087ac93850785d2ddef8210e202d8",
+      "sha256": "38a25bb701103222037891d47e79881df712cd47cec748d52e16726f1aad9f55",
+      "input_rows": 4435,
+      "pre_duplicate_physical_pass": 4434,
+      "pre_duplicate_strict_pass": 4032,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4435,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 402,
+      "strict_candidate": 4032
+    },
+    {
+      "file": "ara2_45e1cde5.csv",
+      "git_blob_sha": "203b92eeede7031f2c21592210dc3fae1c639a3f",
+      "sha256": "24ae63279d940069a4c04fd633e6864ea25ce6289460edfa1244abfc76628539",
+      "input_rows": 4414,
+      "pre_duplicate_physical_pass": 4413,
+      "pre_duplicate_strict_pass": 3884,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4414,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 529,
+      "strict_candidate": 3884
+    },
+    {
+      "file": "ara2_176528d3.csv",
+      "git_blob_sha": "3cc22b9880d2cc74fd5e20d3ffd339bea0e7bae9",
+      "sha256": "8eba754832eadd72da88c98d00eddf077a3c04322856f5c510a688be6a1407a9",
+      "input_rows": 4149,
+      "pre_duplicate_physical_pass": 4148,
+      "pre_duplicate_strict_pass": 3619,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4149,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 529,
+      "strict_candidate": 3619
+    },
+    {
+      "file": "ara2_d52ddb31.csv",
+      "git_blob_sha": "ad0ada61ab9fa270c4cf19ed3f6d742add627e53",
+      "sha256": "507091226aa25c1d03c6cdb925fa7658013d0c2ec8d89bdb50d386e1b6af2085",
+      "input_rows": 4458,
+      "pre_duplicate_physical_pass": 4457,
+      "pre_duplicate_strict_pass": 4030,
+      "conflicting_timestamps": 0,
+      "conflicting_rows": 0,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 4458,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 427,
+      "strict_candidate": 4030
+    },
+    {
+      "file": "ara2_6ca69422.csv",
+      "git_blob_sha": "ba8bc3d06f97c5e01f1241769507bb373e299781",
+      "sha256": "7b53eae09f8e38893c432aced38e02d4592d6651b878a633b9bbe63d7c7e0a43",
+      "input_rows": 3776,
+      "pre_duplicate_physical_pass": 3775,
+      "pre_duplicate_strict_pass": 3367,
+      "conflicting_timestamps": 34,
+      "conflicting_rows": 68,
+      "identical_duplicates_removed": 0,
+      "unique_retained_rows": 3708,
+      "physical_screen_fail": 1,
+      "source_qc_flagged_retained": 372,
+      "strict_candidate": 3335
+    }
+  ],
+  "total_retained": 172958,
+  "total_strict_candidate": 164259,
+  "duplicate_excluded_fwi_rows": 512,
+  "sources": [
+    {
+      "source": "colombia",
+      "retained_rows": 4345,
+      "strict_candidate_rows": 4345,
+      "series": 1,
+      "site_groups": 1,
+      "median_elapsed_s": 3600.0,
+      "segments": 1,
+      "segments_ge_11": 1,
+      "rows_in_segments_ge_11": 4345,
+      "max_segment_rows": 4345,
+      "strict_ranges": {
+        "temperature_c": [
+          25.35523959595856,
+          29.6557426238618
+        ],
+        "ph": [
+          7.006295947160148,
+          8.539331330670766
+        ],
+        "do_mg_l": [
+          4.598006670924379,
+          9.01743311254229
+        ]
+      }
+    },
+    {
+      "source": "fwi_india",
+      "retained_rows": 72238,
+      "strict_candidate_rows": 63539,
+      "series": 17,
+      "site_groups": 1,
+      "median_elapsed_s": 900.0,
+      "segments": 3270,
+      "segments_ge_11": 1667,
+      "rows_in_segments_ge_11": 56511,
+      "max_segment_rows": 96,
+      "strict_ranges": {
+        "temperature_c": [
+          22.9,
+          31.4
+        ],
+        "ph": [
+          6.0,
+          9.23
+        ],
+        "do_mg_l": [
+          0.1,
+          25.56
+        ]
+      }
+    },
+    {
+      "source": "gain_poland",
+      "retained_rows": 81234,
+      "strict_candidate_rows": 81234,
+      "series": 1,
+      "site_groups": 1,
+      "median_elapsed_s": 125.0,
+      "segments": 3566,
+      "segments_ge_11": 2216,
+      "rows_in_segments_ge_11": 74443,
+      "max_segment_rows": 255,
+      "strict_ranges": {
+        "temperature_c": [
+          5.944333,
+          27.710327
+        ],
+        "ph": [
+          4.987287,
+          8.07751
+        ],
+        "do_mg_l": [
+          1.170956,
+          11.754541
+        ]
+      }
+    },
+    {
+      "source": "oman",
+      "retained_rows": 15141,
+      "strict_candidate_rows": 15141,
+      "series": 2,
+      "site_groups": 1,
+      "median_elapsed_s": 60.0,
+      "segments": 24,
+      "segments_ge_11": 13,
+      "rows_in_segments_ge_11": 15114,
+      "max_segment_rows": 3373,
+      "strict_ranges": {
+        "temperature_c": [
+          23.018,
+          31.855
+        ],
+        "ph": [
+          7.181,
+          9.91
+        ],
+        "do_mg_l": [
+          4.143,
+          13.849
+        ]
+      }
+    }
+  ],
+  "output_sha256": {
+    "unified_3sensor_multirate_all.csv": "a809d8d348d108fa3d75ab9f4be8d27d175026e2d6788ada0ad1749398b24e94",
+    "unified_3sensor_multirate_strict.csv": "2f2729428f49220d9d24638a2e0f931a3de10bad815dd566c07d253c7a53a586",
+    "fwi_duplicate_exclusions.csv": "e10b60856dcf1555cb1c43a0b60f7f1ab96aa39c4e941473f6c720c0ace213ee"
+  }
+}
