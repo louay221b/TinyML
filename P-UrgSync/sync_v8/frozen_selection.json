@@ -1,0 +1,715 @@
+{
+  "validation_reactive_packets": 1165,
+  "candidate_count": 11412,
+  "methods": {
+    "guarded_periodic": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "guarded_periodic",
+          "id": 0,
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "packets": 1174,
+          "pre_violations": 1144,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "guarded_periodic",
+          "id": 0,
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "packets": 1174,
+          "pre_violations": 1144,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "guarded_periodic",
+          "id": 8,
+          "spec": {
+            "mode": 2,
+            "gate": 5,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "packets": 1211,
+          "pre_violations": 1135,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "guarded_periodic",
+          "id": 9,
+          "spec": {
+            "mode": 2,
+            "gate": 5,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 300
+          },
+          "packets": 1223,
+          "pre_violations": 1154,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        }
+      }
+    },
+    "proximity_only": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "proximity_only",
+          "id": 10,
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "packets": 1165,
+          "pre_violations": 1146,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "proximity_only",
+          "id": 0,
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 0.1,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "packets": 1176,
+          "pre_violations": 1146,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "proximity_only",
+          "id": 31,
+          "spec": {
+            "mode": 3,
+            "gate": 5,
+            "quota": 0,
+            "prox": 0.95,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "packets": 1213,
+          "pre_violations": 1138,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "proximity_only",
+          "id": 30,
+          "spec": {
+            "mode": 3,
+            "gate": 5,
+            "quota": 0,
+            "prox": 0.9,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "packets": 1222,
+          "pre_violations": 1144,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        }
+      }
+    },
+    "linear_do": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "linear_do",
+          "id": 64,
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "packets": 1169,
+          "pre_violations": 1138,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "linear_do",
+          "id": 61,
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "packets": 1174,
+          "pre_violations": 1143,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "linear_do",
+          "id": 196,
+          "spec": {
+            "mode": 4,
+            "gate": 5,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "packets": 1205,
+          "pre_violations": 1131,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "linear_do",
+          "id": 177,
+          "spec": {
+            "mode": 4,
+            "gate": 5,
+            "quota": 0,
+            "prox": 0.8,
+            "risk": 0.0,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1221,
+          "pre_violations": 1144,
+          "nn_calls": 0,
+          "opportunities": 0,
+          "final_ok": true
+        }
+      }
+    },
+    "always_do": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "always_do",
+          "id": 228,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "packets": 1176,
+          "pre_violations": 1141,
+          "nn_calls": 2514,
+          "opportunities": 2514,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "always_do",
+          "id": 228,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "packets": 1176,
+          "pre_violations": 1141,
+          "nn_calls": 2514,
+          "opportunities": 2514,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "always_do",
+          "id": 227,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1212,
+          "pre_violations": 1137,
+          "nn_calls": 927,
+          "opportunities": 927,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "always_do",
+          "id": 215,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 0,
+            "threshold": 0.95,
+            "period": 0
+          },
+          "packets": 1222,
+          "pre_violations": 1144,
+          "nn_calls": 698,
+          "opportunities": 698,
+          "final_ok": true
+        }
+      }
+    },
+    "risk_only": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "risk_only",
+          "id": 1100,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "packets": 1175,
+          "pre_violations": 1133,
+          "nn_calls": 31,
+          "opportunities": 82,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "risk_only",
+          "id": 1100,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "packets": 1175,
+          "pre_violations": 1133,
+          "nn_calls": 31,
+          "opportunities": 82,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "risk_only",
+          "id": 2446,
+          "spec": {
+            "mode": 5,
+            "gate": 10,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 1,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1192,
+          "pre_violations": 1124,
+          "nn_calls": 991,
+          "opportunities": 2537,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "risk_only",
+          "id": 1711,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 0.8,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1221,
+          "pre_violations": 1143,
+          "nn_calls": 300,
+          "opportunities": 547,
+          "final_ok": true
+        }
+      }
+    },
+    "selective_10": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "selective_10",
+          "id": 1367,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 10,
+            "prox": 1.01,
+            "risk": 1,
+            "threshold": 0.6,
+            "period": 0
+          },
+          "packets": 1172,
+          "pre_violations": 1130,
+          "nn_calls": 90,
+          "opportunities": 912,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "selective_10",
+          "id": 1241,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 10,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.6,
+            "period": 0
+          },
+          "packets": 1174,
+          "pre_violations": 1133,
+          "nn_calls": 22,
+          "opportunities": 230,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "selective_10",
+          "id": 1934,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 10,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.6,
+            "period": 0
+          },
+          "packets": 1206,
+          "pre_violations": 1128,
+          "nn_calls": 51,
+          "opportunities": 524,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "selective_10",
+          "id": 1948,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 10,
+            "prox": 0.9,
+            "risk": 2,
+            "threshold": 0.6,
+            "period": 0
+          },
+          "packets": 1221,
+          "pre_violations": 1143,
+          "nn_calls": 55,
+          "opportunities": 635,
+          "final_ok": true
+        }
+      }
+    },
+    "selective_25": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "selective_25",
+          "id": 1240,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "packets": 1173,
+          "pre_violations": 1131,
+          "nn_calls": 32,
+          "opportunities": 128,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "selective_25",
+          "id": 1360,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 1.01,
+            "risk": 0.8,
+            "threshold": 0.6,
+            "period": 0
+          },
+          "packets": 1174,
+          "pre_violations": 1133,
+          "nn_calls": 63,
+          "opportunities": 252,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "selective_25",
+          "id": 2747,
+          "spec": {
+            "mode": 5,
+            "gate": 10,
+            "quota": 25,
+            "prox": 1.01,
+            "risk": 0.8,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1211,
+          "pre_violations": 1119,
+          "nn_calls": 637,
+          "opportunities": 2550,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "selective_25",
+          "id": 1949,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 2,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1222,
+          "pre_violations": 1144,
+          "nn_calls": 93,
+          "opportunities": 698,
+          "final_ok": true
+        }
+      }
+    },
+    "selective_50": {
+      "1": {
+        "bounds": [
+          1174,
+          1176
+        ],
+        "under_cap": {
+          "family": "selective_50",
+          "id": 1240,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 50,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "packets": 1172,
+          "pre_violations": 1130,
+          "nn_calls": 32,
+          "opportunities": 94,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "selective_50",
+          "id": 1366,
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 50,
+            "prox": 1.01,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "packets": 1176,
+          "pre_violations": 1133,
+          "nn_calls": 48,
+          "opportunities": 116,
+          "final_ok": true
+        }
+      },
+      "5": {
+        "bounds": [
+          1221,
+          1223
+        ],
+        "under_cap": {
+          "family": "selective_50",
+          "id": 2040,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 50,
+            "prox": 1.01,
+            "risk": 0.4,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1202,
+          "pre_violations": 1125,
+          "nn_calls": 769,
+          "opportunities": 1538,
+          "final_ok": true
+        },
+        "matched_band": {
+          "family": "selective_50",
+          "id": 1928,
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 50,
+            "prox": 0.9,
+            "risk": 0.8,
+            "threshold": 0.8,
+            "period": 0
+          },
+          "packets": 1221,
+          "pre_violations": 1143,
+          "nn_calls": 281,
+          "opportunities": 575,
+          "final_ok": true
+        }
+      }
+    }
+  },
+  "primary": {
+    "family": "selective_25",
+    "id": 1240,
+    "spec": {
+      "mode": 5,
+      "gate": 2,
+      "quota": 25,
+      "prox": 0.9,
+      "risk": 1,
+      "threshold": 0.4,
+      "period": 0
+    },
+    "packets": 1173,
+    "pre_violations": 1131,
+    "nn_calls": 32,
+    "opportunities": 128,
+    "final_ok": true
+  },
+  "protocol_sha256": "b1652cb270964d869fb624bc967da2713c6a4af69a1c2922c54690d8bb0a879e",
+  "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+  "candidate_sha256": "38a9de496df117d20cb84d2162c0571fa42a760a2f90131074d195da9ebbb0f5"
+}
