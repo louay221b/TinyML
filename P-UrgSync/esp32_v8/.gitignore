@@ -1,0 +1,9 @@
+idf/build/
+idf/sdkconfig
+idf/sdkconfig.old
+__pycache__/
+evidence/*.csv
+results*/
+host
+host.exe
+*.log
