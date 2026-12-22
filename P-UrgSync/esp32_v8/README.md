@@ -1,9 +1,8 @@
 # P-UrgSync V8 — ESP32 hardware benchmark package
 
 December 2026. Native-cadence Oman–GAIN frozen V8 implementation.
-The firmware has been checked on desktop; ESP-IDF compilation and physical
-timings must be performed on the user's ESP32. No new training, policy search
-or test/external tuning. V7 board evidence is **not** V8 evidence.
+
+**Completed physical evaluation:** The six-policy V8 ESP32 campaign at 240 MHz has been completed. See the [aggregate results](../../STARS/evidence/esp32_summary.csv) and [verification](../../STARS/evidence/esp32_verification.json). The separate [fixed-frequency campaign](../../STARS/esp32_multifrequency/README.md) extends this evaluation to 80, 160 and 240 MHz. The instructions below describe how to reproduce the original campaign; the original P-UrgSync primary policy is called STARS in the manuscript. No new training, policy search or test/external tuning is required. V7 board evidence is **not** V8 evidence.
 
 ## Modes
 

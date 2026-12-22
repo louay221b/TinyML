@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "raw_source_archive": "STARS_Multifrequency_Final.zip",
+  "raw_source_sha256": "2ed733296c01ec92e3e9991ac1031d9b1b054f0f881d482523c115b434b588a0",
+  "independent_reaudit": "All 36 run CSVs and session JSONs rechecked with stop-and-wait v2 summarizer, identical CSV records and verification JSON to supplied summary.",
+  "decisions_checked": 1600200,
+  "runs": 36,
+  "max_score_error": 4.998779168374767e-10,
+  "max_relative_cumulative_time_range_percent": 0.04120271225754978,
+  "reference_corpus_manifest_sha256": "b020bfd56a5ed8e2987ba415cde003c7892f50761b75eedd0b3b81c74ae12078",
+  "auditor_sha256": "16cc6ed8e670b56bfd7dc4cd9ee2128c66f06acd43ef3bacfbf948bdf54c2d7c",
+  "host_runner_sha256": "4d0a6acf8114603ea61adc98ad272812b59d5474a54ecf762d61d4b7a710c5c0",
+  "additional_series": true,
+  "raw_archive_private": true,
+  "summary_hashes": {
+    "multifrequency_verification.json": "02f89123dd4c6b6fc4a9aa9fd712e2ec0aff3dbab0a1dbdf3be5751b77b36468",
+    "multifrequency_verified_runs.csv": "538b28c6a5e07e67f8cf868c4c6eacbc11cc0df4318dae7c518edaeb56535017",
+    "multifrequency_frequency_comparison.csv": "06a996221058cb5478e419e466132ac2d0559b74969d1c1df0b9f50c1971ae1a",
+    "multifrequency_summary.csv": "dc30067eb5505a3913280e7acd74ddfe2dae67f58292c59a9454cba7402c7b06"
+  }
+}

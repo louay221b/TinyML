@@ -1,0 +1,337 @@
+{
+  "status": "PASS",
+  "scope": "Physical replay timing; configured CPU frequency, no direct electrical energy or runtime oscillator measurement",
+  "splits": [
+    "test",
+    "external"
+  ],
+  "runs": 36,
+  "decisions_checked": 1600200,
+  "max_score_error": 4.998779168374767e-10,
+  "same_non_cpu_frequency_sdkconfig": true,
+  "transport": "stop-and-wait-v1",
+  "row_batch_size": 1,
+  "runner_sha256": "4d0a6acf8114603ea61adc98ad272812b59d5474a54ecf762d61d4b7a710c5c0",
+  "sessions": [
+    {
+      "split": "test",
+      "cpu_mhz": 80,
+      "build": {
+        "target": "esp32",
+        "cpu_config_mhz": 80,
+        "pm_enabled": false,
+        "idf_cli_version": "ESP-IDF v5.5.6",
+        "sdkconfig_sha256": "e2f81d86cb0355bb446920c61e1db4f92f37bc670111b2e320b89e91f6572705",
+        "non_frequency_config_sha256": "2a4537a53a5d75e610258d05a51fcadb172be598b35b039ede2359083751ffe6",
+        "firmware_files_sha256": {
+          "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+          "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+          "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+          "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+          "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+          "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+          "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+        },
+        "app_binary_sha256": "518a85c237d8b20135cf19fe05ee26fd137a3db32c5d4909b555637fb640e00d",
+        "app_binary_bytes": 201296
+      },
+      "board": {
+        "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+        "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+        "idf_version": "v5.5.6",
+        "cpu_mhz": 80,
+        "engine_bytes": 664,
+        "free_heap": 298528,
+        "min_free_heap": 298528,
+        "history_capacity": 32
+      },
+      "smoke_status": "PASS",
+      "board_summary_sha256": "78dcfa617b0f694506f517d8ad031005c15eb410a5b4f240ae5f92466770a4e0"
+    },
+    {
+      "split": "test",
+      "cpu_mhz": 160,
+      "build": {
+        "target": "esp32",
+        "cpu_config_mhz": 160,
+        "pm_enabled": false,
+        "idf_cli_version": "ESP-IDF v5.5.6",
+        "sdkconfig_sha256": "9490c1559293e61ddcb0988b45e7a8aca624135e682b9f2cfccb30be5ea4a346",
+        "non_frequency_config_sha256": "2a4537a53a5d75e610258d05a51fcadb172be598b35b039ede2359083751ffe6",
+        "firmware_files_sha256": {
+          "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+          "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+          "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+          "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+          "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+          "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+          "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+        },
+        "app_binary_sha256": "36575165ba8d0f65001c9b04f0322d8cf51b0d537194b66ee7c9f60967272368",
+        "app_binary_bytes": 201312
+      },
+      "board": {
+        "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+        "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+        "idf_version": "v5.5.6",
+        "cpu_mhz": 160,
+        "engine_bytes": 664,
+        "free_heap": 298528,
+        "min_free_heap": 298528,
+        "history_capacity": 32
+      },
+      "smoke_status": "PASS",
+      "board_summary_sha256": "5cd0557e2e5f64ea023085a48b61f37f2faffd2ba7b777633fd795e391fa1e66"
+    },
+    {
+      "split": "test",
+      "cpu_mhz": 240,
+      "build": {
+        "target": "esp32",
+        "cpu_config_mhz": 240,
+        "pm_enabled": false,
+        "idf_cli_version": "ESP-IDF v5.5.6",
+        "sdkconfig_sha256": "d3c84e338a0252b92c6ca5de8e0e2b00b2c35d77d2c910abff3e02677495f7d4",
+        "non_frequency_config_sha256": "2a4537a53a5d75e610258d05a51fcadb172be598b35b039ede2359083751ffe6",
+        "firmware_files_sha256": {
+          "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+          "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+          "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+          "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+          "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+          "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+          "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+        },
+        "app_binary_sha256": "e2a78e0f2aeee4a1b351265deeecb2a503ea8b97464d475dfff126e7f1ae5396",
+        "app_binary_bytes": 201312
+      },
+      "board": {
+        "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+        "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+        "idf_version": "v5.5.6",
+        "cpu_mhz": 240,
+        "engine_bytes": 664,
+        "free_heap": 298528,
+        "min_free_heap": 298528,
+        "history_capacity": 32
+      },
+      "smoke_status": "PASS",
+      "board_summary_sha256": "38bdd6497d67516d301ab3c314dd7e16fb942a36ebedea2775d4bc429b6bc07d"
+    },
+    {
+      "split": "external",
+      "cpu_mhz": 80,
+      "build": {
+        "target": "esp32",
+        "cpu_config_mhz": 80,
+        "pm_enabled": false,
+        "idf_cli_version": "ESP-IDF v5.5.6",
+        "sdkconfig_sha256": "e2f81d86cb0355bb446920c61e1db4f92f37bc670111b2e320b89e91f6572705",
+        "non_frequency_config_sha256": "2a4537a53a5d75e610258d05a51fcadb172be598b35b039ede2359083751ffe6",
+        "firmware_files_sha256": {
+          "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+          "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+          "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+          "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+          "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+          "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+          "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+        },
+        "app_binary_sha256": "518a85c237d8b20135cf19fe05ee26fd137a3db32c5d4909b555637fb640e00d",
+        "app_binary_bytes": 201296
+      },
+      "board": {
+        "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+        "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+        "idf_version": "v5.5.6",
+        "cpu_mhz": 80,
+        "engine_bytes": 664,
+        "free_heap": 298528,
+        "min_free_heap": 298528,
+        "history_capacity": 32
+      },
+      "smoke_status": "PASS",
+      "board_summary_sha256": "e5d679569bfa808ae24196f22a3dd6cc1278bb56060c499d082c8e2cc6642568"
+    },
+    {
+      "split": "external",
+      "cpu_mhz": 160,
+      "build": {
+        "target": "esp32",
+        "cpu_config_mhz": 160,
+        "pm_enabled": false,
+        "idf_cli_version": "ESP-IDF v5.5.6",
+        "sdkconfig_sha256": "9490c1559293e61ddcb0988b45e7a8aca624135e682b9f2cfccb30be5ea4a346",
+        "non_frequency_config_sha256": "2a4537a53a5d75e610258d05a51fcadb172be598b35b039ede2359083751ffe6",
+        "firmware_files_sha256": {
+          "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+          "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+          "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+          "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+          "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+          "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+          "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+        },
+        "app_binary_sha256": "36575165ba8d0f65001c9b04f0322d8cf51b0d537194b66ee7c9f60967272368",
+        "app_binary_bytes": 201312
+      },
+      "board": {
+        "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+        "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+        "idf_version": "v5.5.6",
+        "cpu_mhz": 160,
+        "engine_bytes": 664,
+        "free_heap": 298528,
+        "min_free_heap": 298528,
+        "history_capacity": 32
+      },
+      "smoke_status": "PASS",
+      "board_summary_sha256": "1eb9b767f68037d449f90c5ec7c9032effb670ed914a3383a24840972e5889d6"
+    },
+    {
+      "split": "external",
+      "cpu_mhz": 240,
+      "build": {
+        "target": "esp32",
+        "cpu_config_mhz": 240,
+        "pm_enabled": false,
+        "idf_cli_version": "ESP-IDF v5.5.6",
+        "sdkconfig_sha256": "d3c84e338a0252b92c6ca5de8e0e2b00b2c35d77d2c910abff3e02677495f7d4",
+        "non_frequency_config_sha256": "2a4537a53a5d75e610258d05a51fcadb172be598b35b039ede2359083751ffe6",
+        "firmware_files_sha256": {
+          "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+          "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+          "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+          "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+          "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+          "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+          "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+        },
+        "app_binary_sha256": "e2a78e0f2aeee4a1b351265deeecb2a503ea8b97464d475dfff126e7f1ae5396",
+        "app_binary_bytes": 201312
+      },
+      "board": {
+        "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+        "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+        "idf_version": "v5.5.6",
+        "cpu_mhz": 240,
+        "engine_bytes": 664,
+        "free_heap": 298528,
+        "min_free_heap": 298528,
+        "history_capacity": 32
+      },
+      "smoke_status": "PASS",
+      "board_summary_sha256": "0aa5b6b2e4f3809ddec4d9af24e14b14222abdb1fcf6cdd3f41c5b691ec41f59"
+    }
+  ],
+  "comparisons": [
+    {
+      "dataset": "Oman",
+      "cpu_mhz": 80,
+      "STARS_median_us": 122.0,
+      "Always_NN_median_us": 629.0,
+      "latency_reduction_percent": 80.60413354531002,
+      "STARS_p95_us": 131,
+      "Always_NN_p95_us": 674,
+      "STARS_sum_ms": 982.945,
+      "Always_NN_sum_ms": 3515.032,
+      "time_reduction_percent": 72.0359587053546,
+      "STARS_calls": 57,
+      "Always_NN_calls": 4926,
+      "STARS_updates": 2723,
+      "Always_NN_updates": 2701,
+      "STARS_exceedances": 2645,
+      "Always_NN_exceedances": 2644
+    },
+    {
+      "dataset": "Oman",
+      "cpu_mhz": 160,
+      "STARS_median_us": 108.0,
+      "Always_NN_median_us": 404.0,
+      "latency_reduction_percent": 73.26732673267327,
+      "STARS_p95_us": 113,
+      "Always_NN_p95_us": 445,
+      "STARS_sum_ms": 848.259,
+      "Always_NN_sum_ms": 2351.882,
+      "time_reduction_percent": 63.93275683048725,
+      "STARS_calls": 57,
+      "Always_NN_calls": 4926,
+      "STARS_updates": 2723,
+      "Always_NN_updates": 2701,
+      "STARS_exceedances": 2645,
+      "Always_NN_exceedances": 2644
+    },
+    {
+      "dataset": "Oman",
+      "cpu_mhz": 240,
+      "STARS_median_us": 104.0,
+      "Always_NN_median_us": 333.0,
+      "latency_reduction_percent": 68.76876876876877,
+      "STARS_p95_us": 109,
+      "Always_NN_p95_us": 373,
+      "STARS_sum_ms": 810.343,
+      "Always_NN_sum_ms": 1989.681,
+      "time_reduction_percent": 59.27271758638697,
+      "STARS_calls": 57,
+      "Always_NN_calls": 4926,
+      "STARS_updates": 2723,
+      "Always_NN_updates": 2701,
+      "STARS_exceedances": 2645,
+      "Always_NN_exceedances": 2644
+    },
+    {
+      "dataset": "GAIN",
+      "cpu_mhz": 80,
+      "STARS_median_us": 176.0,
+      "Always_NN_median_us": 651.0,
+      "latency_reduction_percent": 72.96466973886328,
+      "STARS_p95_us": 192,
+      "Always_NN_p95_us": 693,
+      "STARS_sum_ms": 13629.802,
+      "Always_NN_sum_ms": 43586.727,
+      "time_reduction_percent": 68.72946665621394,
+      "STARS_calls": 28,
+      "Always_NN_calls": 62499,
+      "STARS_updates": 11866,
+      "Always_NN_updates": 11848,
+      "STARS_exceedances": 92,
+      "Always_NN_exceedances": 107
+    },
+    {
+      "dataset": "GAIN",
+      "cpu_mhz": 160,
+      "STARS_median_us": 139.0,
+      "Always_NN_median_us": 420.0,
+      "latency_reduction_percent": 66.90476190476191,
+      "STARS_p95_us": 147,
+      "Always_NN_p95_us": 456,
+      "STARS_sum_ms": 10839.542,
+      "Always_NN_sum_ms": 29015.733,
+      "time_reduction_percent": 62.642536033813116,
+      "STARS_calls": 28,
+      "Always_NN_calls": 62499,
+      "STARS_updates": 11866,
+      "Always_NN_updates": 11848,
+      "STARS_exceedances": 92,
+      "Always_NN_exceedances": 107
+    },
+    {
+      "dataset": "GAIN",
+      "cpu_mhz": 240,
+      "STARS_median_us": 129.0,
+      "Always_NN_median_us": 346.0,
+      "latency_reduction_percent": 62.71676300578035,
+      "STARS_p95_us": 137,
+      "Always_NN_p95_us": 382,
+      "STARS_sum_ms": 10101.18,
+      "Always_NN_sum_ms": 24402.576,
+      "time_reduction_percent": 58.60609142247933,
+      "STARS_calls": 28,
+      "Always_NN_calls": 62499,
+      "STARS_updates": 11866,
+      "Always_NN_updates": 11848,
+      "STARS_exceedances": 92,
+      "Always_NN_exceedances": 107
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "V8 firmware with the two compilation-only corrections (epsilon symbol and unsigned printf casts); identical across all frequency builds",
+  "files": {
+    "sdkconfig.defaults": "997176285ca46f26612de275530181b2d63c99dbb0b8c3925684a31964d3de40",
+    "CMakeLists.txt": "f324d844d8b713a7d4585e3b3b2b7effa6a1d8d6a419ab7a7df6a370f87d0558",
+    "main/main.cpp": "811013e4e87641acb6aef32233a5f52f80aad536b0adc7c1121a94ff258231ae",
+    "main/protocol.h": "6b44e34bae5eb6e5e66276bd08f30642bc923ead48e09772b50c746d37cc5a93",
+    "main/core.h": "3285b3eab82c64dceaca3e505712e61c0af317b5b8b3a4ed66793da37de87cb5",
+    "main/model.h": "ede5dd279ed7d7d5b1565eb24ed816afba324e1b8ae1729651e357cfbfae785d",
+    "main/CMakeLists.txt": "05c11ee835d35c0a363e36a9052e5f62528ff948e19ce499080e01d0522db71d"
+  }
+}

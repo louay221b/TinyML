@@ -1,0 +1,474 @@
+{
+  "dataset": "AquaSmart Oman\u2013GAIN v3.0; frozen measurement corpus, not trained or labelled",
+  "total_rows": 96375,
+  "sources": {
+    "gain_poland": {
+      "rows": 81234,
+      "first_utc": "2019-12-02T22:00:54Z",
+      "last_utc": "2020-06-03T22:01:26Z",
+      "median_elapsed_s": 125.0,
+      "p95_elapsed_s": 134.0,
+      "segments": 3566,
+      "reset_rows": 3566,
+      "eligible_adjacent_transitions": 77668,
+      "max_segment_rows": 255,
+      "segments_ge_11_rows": 2216,
+      "bracketed_past_and_future_300s_anchors": 62207,
+      "both_exact_300s_endpoints_anchors": 0,
+      "observed_future_departure_300s_audit": {
+        "eligible_bracketed_anchors": 62207,
+        "per_sensor": {
+          "temperature_c": {
+            "positive_anchors": 15,
+            "consecutive_positive_anchor_runs": 6
+          },
+          "ph": {
+            "positive_anchors": 14,
+            "consecutive_positive_anchor_runs": 8
+          },
+          "do_mg_l": {
+            "positive_anchors": 79,
+            "consecutive_positive_anchor_runs": 45
+          }
+        },
+        "joint_positive_anchors": 94,
+        "joint_positive_anchor_runs": 49
+      },
+      "adjacent_change_audit": {
+        "temperature_c": {
+          "threshold": 0.5,
+          "adjacent_exceedances": 5,
+          "consecutive_exceedance_runs": 5,
+          "fraction_eligible_transitions": 6.437657722614204e-05,
+          "range": [
+            5.944333,
+            27.710327
+          ]
+        },
+        "ph": {
+          "threshold": 0.2,
+          "adjacent_exceedances": 8,
+          "consecutive_exceedance_runs": 8,
+          "fraction_eligible_transitions": 0.00010300252356182726,
+          "range": [
+            4.987287,
+            8.07751
+          ]
+        },
+        "do_mg_l": {
+          "threshold": 0.75,
+          "adjacent_exceedances": 48,
+          "consecutive_exceedance_runs": 37,
+          "fraction_eligible_transitions": 0.0006180151413709636,
+          "range": [
+            1.170956,
+            11.754541
+          ]
+        }
+      },
+      "joint_adjacent_exceedances": 52,
+      "joint_exceedance_runs": 38
+    },
+    "oman": {
+      "rows": 15141,
+      "first_utc": "2026-03-26T15:57:00Z",
+      "last_utc": "2026-04-10T03:50:00Z",
+      "median_elapsed_s": 60.0,
+      "p95_elapsed_s": 60.0,
+      "segments": 24,
+      "reset_rows": 24,
+      "eligible_adjacent_transitions": 15117,
+      "max_segment_rows": 3373,
+      "segments_ge_11_rows": 13,
+      "bracketed_past_and_future_300s_anchors": 14984,
+      "both_exact_300s_endpoints_anchors": 14984,
+      "observed_future_departure_300s_audit": {
+        "eligible_bracketed_anchors": 14984,
+        "per_sensor": {
+          "temperature_c": {
+            "positive_anchors": 21,
+            "consecutive_positive_anchor_runs": 3
+          },
+          "ph": {
+            "positive_anchors": 46,
+            "consecutive_positive_anchor_runs": 11
+          },
+          "do_mg_l": {
+            "positive_anchors": 12161,
+            "consecutive_positive_anchor_runs": 1440
+          }
+        },
+        "joint_positive_anchors": 12168,
+        "joint_positive_anchor_runs": 1436
+      },
+      "adjacent_change_audit": {
+        "temperature_c": {
+          "threshold": 0.5,
+          "adjacent_exceedances": 6,
+          "consecutive_exceedance_runs": 3,
+          "fraction_eligible_transitions": 0.00039690414764834294,
+          "range": [
+            23.018,
+            31.855
+          ]
+        },
+        "ph": {
+          "threshold": 0.2,
+          "adjacent_exceedances": 0,
+          "consecutive_exceedance_runs": 0,
+          "fraction_eligible_transitions": 0.0,
+          "range": [
+            7.181,
+            9.91
+          ]
+        },
+        "do_mg_l": {
+          "threshold": 0.75,
+          "adjacent_exceedances": 4601,
+          "consecutive_exceedance_runs": 2961,
+          "fraction_eligible_transitions": 0.3043593305550043,
+          "range": [
+            4.143,
+            13.849
+          ]
+        }
+      },
+      "joint_adjacent_exceedances": 4607,
+      "joint_exceedance_runs": 2963
+    }
+  },
+  "partitions": {
+    "gain_poland/external": {
+      "rows": 81234,
+      "first_utc": "2019-12-02T22:00:54Z",
+      "last_utc": "2020-06-03T22:01:26Z",
+      "median_elapsed_s": 125.0,
+      "p95_elapsed_s": 134.0,
+      "segments": 3566,
+      "reset_rows": 3566,
+      "eligible_adjacent_transitions": 77668,
+      "max_segment_rows": 255,
+      "segments_ge_11_rows": 2216,
+      "bracketed_past_and_future_300s_anchors": 62207,
+      "both_exact_300s_endpoints_anchors": 0,
+      "observed_future_departure_300s_audit": {
+        "eligible_bracketed_anchors": 62207,
+        "per_sensor": {
+          "temperature_c": {
+            "positive_anchors": 15,
+            "consecutive_positive_anchor_runs": 6
+          },
+          "ph": {
+            "positive_anchors": 14,
+            "consecutive_positive_anchor_runs": 8
+          },
+          "do_mg_l": {
+            "positive_anchors": 79,
+            "consecutive_positive_anchor_runs": 45
+          }
+        },
+        "joint_positive_anchors": 94,
+        "joint_positive_anchor_runs": 49
+      },
+      "adjacent_change_audit": {
+        "temperature_c": {
+          "threshold": 0.5,
+          "adjacent_exceedances": 5,
+          "consecutive_exceedance_runs": 5,
+          "fraction_eligible_transitions": 6.437657722614204e-05,
+          "range": [
+            5.944333,
+            27.710327
+          ]
+        },
+        "ph": {
+          "threshold": 0.2,
+          "adjacent_exceedances": 8,
+          "consecutive_exceedance_runs": 8,
+          "fraction_eligible_transitions": 0.00010300252356182726,
+          "range": [
+            4.987287,
+            8.07751
+          ]
+        },
+        "do_mg_l": {
+          "threshold": 0.75,
+          "adjacent_exceedances": 48,
+          "consecutive_exceedance_runs": 37,
+          "fraction_eligible_transitions": 0.0006180151413709636,
+          "range": [
+            1.170956,
+            11.754541
+          ]
+        }
+      },
+      "joint_adjacent_exceedances": 52,
+      "joint_exceedance_runs": 38
+    },
+    "oman/validation": {
+      "rows": 3719,
+      "first_utc": "2026-04-01T09:58:00Z",
+      "last_utc": "2026-04-04T20:00:00Z",
+      "median_elapsed_s": 60.0,
+      "p95_elapsed_s": 60.0,
+      "segments": 4,
+      "reset_rows": 4,
+      "eligible_adjacent_transitions": 3715,
+      "max_segment_rows": 2493,
+      "segments_ge_11_rows": 4,
+      "bracketed_past_and_future_300s_anchors": 3679,
+      "both_exact_300s_endpoints_anchors": 3679,
+      "observed_future_departure_300s_audit": {
+        "eligible_bracketed_anchors": 3679,
+        "per_sensor": {
+          "temperature_c": {
+            "positive_anchors": 13,
+            "consecutive_positive_anchor_runs": 1
+          },
+          "ph": {
+            "positive_anchors": 9,
+            "consecutive_positive_anchor_runs": 3
+          },
+          "do_mg_l": {
+            "positive_anchors": 2972,
+            "consecutive_positive_anchor_runs": 375
+          }
+        },
+        "joint_positive_anchors": 2974,
+        "joint_positive_anchor_runs": 374
+      },
+      "adjacent_change_audit": {
+        "temperature_c": {
+          "threshold": 0.5,
+          "adjacent_exceedances": 4,
+          "consecutive_exceedance_runs": 2,
+          "fraction_eligible_transitions": 0.0010767160161507402,
+          "range": [
+            26.213,
+            31.855
+          ]
+        },
+        "ph": {
+          "threshold": 0.2,
+          "adjacent_exceedances": 0,
+          "consecutive_exceedance_runs": 0,
+          "fraction_eligible_transitions": 0.0,
+          "range": [
+            7.419,
+            9.706
+          ]
+        },
+        "do_mg_l": {
+          "threshold": 0.75,
+          "adjacent_exceedances": 1061,
+          "consecutive_exceedance_runs": 724,
+          "fraction_eligible_transitions": 0.28559892328398384,
+          "range": [
+            4.143,
+            12.41
+          ]
+        }
+      },
+      "joint_adjacent_exceedances": 1065,
+      "joint_exceedance_runs": 725
+    },
+    "oman/test": {
+      "rows": 7666,
+      "first_utc": "2026-04-04T20:01:00Z",
+      "last_utc": "2026-04-10T03:50:00Z",
+      "median_elapsed_s": 60.0,
+      "p95_elapsed_s": 60.0,
+      "segments": 3,
+      "reset_rows": 3,
+      "eligible_adjacent_transitions": 7663,
+      "max_segment_rows": 3373,
+      "segments_ge_11_rows": 3,
+      "bracketed_past_and_future_300s_anchors": 7636,
+      "both_exact_300s_endpoints_anchors": 7636,
+      "observed_future_departure_300s_audit": {
+        "eligible_bracketed_anchors": 7636,
+        "per_sensor": {
+          "temperature_c": {
+            "positive_anchors": 8,
+            "consecutive_positive_anchor_runs": 2
+          },
+          "ph": {
+            "positive_anchors": 8,
+            "consecutive_positive_anchor_runs": 3
+          },
+          "do_mg_l": {
+            "positive_anchors": 6368,
+            "consecutive_positive_anchor_runs": 657
+          }
+        },
+        "joint_positive_anchors": 6369,
+        "joint_positive_anchor_runs": 656
+      },
+      "adjacent_change_audit": {
+        "temperature_c": {
+          "threshold": 0.5,
+          "adjacent_exceedances": 2,
+          "consecutive_exceedance_runs": 1,
+          "fraction_eligible_transitions": 0.00026099438862064463,
+          "range": [
+            24.99,
+            31.244
+          ]
+        },
+        "ph": {
+          "threshold": 0.2,
+          "adjacent_exceedances": 0,
+          "consecutive_exceedance_runs": 0,
+          "fraction_eligible_transitions": 0.0,
+          "range": [
+            7.2105,
+            9.91
+          ]
+        },
+        "do_mg_l": {
+          "threshold": 0.75,
+          "adjacent_exceedances": 2500,
+          "consecutive_exceedance_runs": 1576,
+          "fraction_eligible_transitions": 0.3262429857758058,
+          "range": [
+            4.948,
+            13.849
+          ]
+        }
+      },
+      "joint_adjacent_exceedances": 2502,
+      "joint_exceedance_runs": 1577
+    },
+    "oman/train": {
+      "rows": 3756,
+      "first_utc": "2026-03-26T15:57:00Z",
+      "last_utc": "2026-03-31T06:36:00Z",
+      "median_elapsed_s": 60.0,
+      "p95_elapsed_s": 60.0,
+      "segments": 17,
+      "reset_rows": 17,
+      "eligible_adjacent_transitions": 3739,
+      "max_segment_rows": 2566,
+      "segments_ge_11_rows": 6,
+      "bracketed_past_and_future_300s_anchors": 3669,
+      "both_exact_300s_endpoints_anchors": 3669,
+      "observed_future_departure_300s_audit": {
+        "eligible_bracketed_anchors": 3669,
+        "per_sensor": {
+          "temperature_c": {
+            "positive_anchors": 0,
+            "consecutive_positive_anchor_runs": 0
+          },
+          "ph": {
+            "positive_anchors": 29,
+            "consecutive_positive_anchor_runs": 5
+          },
+          "do_mg_l": {
+            "positive_anchors": 2821,
+            "consecutive_positive_anchor_runs": 408
+          }
+        },
+        "joint_positive_anchors": 2825,
+        "joint_positive_anchor_runs": 406
+      },
+      "adjacent_change_audit": {
+        "temperature_c": {
+          "threshold": 0.5,
+          "adjacent_exceedances": 0,
+          "consecutive_exceedance_runs": 0,
+          "fraction_eligible_transitions": 0.0,
+          "range": [
+            23.018,
+            29.476
+          ]
+        },
+        "ph": {
+          "threshold": 0.2,
+          "adjacent_exceedances": 0,
+          "consecutive_exceedance_runs": 0,
+          "fraction_eligible_transitions": 0.0,
+          "range": [
+            7.181,
+            9.015
+          ]
+        },
+        "do_mg_l": {
+          "threshold": 0.75,
+          "adjacent_exceedances": 1040,
+          "consecutive_exceedance_runs": 661,
+          "fraction_eligible_transitions": 0.27814923776410805,
+          "range": [
+            4.257,
+            11.588
+          ]
+        }
+      },
+      "joint_adjacent_exceedances": 1040,
+      "joint_exceedance_runs": 661
+    }
+  },
+  "input_oman": {
+    "archive_sha256": "c0ad30ba0a24be570f8cdb80810de5024bbed003a2bba56a64e2598e52e8b68f",
+    "member": "unified_3sensor_all_cadences.csv",
+    "member_sha256": "3ac4ba314a77980ef12ce0ebe5be585e312b4268c844b25b87c70cac825a02e7",
+    "rows": 15141
+  },
+  "input_gain": {
+    "archive_sha256": "6caebec50dc05806ce534e50b36f2b35acc061836dc21a64a34a469f0b433e3f",
+    "files": {
+      "inflow_PH_sensor.csv": {
+        "sha256": "8fbb8a29c700ed5398c5f58c242cb2053665fc2dc3d75d52543731e3662f1550",
+        "raw_rows": 125578,
+        "median_elapsed_s": 124.0
+      },
+      "inflow_o2_sensor.csv": {
+        "sha256": "75e8460b788854a59dafcd9cc0e50316a897c3685a19f9c9830e29602da961e6",
+        "raw_rows": 129676,
+        "median_elapsed_s": 124.0
+      },
+      "inflow_temperature_sensor.csv": {
+        "sha256": "3d59a9f9880c8146d0eaed31734007fe8bf5f0ddaef013f07f90d16b8eae13e8",
+        "raw_rows": 129676,
+        "median_elapsed_s": 124.0
+      }
+    },
+    "exact_common_triplets": 81234,
+    "outflow_ph_rows": 0,
+    "join_retention_by_sensor": {
+      "inflow_PH_sensor.csv": 0.6468808230741053,
+      "inflow_o2_sensor.csv": 0.6264381998210926,
+      "inflow_temperature_sensor.csv": 0.6264381998210926
+    }
+  },
+  "gap_rules_s": {
+    "oman": 60,
+    "gain_poland": 186
+  },
+  "gain_gap_sensitivity_diagnostic_only": {
+    "150": {
+      "segments": 3593,
+      "bracketed_past_and_future_300s_anchors": 62082,
+      "both_exact_300s_endpoints_anchors": 0
+    },
+    "186": {
+      "segments": 3566,
+      "bracketed_past_and_future_300s_anchors": 62207,
+      "both_exact_300s_endpoints_anchors": 0
+    },
+    "250": {
+      "segments": 2447,
+      "bracketed_past_and_future_300s_anchors": 67816,
+      "both_exact_300s_endpoints_anchors": 0
+    }
+  },
+  "application_error_budgets": {
+    "temperature_c": 0.5,
+    "ph": 0.2,
+    "do_mg_l": 0.75
+  },
+  "horizon_diagnostic_s": 300,
+  "comparison_tolerance": 1e-09,
+  "output_sha256": {
+    "oman_gain_measurements.csv": "94aa6e936ef5263a217a5b48bae5308afc5e94640df96ffd9a5d2b9b5a1464b4"
+  }
+}

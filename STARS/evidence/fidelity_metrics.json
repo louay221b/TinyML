@@ -1,0 +1,1073 @@
+{
+  "definition": {
+    "errors": "At non-reset observations, absolute errors between current measurement and last refreshed twin state before the current decision. MAE/RMSE use equal observation weights. Post-decision metrics (audit only) use the same observations after applying the current action.",
+    "time_average_aoi_s": "Within each segment, instantaneous successful full-vector refreshes set age to zero and age increases linearly between observations. Integral over consecutive observations only; divide by total covered elapsed seconds. No intervals crossing segment resets, no extrapolation beyond last observation, no network delay.",
+    "pre_decision_sample_age_s": "Arithmetic mean of age at non-reset observations before current action (audit only).",
+    "verification": "All native replay counters and pre-update sensor errors checked against archived V8 metrics. Primary actions, pre-update errors and ages checked against archived primary traces. AoI integral independently recomputed from durations of consecutive refresh blocks, including terminal hold."
+  },
+  "source_hashes": {
+    "report": "0fd01990d19fe98b626ff584d9b5fdc9c806720a8672593de44bade4d26c4607",
+    "model": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+    "frozen_selection": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+    "protocol": "b1652cb270964d869fb624bc967da2713c6a4af69a1c2922c54690d8bb0a879e",
+    "measurements": "94aa6e936ef5263a217a5b48bae5308afc5e94640df96ffd9a5d2b9b5a1464b4",
+    "baseline_comparison": "d3d2b554aa1d147cb7ed248596f2a97020de09169d9127571535498d73a071b6",
+    "v8_code": "371b703355c5f5934e178db602ce334e39c6f8e29d2620f2e0a0e1237c54d593",
+    "native_code": "94cfe9816624c23a7bc5150ef93e594ba0568c0c7786ed255cc85b60fb592606"
+  },
+  "splits": {
+    "validation": {
+      "rows": 3719,
+      "non_reset_observations": 3715,
+      "segments": 4,
+      "covered_seconds": 222900,
+      "policies": {
+        "reactive": {
+          "spec": {
+            "mode": 0,
+            "gate": 0,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "updates": 1165,
+          "pre_exceedances": 1146,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.017862987886944823,
+              "pre_rmse": 0.06926073583883402,
+              "post_mae": 0.01082611036339166,
+              "post_rmse": 0.02842537395097959
+            },
+            "ph": {
+              "pre_mae": 0.011951413189771201,
+              "pre_rmse": 0.021528217109127064,
+              "post_mae": 0.008091386271870796,
+              "post_rmse": 0.01714440096714395
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5912627187079408,
+              "pre_rmse": 0.7521185631993254,
+              "post_mae": 0.23260672947510094,
+              "post_rmse": 0.3299182267459098
+            }
+          },
+          "aoi_integral_s2": 37200600.0,
+          "time_average_aoi_s": 166.89367429340513,
+          "pre_decision_sample_age_s": 196.89367429340513,
+          "verification": "PASS"
+        },
+        "guarded_periodic": {
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "updates": 1174,
+          "pre_exceedances": 1144,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.017899596231493953,
+              "pre_rmse": 0.06928319592962945,
+              "post_mae": 0.010862718707940786,
+              "post_rmse": 0.028469128045698375
+            },
+            "ph": {
+              "pre_mae": 0.011952489905787348,
+              "pre_rmse": 0.021527016735463738,
+              "post_mae": 0.008072005383580078,
+              "post_rmse": 0.01713317914823272
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5915772543741589,
+              "pre_rmse": 0.753244933300182,
+              "post_mae": 0.23129703903095558,
+              "post_rmse": 0.32903945680100083
+            }
+          },
+          "aoi_integral_s2": 37020600.0,
+          "time_average_aoi_s": 166.08613728129205,
+          "pre_decision_sample_age_s": 196.08613728129205,
+          "verification": "PASS"
+        },
+        "proximity_only": {
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "updates": 1165,
+          "pre_exceedances": 1146,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.017862987886944823,
+              "pre_rmse": 0.06926073583883402,
+              "post_mae": 0.01082611036339166,
+              "post_rmse": 0.02842537395097959
+            },
+            "ph": {
+              "pre_mae": 0.011951413189771201,
+              "pre_rmse": 0.021528217109127064,
+              "post_mae": 0.008091386271870796,
+              "post_rmse": 0.01714440096714395
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5912627187079408,
+              "pre_rmse": 0.7521185631993254,
+              "post_mae": 0.23260672947510094,
+              "post_rmse": 0.3299182267459098
+            }
+          },
+          "aoi_integral_s2": 37200600.0,
+          "time_average_aoi_s": 166.89367429340513,
+          "pre_decision_sample_age_s": 196.89367429340513,
+          "verification": "PASS"
+        },
+        "linear_do": {
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "updates": 1169,
+          "pre_exceedances": 1138,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01789044414535667,
+              "pre_rmse": 0.06928544153826321,
+              "post_mae": 0.010816958277254377,
+              "post_rmse": 0.028419899952750738
+            },
+            "ph": {
+              "pre_mae": 0.011921668909825038,
+              "pre_rmse": 0.02149174933241658,
+              "post_mae": 0.008069179004037688,
+              "post_rmse": 0.017117168071835383
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5887094212651413,
+              "pre_rmse": 0.7479360013484143,
+              "post_mae": 0.23150242261103635,
+              "post_rmse": 0.3284232321992204
+            }
+          },
+          "aoi_integral_s2": 37279800.0,
+          "time_average_aoi_s": 167.24899057873486,
+          "pre_decision_sample_age_s": 197.24899057873486,
+          "verification": "PASS"
+        },
+        "always_do": {
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "updates": 1176,
+          "pre_exceedances": 1141,
+          "nn_calls": 2514,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01777146702557201,
+              "pre_rmse": 0.06922028931043796,
+              "post_mae": 0.010716285329744283,
+              "post_rmse": 0.028304701443794503
+            },
+            "ph": {
+              "pre_mae": 0.011892732166890983,
+              "pre_rmse": 0.021489718659753767,
+              "post_mae": 0.00802893674293405,
+              "post_rmse": 0.01710395537200177
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5899103633916554,
+              "pre_rmse": 0.7495344707751708,
+              "post_mae": 0.2308201884253028,
+              "post_rmse": 0.3279634692259224
+            }
+          },
+          "aoi_integral_s2": 37117800.0,
+          "time_average_aoi_s": 166.5222072678331,
+          "pre_decision_sample_age_s": 196.5222072678331,
+          "verification": "PASS"
+        },
+        "risk_only": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 1175,
+          "pre_exceedances": 1133,
+          "nn_calls": 31,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01753351278600271,
+              "pre_rmse": 0.0691033108029566,
+              "post_mae": 0.01056985195154779,
+              "post_rmse": 0.028117188910836137
+            },
+            "ph": {
+              "pre_mae": 0.011948586810228801,
+              "pre_rmse": 0.02155776302640319,
+              "post_mae": 0.008073755047106324,
+              "post_rmse": 0.017161802243890672
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5899037685060566,
+              "pre_rmse": 0.7508240741857246,
+              "post_mae": 0.23156325706594888,
+              "post_rmse": 0.32911143994973396
+            }
+          },
+          "aoi_integral_s2": 37099800.0,
+          "time_average_aoi_s": 166.44145356662182,
+          "pre_decision_sample_age_s": 196.44145356662182,
+          "verification": "PASS"
+        },
+        "selective_25": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 1173,
+          "pre_exceedances": 1131,
+          "nn_calls": 32,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.017570121130551827,
+              "pre_rmse": 0.06912132038205983,
+              "post_mae": 0.010606460296096909,
+              "post_rmse": 0.028161421833369605
+            },
+            "ph": {
+              "pre_mae": 0.011965679676985195,
+              "pre_rmse": 0.021570284816835567,
+              "post_mae": 0.00808842530282638,
+              "post_rmse": 0.01716778298277738
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5908701211305517,
+              "pre_rmse": 0.7510721308190951,
+              "post_mae": 0.2327543741588156,
+              "post_rmse": 0.3303173105353398
+            }
+          },
+          "aoi_integral_s2": 37089000.0,
+          "time_average_aoi_s": 166.39300134589502,
+          "pre_decision_sample_age_s": 196.39300134589502,
+          "verification": "PASS"
+        },
+        "no_nn_same_parameters": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 0,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 1181,
+          "pre_exceedances": 1139,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.017204037685060573,
+              "pre_rmse": 0.06887327587102218,
+              "post_mae": 0.010203768506056528,
+              "post_rmse": 0.027546993983437705
+            },
+            "ph": {
+              "pre_mae": 0.011894212651413195,
+              "pre_rmse": 0.02151194854060083,
+              "post_mae": 0.008033109017496638,
+              "post_rmse": 0.01712656158454714
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5907745625841184,
+              "pre_rmse": 0.7505594853057973,
+              "post_mae": 0.23007173620457605,
+              "post_rmse": 0.32687946224845404
+            }
+          },
+          "aoi_integral_s2": 36678600.0,
+          "time_average_aoi_s": 164.55181695827724,
+          "pre_decision_sample_age_s": 194.55181695827724,
+          "verification": "PASS"
+        },
+        "always_same_parameters": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 0.0,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 1186,
+          "pre_exceedances": 1144,
+          "nn_calls": 32,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.017862987886944827,
+              "pre_rmse": 0.06926522843962968,
+              "post_mae": 0.010826110363391662,
+              "post_rmse": 0.028425373950979597
+            },
+            "ph": {
+              "pre_mae": 0.011925437415881564,
+              "pre_rmse": 0.02151852937181595,
+              "post_mae": 0.008029609690444146,
+              "post_rmse": 0.017113649090569606
+            },
+            "do_mg_l": {
+              "pre_mae": 0.5909689098250337,
+              "pre_rmse": 0.7521089962191709,
+              "post_mae": 0.22960820995962317,
+              "post_rmse": 0.3274426795820054
+            }
+          },
+          "aoi_integral_s2": 36941400.0,
+          "time_average_aoi_s": 165.73082099596232,
+          "pre_decision_sample_age_s": 195.73082099596232,
+          "verification": "PASS"
+        }
+      },
+      "primary_trace_sha256": "30cf2625b2238b8af553fc20b7d2751b0125fc2021a27fbda8b4cdd3bde3863d"
+    },
+    "test": {
+      "rows": 7666,
+      "non_reset_observations": 7663,
+      "segments": 3,
+      "covered_seconds": 459780,
+      "policies": {
+        "reactive": {
+          "spec": {
+            "mode": 0,
+            "gate": 0,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "updates": 2681,
+          "pre_exceedances": 2655,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01665535690982647,
+              "pre_rmse": 0.04602492955644774,
+              "post_mae": 0.010624168080386291,
+              "post_rmse": 0.028563186181770717
+            },
+            "ph": {
+              "pre_mae": 0.010753360302753494,
+              "pre_rmse": 0.017501190280357605,
+              "post_mae": 0.006954586976380013,
+              "post_rmse": 0.013769290858374993
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6486447213884902,
+              "pre_rmse": 0.828832229332807,
+              "post_mae": 0.22412860498499285,
+              "post_rmse": 0.3266859872646638
+            }
+          },
+          "aoi_integral_s2": 71904600.0,
+          "time_average_aoi_s": 156.38914263343338,
+          "pre_decision_sample_age_s": 186.38914263343338,
+          "verification": "PASS"
+        },
+        "guarded_periodic": {
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "updates": 2701,
+          "pre_exceedances": 2648,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01673535168993869,
+              "pre_rmse": 0.04607734251112909,
+              "post_mae": 0.010659924311627314,
+              "post_rmse": 0.028611141468937482
+            },
+            "ph": {
+              "pre_mae": 0.010769150463265044,
+              "pre_rmse": 0.017513653069735544,
+              "post_mae": 0.006949367088607599,
+              "post_rmse": 0.013779880159871126
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6481924833616077,
+              "pre_rmse": 0.8287770731050701,
+              "post_mae": 0.22328226543129326,
+              "post_rmse": 0.32606835885193636
+            }
+          },
+          "aoi_integral_s2": 71818200.0,
+          "time_average_aoi_s": 156.2012266736265,
+          "pre_decision_sample_age_s": 186.2012266736265,
+          "verification": "PASS"
+        },
+        "proximity_only": {
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "updates": 2681,
+          "pre_exceedances": 2655,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01665535690982647,
+              "pre_rmse": 0.04602492955644774,
+              "post_mae": 0.010624168080386291,
+              "post_rmse": 0.028563186181770717
+            },
+            "ph": {
+              "pre_mae": 0.010753360302753494,
+              "pre_rmse": 0.017501190280357605,
+              "post_mae": 0.006954586976380013,
+              "post_rmse": 0.013769290858374993
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6486447213884902,
+              "pre_rmse": 0.828832229332807,
+              "post_mae": 0.22412860498499285,
+              "post_rmse": 0.3266859872646638
+            }
+          },
+          "aoi_integral_s2": 71904600.0,
+          "time_average_aoi_s": 156.38914263343338,
+          "pre_decision_sample_age_s": 186.38914263343338,
+          "verification": "PASS"
+        },
+        "linear_do": {
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "updates": 2702,
+          "pre_exceedances": 2651,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.016522119274435625,
+              "pre_rmse": 0.04592949095200174,
+              "post_mae": 0.010517682369829067,
+              "post_rmse": 0.02844129880102587
+            },
+            "ph": {
+              "pre_mae": 0.010722758710687725,
+              "pre_rmse": 0.017372319965356642,
+              "post_mae": 0.006900495889338385,
+              "post_rmse": 0.013624895317502196
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6481654704423855,
+              "pre_rmse": 0.8282641942202852,
+              "post_mae": 0.22213989299230066,
+              "post_rmse": 0.3245272470824551
+            }
+          },
+          "aoi_integral_s2": 71253000.0,
+          "time_average_aoi_s": 154.97194310322328,
+          "pre_decision_sample_age_s": 184.97194310322328,
+          "verification": "PASS"
+        },
+        "always_do": {
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "updates": 2701,
+          "pre_exceedances": 2644,
+          "nn_calls": 4926,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01669541954847974,
+              "pre_rmse": 0.046088991020692735,
+              "post_mae": 0.010655356909826458,
+              "post_rmse": 0.028639972240171407
+            },
+            "ph": {
+              "pre_mae": 0.010773326373482975,
+              "pre_rmse": 0.017734686854832444,
+              "post_mae": 0.006969724650920013,
+              "post_rmse": 0.01397584650487624
+            },
+            "do_mg_l": {
+              "pre_mae": 0.646241354560877,
+              "pre_rmse": 0.8261592097770969,
+              "post_mae": 0.22132422027926402,
+              "post_rmse": 0.323607755289595
+            }
+          },
+          "aoi_integral_s2": 71587800.0,
+          "time_average_aoi_s": 155.70011744747487,
+          "pre_decision_sample_age_s": 185.70011744747487,
+          "verification": "PASS"
+        },
+        "risk_only": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 2732,
+          "pre_exceedances": 2655,
+          "nn_calls": 68,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.016668537126451815,
+              "pre_rmse": 0.04591799381303207,
+              "post_mae": 0.01061085736656664,
+              "post_rmse": 0.028465157127597958
+            },
+            "ph": {
+              "pre_mae": 0.010746378702857896,
+              "pre_rmse": 0.017457353752851516,
+              "post_mae": 0.006912240636826314,
+              "post_rmse": 0.013734734327684265
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6493343990604202,
+              "pre_rmse": 0.8291754367443416,
+              "post_mae": 0.2215341902649093,
+              "post_rmse": 0.32458859117877853
+            }
+          },
+          "aoi_integral_s2": 70943400.0,
+          "time_average_aoi_s": 154.29857758058202,
+          "pre_decision_sample_age_s": 184.29857758058202,
+          "verification": "PASS"
+        },
+        "selective_25": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 2723,
+          "pre_exceedances": 2645,
+          "nn_calls": 57,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.01677058593240248,
+              "pre_rmse": 0.045965606095815924,
+              "post_mae": 0.010659663317238697,
+              "post_rmse": 0.028504876629239794
+            },
+            "ph": {
+              "pre_mae": 0.010717343077123848,
+              "pre_rmse": 0.017419741950749242,
+              "post_mae": 0.006894427769802955,
+              "post_rmse": 0.013714730310243414
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6474583061464179,
+              "pre_rmse": 0.8281576596434713,
+              "post_mae": 0.22037700639436253,
+              "post_rmse": 0.3227606308607295
+            }
+          },
+          "aoi_integral_s2": 71627400.0,
+          "time_average_aoi_s": 155.7862455957197,
+          "pre_decision_sample_age_s": 185.7862455957197,
+          "verification": "PASS"
+        },
+        "no_nn_same_parameters": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 0,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 2727,
+          "pre_exceedances": 2651,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.016650789508025603,
+              "pre_rmse": 0.04588512897095524,
+              "post_mae": 0.010539866892861818,
+              "post_rmse": 0.028390865381551923
+            },
+            "ph": {
+              "pre_mae": 0.010712906172517293,
+              "pre_rmse": 0.017443695893522154,
+              "post_mae": 0.006892861803471227,
+              "post_rmse": 0.013715648487811689
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6488148897298709,
+              "pre_rmse": 0.8287678804273746,
+              "post_mae": 0.2203608899908652,
+              "post_rmse": 0.3225239966308156
+            }
+          },
+          "aoi_integral_s2": 71137800.0,
+          "time_average_aoi_s": 154.72138849014746,
+          "pre_decision_sample_age_s": 184.72138849014746,
+          "verification": "PASS"
+        },
+        "always_same_parameters": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 0.0,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 2734,
+          "pre_exceedances": 2658,
+          "nn_calls": 73,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.016588803340728205,
+              "pre_rmse": 0.045849238616550055,
+              "post_mae": 0.010530993083648722,
+              "post_rmse": 0.028380391587283095
+            },
+            "ph": {
+              "pre_mae": 0.01076810648571056,
+              "pre_rmse": 0.017513932486355844,
+              "post_mae": 0.006905911522902261,
+              "post_rmse": 0.013750396527802378
+            },
+            "do_mg_l": {
+              "pre_mae": 0.6490481534647006,
+              "pre_rmse": 0.8297203950932315,
+              "post_mae": 0.22080425420853453,
+              "post_rmse": 0.32412510251866516
+            }
+          },
+          "aoi_integral_s2": 71087400.0,
+          "time_average_aoi_s": 154.6117708469268,
+          "pre_decision_sample_age_s": 184.6117708469268,
+          "verification": "PASS"
+        }
+      },
+      "primary_trace_sha256": "6857615e3721927d849082a3b8fb969ea30fef2af3839d0d5487ebb7fde9732d"
+    },
+    "external": {
+      "rows": 81234,
+      "non_reset_observations": 77668,
+      "segments": 3566,
+      "covered_seconds": 9630073,
+      "policies": {
+        "reactive": {
+          "spec": {
+            "mode": 0,
+            "gate": 0,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "updates": 11848,
+          "pre_exceedances": 107,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.02427045542565793,
+              "pre_rmse": 0.04167109157645966,
+              "post_mae": 0.01931360351753618,
+              "post_rmse": 0.03340947881537654
+            },
+            "ph": {
+              "pre_mae": 0.004691425516300151,
+              "pre_rmse": 0.012641131075327544,
+              "post_mae": 0.003981989236236289,
+              "post_rmse": 0.007843001665799368
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058199923791007885,
+              "pre_rmse": 0.10143482391447148,
+              "post_mae": 0.04954082230777154,
+              "post_rmse": 0.0843491483263252
+            }
+          },
+          "aoi_integral_s2": 4513708208.5,
+          "time_average_aoi_s": 468.70965656231266,
+          "pre_decision_sample_age_s": 530.5865736210537,
+          "verification": "PASS"
+        },
+        "guarded_periodic": {
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "updates": 11951,
+          "pre_exceedances": 106,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.024230432288716075,
+              "pre_rmse": 0.04157424392938811,
+              "post_mae": 0.019270175992686822,
+              "post_rmse": 0.03331065974823655
+            },
+            "ph": {
+              "pre_mae": 0.004686586779626102,
+              "pre_rmse": 0.012639662548171227,
+              "post_mae": 0.0039743994309110586,
+              "post_rmse": 0.00783601127867209
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058005037402791386,
+              "pre_rmse": 0.10112314877429493,
+              "post_mae": 0.04932800494412113,
+              "post_rmse": 0.08400880433722474
+            }
+          },
+          "aoi_integral_s2": 4507260509.5,
+          "time_average_aoi_s": 468.0401186470757,
+          "pre_decision_sample_age_s": 529.9285291239636,
+          "verification": "PASS"
+        },
+        "proximity_only": {
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "updates": 11848,
+          "pre_exceedances": 107,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.02427045542565793,
+              "pre_rmse": 0.04167109157645966,
+              "post_mae": 0.01931360351753618,
+              "post_rmse": 0.03340947881537654
+            },
+            "ph": {
+              "pre_mae": 0.004691425516300151,
+              "pre_rmse": 0.012641131075327544,
+              "post_mae": 0.003981989236236289,
+              "post_rmse": 0.007843001665799368
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058199923791007885,
+              "pre_rmse": 0.10143482391447148,
+              "post_mae": 0.04954082230777154,
+              "post_rmse": 0.0843491483263252
+            }
+          },
+          "aoi_integral_s2": 4513708208.5,
+          "time_average_aoi_s": 468.70965656231266,
+          "pre_decision_sample_age_s": 530.5865736210537,
+          "verification": "PASS"
+        },
+        "linear_do": {
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "updates": 11857,
+          "pre_exceedances": 96,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.024261587809651337,
+              "pre_rmse": 0.041657589456409266,
+              "post_mae": 0.019304499381984856,
+              "post_rmse": 0.03339569663716874
+            },
+            "ph": {
+              "pre_mae": 0.004692352989648247,
+              "pre_rmse": 0.012651668957993054,
+              "post_mae": 0.003981228639851678,
+              "post_rmse": 0.007844589458319876
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058184422155842824,
+              "pre_rmse": 0.10130580004696352,
+              "post_mae": 0.04942850145491065,
+              "post_rmse": 0.08376148606208156
+            }
+          },
+          "aoi_integral_s2": 4512054670.5,
+          "time_average_aoi_s": 468.53795090649885,
+          "pre_decision_sample_age_s": 530.4147525364372,
+          "verification": "PASS"
+        },
+        "always_do": {
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "updates": 11848,
+          "pre_exceedances": 107,
+          "nn_calls": 62499,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.02427045542565793,
+              "pre_rmse": 0.04167109157645966,
+              "post_mae": 0.01931360351753618,
+              "post_rmse": 0.03340947881537654
+            },
+            "ph": {
+              "pre_mae": 0.004691425516300151,
+              "pre_rmse": 0.012641131075327544,
+              "post_mae": 0.003981989236236289,
+              "post_rmse": 0.007843001665799368
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058199923791007885,
+              "pre_rmse": 0.10143482391447148,
+              "post_mae": 0.04954082230777154,
+              "post_rmse": 0.0843491483263252
+            }
+          },
+          "aoi_integral_s2": 4513708208.5,
+          "time_average_aoi_s": 468.70965656231266,
+          "pre_decision_sample_age_s": 530.5865736210537,
+          "verification": "PASS"
+        },
+        "risk_only": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 11866,
+          "pre_exceedances": 92,
+          "nn_calls": 28,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.024203111178348866,
+              "pre_rmse": 0.04124002768764894,
+              "post_mae": 0.019234364912190344,
+              "post_rmse": 0.032940620355038454
+            },
+            "ph": {
+              "pre_mae": 0.00468928957871968,
+              "pre_rmse": 0.01257585870524117,
+              "post_mae": 0.003978693052479787,
+              "post_rmse": 0.007825568751110958
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058114219524128354,
+              "pre_rmse": 0.10101841213432718,
+              "post_mae": 0.04928005636813103,
+              "post_rmse": 0.08324972311755911
+            }
+          },
+          "aoi_integral_s2": 4510064120.5,
+          "time_average_aoi_s": 468.3312494619719,
+          "pre_decision_sample_age_s": 530.2095071329247,
+          "verification": "PASS"
+        },
+        "selective_25": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 11866,
+          "pre_exceedances": 92,
+          "nn_calls": 28,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.024203111178348866,
+              "pre_rmse": 0.04124002768764894,
+              "post_mae": 0.019234364912190344,
+              "post_rmse": 0.032940620355038454
+            },
+            "ph": {
+              "pre_mae": 0.00468928957871968,
+              "pre_rmse": 0.01257585870524117,
+              "post_mae": 0.003978693052479787,
+              "post_rmse": 0.007825568751110958
+            },
+            "do_mg_l": {
+              "pre_mae": 0.058114219524128354,
+              "pre_rmse": 0.10101841213432718,
+              "post_mae": 0.04928005636813103,
+              "post_rmse": 0.08324972311755911
+            }
+          },
+          "aoi_integral_s2": 4510064120.5,
+          "time_average_aoi_s": 468.3312494619719,
+          "pre_decision_sample_age_s": 530.2095071329247,
+          "verification": "PASS"
+        },
+        "no_nn_same_parameters": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 0,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 11864,
+          "pre_exceedances": 91,
+          "nn_calls": 0,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.024204738643971775,
+              "pre_rmse": 0.04124615295278804,
+              "post_mae": 0.01923605783591698,
+              "post_rmse": 0.03293572539774773
+            },
+            "ph": {
+              "pre_mae": 0.004690217914713912,
+              "pre_rmse": 0.012589095647367148,
+              "post_mae": 0.003979127954884896,
+              "post_rmse": 0.007829908733751584
+            },
+            "do_mg_l": {
+              "pre_mae": 0.0581048072565278,
+              "pre_rmse": 0.10106438181208639,
+              "post_mae": 0.04929170064891591,
+              "post_rmse": 0.08328457524382729
+            }
+          },
+          "aoi_integral_s2": 4510423914.5,
+          "time_average_aoi_s": 468.368610964839,
+          "pre_decision_sample_age_s": 530.2461889066282,
+          "verification": "PASS"
+        },
+        "always_same_parameters": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 0.0,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "updates": 11963,
+          "pre_exceedances": 98,
+          "nn_calls": 47940,
+          "sensors": {
+            "temperature_c": {
+              "pre_mae": 0.024103391628469892,
+              "pre_rmse": 0.04137604666377148,
+              "post_mae": 0.019145916555080602,
+              "post_rmse": 0.03312804587585727
+            },
+            "ph": {
+              "pre_mae": 0.004685586058608437,
+              "pre_rmse": 0.012595470720855161,
+              "post_mae": 0.003967429340268838,
+              "post_rmse": 0.007806019550511944
+            },
+            "do_mg_l": {
+              "pre_mae": 0.057766859530308495,
+              "pre_rmse": 0.10011329088948205,
+              "post_mae": 0.04860933156512335,
+              "post_rmse": 0.08196879564503669
+            }
+          },
+          "aoi_integral_s2": 4490957687.5,
+          "time_average_aoi_s": 466.34721123090134,
+          "pre_decision_sample_age_s": 528.2159319153319,
+          "verification": "PASS"
+        }
+      },
+      "primary_trace_sha256": "05a72064ca85a91403af81c5535fe038e9c77f29aa31b8f5354bc91e86a85486"
+    }
+  }
+}

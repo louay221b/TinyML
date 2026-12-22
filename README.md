@@ -1,32 +1,30 @@
-# P-UrgSync — Predictive, budget-aware TinyML synchronization for aquaculture digital twins
+# STARS — Resource-aware TinyML synchronization for aquaculture digital twins
 
-Research in progress, targeting AINA 2027.
+Research project targeting AINA 2027.
 
-P-UrgSync studies how resource-constrained IoT nodes can selectively synchronize a digital twin with a predictive, budget-aware policy. The approach combines reactive guards, adaptive communication and selective TinyML inference.
+STARS combines deterministic synchronization guards, counterfactual refresh-benefit prediction, and resource-aware admission to selectively execute a compact INT8 neural network on an ESP32. The final frozen evaluation uses temperature, pH and dissolved oxygen measurements from Oman for training, calibration and historical testing, and GAIN (Poland) for external evaluation without recalibration.
 
-## Repository guide
+## Final implementation and reproducibility
 
-| Directory | Contents |
+| Component | Location |
 | --- | --- |
-| [Data pipeline](P-UrgSync/data/README.md) | Audit, real-data unification, provenance, chronological splits and sensor-specific label preparation. |
-| [Models](P-UrgSync/models/README.md) | Predictor comparison, training and software quantization. |
-| [V3](P-UrgSync/sync_v3/README.md) | Predictive synchronization replay and exploratory stress/quality studies. |
-| [V4](P-UrgSync/sync_v4/README.md) | Per-sensor predictors and joint sequential replay. |
-| [V5](P-UrgSync/sync_v5/README.md) | Budget-aware policies and mixed experts. |
-| [V6](P-UrgSync/sync_v6/README.md) | Validation-calibrated, matched-traffic comparison. |
-| [V7](P-UrgSync/sync_v7/README.md) | Selective TinyML inference, budget and ablation studies. |
-| [ESP32 benchmark](P-UrgSync/esp32_v7/README.md) | Portable C++ policy core, frozen INT8 model and Arduino serial benchmark. |
+| Reproduction guide | [STARS](STARS/README.md) |
+| Oman–GAIN corpus preparation | [Data preparation](P-UrgSync/data/oman_gain_v3/README.md) |
+| Causal labels and features | [V8 labels](P-UrgSync/data/labels_multirate_v8/README.md) |
+| Model training and policy calibration | [V8 software replay](P-UrgSync/sync_v8/README.md) |
+| Original physical 240 MHz six-policy campaign | [ESP32 V8 benchmark](P-UrgSync/esp32_v8/README.md) |
+| Fixed-frequency validation (80, 160 and 240 MHz) | [Multifrequency benchmark](STARS/esp32_multifrequency/README.md) |
+| Aggregate experimental evidence | [Evidence](STARS/evidence/README.md) |
+| Experimental figure generation | [Figures](STARS/figures/README.md) |
 
-Each stage has its own protocol, reproduction instructions, tests and/or summary results. The original `P-UrgSync/` directory layout is retained so existing relative paths still work. In stage-level instructions referring to the former `smart-aquaculture` working directory, use the root of this repository instead.
+The physical campaigns comprised 72 technical replays, totaling 3,200,400 decisions across 88,900 distinct observations. Relative to independently calibrated Always NN, STARS reduced neural invocations by 98.84% on Oman and 99.96% on GAIN. Across the separate fixed-frequency campaign, median local decision latency was reduced by 62.72–80.60%, and cumulative decision time by 58.61–72.04%. See the evidence for per-site comparisons and reconstruction quality.
 
-## Current status
+These are local decision measurements and logical refresh counts, not measured radio traffic or electrical energy. The replay assumes immediate successful delivery.
 
-- Data preparation and software evaluation have been performed on real aquaculture measurements; raw datasets and derived observation-level tables are not distributed here. Source attribution, availability and preparation instructions are documented in the data READMEs. Obtain original data under their respective access and licensing terms.
-- V4–V7 are exploratory experiments on previously examined traces; independent confirmation, particularly for dissolved oxygen, is still pending. The labels describe synchronization error, not validated biological hazard ground truth.
-- The V7 C++ implementation was verified on a desktop. Physical ESP32 measurements (latency, RAM, flash and energy), live communication and security integration are future work, not measured results.
+## Data access
 
-## Reproduction
+Raw source datasets, derived observation-level inputs and outputs, and raw timing logs are not distributed here. Obtain authorized source inputs and follow the preparation guides. Aggregate reports, source code and checksums are provided; reproducing the full replay requires the exact authorized input archives.
 
-Clone the repository, consult the stage-specific READMEs, obtain the authorized external datasets and install dependencies indicated in the relevant instructions. The committed ESP32 sketch can be opened in Arduino IDE; the full replay and serial runner require the separately prepared benchmark package, as documented in its README.
+## Development history
 
-This independent repository contains only the P-UrgSync research subtree; it does not reproduce the original smart-aquaculture project or its history.
+The original directory name `P-UrgSync/` is retained for compatibility. Earlier exploratory stages remain available: [data audit](P-UrgSync/data/README.md), [model comparison](P-UrgSync/models/README.md), [V3](P-UrgSync/sync_v3/README.md), [V4](P-UrgSync/sync_v4/README.md), [V5](P-UrgSync/sync_v5/README.md), [V6](P-UrgSync/sync_v6/README.md), [V7](P-UrgSync/sync_v7/README.md), [ESP32 V7](P-UrgSync/esp32_v7/README.md). They are not the final STARS measurements.

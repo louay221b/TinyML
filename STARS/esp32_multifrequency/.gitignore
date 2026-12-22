@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.exe
+*.so
+frequency_builds/
+idf/build/
+idf/sdkconfig
+idf/sdkconfig.old
+results*/
+summary*/
+evidence/*.csv

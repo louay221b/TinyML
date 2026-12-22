@@ -1,0 +1,405 @@
+{
+  "verification": "Frozen validation candidate selection and native replay counters reproduced without retraining or retuning; checked against the archived V8 report. No new ESP32 timings.",
+  "source_report_sha256": "0fd01990d19fe98b626ff584d9b5fdc9c806720a8672593de44bade4d26c4607",
+  "model_sha256": "aff1fbba3ef31193a8f9d9c71a099bdfd51e26d443d366d07c7186dfe7db7311",
+  "selection_sha256": "eeb2890825f2af67a17e922f3f98d69edfab9e26aede3b76825b7bd118aa3476",
+  "protocol_sha256": "b1652cb270964d869fb624bc967da2713c6a4af69a1c2922c54690d8bb0a879e",
+  "measurement_sha256": "94aa6e936ef5263a217a5b48bae5308afc5e94640df96ffd9a5d2b9b5a1464b4",
+  "target_overhead_percent": 1,
+  "primary": "selective_25",
+  "splits": {
+    "validation": {
+      "traffic_match_tolerance_packets": 2,
+      "policies": {
+        "reactive": {
+          "spec": {
+            "mode": 0,
+            "gate": 0,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "rows": 3719,
+          "updates": 1165,
+          "pre_exceedances": 1146,
+          "nn_calls": 0,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -8,
+          "matched_to_stars": false
+        },
+        "guarded_periodic": {
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "rows": 3719,
+          "updates": 1174,
+          "pre_exceedances": 1144,
+          "nn_calls": 0,
+          "optional_updates": 11,
+          "delta_updates_vs_stars": 1,
+          "matched_to_stars": true
+        },
+        "proximity_only": {
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "rows": 3719,
+          "updates": 1165,
+          "pre_exceedances": 1146,
+          "nn_calls": 0,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -8,
+          "matched_to_stars": false
+        },
+        "linear_do": {
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "rows": 3719,
+          "updates": 1169,
+          "pre_exceedances": 1138,
+          "nn_calls": 0,
+          "optional_updates": 11,
+          "delta_updates_vs_stars": -4,
+          "matched_to_stars": false
+        },
+        "always_do": {
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "rows": 3719,
+          "updates": 1176,
+          "pre_exceedances": 1141,
+          "nn_calls": 2514,
+          "optional_updates": 16,
+          "delta_updates_vs_stars": 3,
+          "matched_to_stars": false
+        },
+        "risk_only": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "rows": 3719,
+          "updates": 1175,
+          "pre_exceedances": 1133,
+          "nn_calls": 31,
+          "optional_updates": 23,
+          "delta_updates_vs_stars": 2,
+          "matched_to_stars": true
+        },
+        "selective_25": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "rows": 3719,
+          "updates": 1173,
+          "pre_exceedances": 1131,
+          "nn_calls": 32,
+          "optional_updates": 23,
+          "delta_updates_vs_stars": 0,
+          "matched_to_stars": true
+        }
+      }
+    },
+    "test": {
+      "traffic_match_tolerance_packets": 6,
+      "policies": {
+        "reactive": {
+          "spec": {
+            "mode": 0,
+            "gate": 0,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "rows": 7666,
+          "updates": 2681,
+          "pre_exceedances": 2655,
+          "nn_calls": 0,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -42,
+          "matched_to_stars": false
+        },
+        "guarded_periodic": {
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "rows": 7666,
+          "updates": 2701,
+          "pre_exceedances": 2648,
+          "nn_calls": 0,
+          "optional_updates": 26,
+          "delta_updates_vs_stars": -22,
+          "matched_to_stars": false
+        },
+        "proximity_only": {
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "rows": 7666,
+          "updates": 2681,
+          "pre_exceedances": 2655,
+          "nn_calls": 0,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -42,
+          "matched_to_stars": false
+        },
+        "linear_do": {
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "rows": 7666,
+          "updates": 2702,
+          "pre_exceedances": 2651,
+          "nn_calls": 0,
+          "optional_updates": 26,
+          "delta_updates_vs_stars": -21,
+          "matched_to_stars": false
+        },
+        "always_do": {
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "rows": 7666,
+          "updates": 2701,
+          "pre_exceedances": 2644,
+          "nn_calls": 4926,
+          "optional_updates": 31,
+          "delta_updates_vs_stars": -22,
+          "matched_to_stars": false
+        },
+        "risk_only": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "rows": 7666,
+          "updates": 2732,
+          "pre_exceedances": 2655,
+          "nn_calls": 68,
+          "optional_updates": 53,
+          "delta_updates_vs_stars": 9,
+          "matched_to_stars": false
+        },
+        "selective_25": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "rows": 7666,
+          "updates": 2723,
+          "pre_exceedances": 2645,
+          "nn_calls": 57,
+          "optional_updates": 53,
+          "delta_updates_vs_stars": 0,
+          "matched_to_stars": true
+        }
+      }
+    },
+    "external": {
+      "traffic_match_tolerance_packets": 29,
+      "policies": {
+        "reactive": {
+          "spec": {
+            "mode": 0,
+            "gate": 0,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "rows": 81234,
+          "updates": 11848,
+          "pre_exceedances": 107,
+          "nn_calls": 0,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -18,
+          "matched_to_stars": true
+        },
+        "guarded_periodic": {
+          "spec": {
+            "mode": 2,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 120
+          },
+          "rows": 81234,
+          "updates": 11951,
+          "pre_exceedances": 106,
+          "nn_calls": 0,
+          "optional_updates": 118,
+          "delta_updates_vs_stars": 85,
+          "matched_to_stars": false
+        },
+        "proximity_only": {
+          "spec": {
+            "mode": 3,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.01,
+            "period": 0
+          },
+          "rows": 81234,
+          "updates": 11848,
+          "pre_exceedances": 107,
+          "nn_calls": 0,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -18,
+          "matched_to_stars": true
+        },
+        "linear_do": {
+          "spec": {
+            "mode": 4,
+            "gate": 1,
+            "quota": 0,
+            "prox": 1.01,
+            "risk": 0.0,
+            "threshold": 1.0,
+            "period": 0
+          },
+          "rows": 81234,
+          "updates": 11857,
+          "pre_exceedances": 96,
+          "nn_calls": 0,
+          "optional_updates": 24,
+          "delta_updates_vs_stars": -9,
+          "matched_to_stars": true
+        },
+        "always_do": {
+          "spec": {
+            "mode": 5,
+            "gate": 5,
+            "quota": 100,
+            "prox": 1.01,
+            "risk": 0,
+            "threshold": 0.9,
+            "period": 0
+          },
+          "rows": 81234,
+          "updates": 11848,
+          "pre_exceedances": 107,
+          "nn_calls": 62499,
+          "optional_updates": 0,
+          "delta_updates_vs_stars": -18,
+          "matched_to_stars": true
+        },
+        "risk_only": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 100,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "rows": 81234,
+          "updates": 11866,
+          "pre_exceedances": 92,
+          "nn_calls": 28,
+          "optional_updates": 44,
+          "delta_updates_vs_stars": 0,
+          "matched_to_stars": true
+        },
+        "selective_25": {
+          "spec": {
+            "mode": 5,
+            "gate": 2,
+            "quota": 25,
+            "prox": 0.9,
+            "risk": 1,
+            "threshold": 0.4,
+            "period": 0
+          },
+          "rows": 81234,
+          "updates": 11866,
+          "pre_exceedances": 92,
+          "nn_calls": 28,
+          "optional_updates": 44,
+          "delta_updates_vs_stars": 0,
+          "matched_to_stars": true
+        }
+      }
+    }
+  }
+}

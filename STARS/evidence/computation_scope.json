@@ -1,0 +1,61 @@
+{
+  "scope": "Measured elapsed wall-clock time inside the timed decision routine (Engine::step) only; not CPU cycles, serial replay duration, radio transmission time, active/idle power or electrical energy.",
+  "aggregation": "Median of three per-replay sums of elapsed microseconds, each replay covering the same trace. Reductions derived from unrounded medians.",
+  "energy_measurement": "Not performed; no current, voltage, power, joule or battery lifetime estimate.",
+  "source_sha256": {
+    "verified_runs_csv": "3cd931ca4d463dfcf536803ced5bf87a8ecc7b14be896a894e14906f3e6933d5",
+    "esp32_summary_csv": "707a6fe3f063be163ac03cc8bead79a63ebb3bf73f0e1682217a89fdaacc7c09"
+  },
+  "results": {
+    "Oman": {
+      "STARS": {
+        "runs_decision_sum_us": [
+          787960,
+          787888,
+          787862
+        ],
+        "median_decision_sum_us": 787888,
+        "observations": 7666,
+        "inference_calls": 57
+      },
+      "Always NN (calibrated)": {
+        "runs_decision_sum_us": [
+          1946589,
+          1946679,
+          1946287
+        ],
+        "median_decision_sum_us": 1946589,
+        "observations": 7666,
+        "inference_calls": 4926
+      },
+      "reduction_time_percent": 59.52468651574626,
+      "reduction_neural_calls_percent": 98.84287454323996,
+      "saved_decision_time_us": 1158701
+    },
+    "GAIN": {
+      "STARS": {
+        "runs_decision_sum_us": [
+          9898000,
+          9897862,
+          9897578
+        ],
+        "median_decision_sum_us": 9897862,
+        "observations": 81234,
+        "inference_calls": 28
+      },
+      "Always NN (calibrated)": {
+        "runs_decision_sum_us": [
+          23721170,
+          23721861,
+          23720231
+        ],
+        "median_decision_sum_us": 23721170,
+        "observations": 81234,
+        "inference_calls": 62499
+      },
+      "reduction_time_percent": 58.274140778047624,
+      "reduction_neural_calls_percent": 99.95519928318853,
+      "saved_decision_time_us": 13823308
+    }
+  }
+}

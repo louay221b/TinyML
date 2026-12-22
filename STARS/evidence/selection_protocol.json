@@ -1,0 +1,89 @@
+{
+  "version": "P-UrgSync V8.0 native-time selective TinyML",
+  "measurement_sha256": "94aa6e936ef5263a217a5b48bae5308afc5e94640df96ffd9a5d2b9b5a1464b4",
+  "label_protocol_sha256": "94d6567ee572b6b7221885c2b7ec940c07ea92db06443c21c278dc6b0062b5e5",
+  "training": "One DO-only 6-8-1 ReLU MLP using all 10858 frozen Oman training contexts, including 2674 positives, balanced sample weights; seed 42, StandardScaler train only, clip +/-6, Adam max_iter 100, tol 1e-5, n_iter_no_change 12, no architecture search; symmetric int8 weights/activations, int32 biases/accumulation, floating scaling and sigmoid; calibration on train only as V4. No temperature or pH NN.",
+  "budgets": [
+    0.5,
+    0.2,
+    0.75
+  ],
+  "epsilon": 1e-10,
+  "lookback_s": 300,
+  "heartbeat_s": 900,
+  "segmentation": "Frozen corpus reset on source/series/partition and gaps. Oman exactly 60 s, GAIN max gap 186 s. No interpolation. Each actual row including missing future label rows is eligible for replay. History at least 2 observations in [t-300,t] with segment start <=t-300. Real seconds for hold age, rate slope, 900-s heartbeat; no new cadence feature.",
+  "order": "Mandatory reset, any-channel error guard, heartbeat; then causal history and optional transmission credit; proximity send without NN; remaining DO opportunities counted; cheap DO risk max(abs(current-held),abs(current-earliest observed in window))/0.75; call re-trained INT8 NN only if risk and inference credit pass; score threshold decides optional send. Actual prefix counters per series/partition persist across gaps. Shadow reactive guard+heartbeat+reset; optional count <=floor(gate%*shadow count); before any optional decision actual total+1 <=shadow+optional credit. Mandatory overrides total cap; report overrun. Inference count <=floor(q%*opportunities), policy-specific denominator.",
+  "linear_baseline": "Same gate and proximity as selective, no NN; linear DO projection from causal slope evaluated at fixed +60,+120,+180,+240,+300s probe times. Predicted normalized benefit of refresh; these projections are not synthetic observations nor actual future sampling schedule.",
+  "periodic_baselines_s": [
+    120,
+    300,
+    600,
+    900
+  ],
+  "gate_percent": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "target_overhead_percent": [
+    1,
+    5
+  ],
+  "match_tolerance_pp": 0.25,
+  "proximity_thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    1.01
+  ],
+  "risk_thresholds": [
+    0,
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1,
+    1.5,
+    2
+  ],
+  "nn_thresholds": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "linear_thresholds": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.01
+  ],
+  "families": {
+    "guarded_periodic": 0,
+    "proximity_only": 0,
+    "linear_do": 0,
+    "always_do": 100,
+    "risk_only": 100,
+    "selective_10": 10,
+    "selective_25": 25,
+    "selective_50": 50
+  },
+  "selection": "Optimize on Oman validation only. Each family independently at 1% and 5% target. Under-cap require actual packets <=R+floor(target*R/100), final credit cap satisfied; minimize joint observed pre-decision violations, then packets, then calls, then smaller gate, then fixed enumeration index. Matched validation band at least R+ceil((target-.25)*R/100) and at most cap; no traffic padding. Primary fixed as selective_25 target 1% under-cap. All selected states frozen before historical Oman test and GAIN. Do not select paper method from test/external. Same parameter ablations q=0, q=100 same risk, and q=100 risk=0. Report realized split match only difference <= floor(R*0.0025), and total prefix/final cap status. If no valid point report null.",
+  "metrics": "All rows including resets in packet count; pre-decision joint/per-sensor exceedances over nonreset actual observed times; post exceedances, MAE/RMSE, packet rate, packets/covered hour (sum of positive elapsed intervals within segments; reset packets included), actual calls/opportunities/skip counters, no inference or optional credit prefix breaches; external no adjustment. No continuous-time reliability, radio energy, latency or ESP32 performance claimed. GAIN has irregular cadence, prior audit only, not eligible for original V7 one-minute protocol.",
+  "label_manifest_sha256": "de22d2d12dfdb7c465dc45423ed738008d00a13324d6926337b6cadb97644b57",
+  "periodic_scope": "Full/periodic unguarded references reset on gaps and transmit at first observed age >= period; guarded periodic mandatory guard/heartbeat first, optional periodic threshold subject to same shadow credit, no history prerequisite."
+}
